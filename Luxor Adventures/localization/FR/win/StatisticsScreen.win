@@ -1,0 +1,1780 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Widget
+  Name="Window"
+  ClassName="TGWindow"
+  Left="180"
+  Top="40"
+  Width="440"
+  Height="520"
+  Visible="True"
+  Enabled="True"
+  Color="4294967295"
+  AllowFocus="False"
+  AllowMouse="False"
+  AllowDrag="False"
+  CursorURL="Cursors\Pointer.png"
+  ClickSfxURL=""
+  OverSfxURL=""
+  CascadeEffect="True"
+  Expanded="True"
+  GfxURL=""
+>
+  <Widget
+    Name="Shade"
+    ClassName="TGPicture"
+    Left="-179"
+    Top="-39"
+    Width="804"
+    Height="603"
+    Visible="False"
+    Enabled="True"
+    Color="4294967295"
+    AllowFocus="False"
+    AllowMouse="False"
+    AllowDrag="False"
+    CursorURL=""
+    ClickSfxURL=""
+    OverSfxURL=""
+    CascadeEffect="True"
+    Expanded="True"
+    GfxURL="UI\Components\Shade.ani"
+  />
+  <Widget
+    Name="Win"
+    ClassName="TGPicture"
+    Left="-137"
+    Top="-3"
+    Width="716"
+    Height="565"
+    Visible="True"
+    Enabled="True"
+    Color="4294967295"
+    AllowFocus="False"
+    AllowMouse="False"
+    AllowDrag="False"
+    CursorURL=""
+    ClickSfxURL=""
+    OverSfxURL=""
+    CascadeEffect="True"
+    Expanded="True"
+    GfxURL="UI\Components\WinNormalWide.ani"
+  >
+    <ShowEffect>
+      <Animation
+        InternalLoopActive="False"
+        InternalLoopFrom="0"
+        InternalLoopTo="0"
+        Looped="False"
+        Speed="1"
+        SpeedEnv=""
+        OriginX="43"
+        OriginY="38"
+        Width="716"
+        Height="1044.5"
+      >
+        <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+          <SmoothMove>
+            <Term T="0" Value="False"/>
+            <Term T="650" Value="False"/>
+          </SmoothMove>
+          <X>
+            <Term T="0" Value="401.000"/>
+            <Term T="650" Value="401.000"/>
+          </X>
+          <Y>
+            <Term T="0" Value="800.000"/>
+            <Term T="650" Value="320.500"/>
+          </Y>
+          <TextureFilter>
+            <Term T="0" Value="0"/>
+            <Term T="250" Value="0"/>
+          </TextureFilter>
+          <PivotX>
+            <Term T="0" Value="0.500"/>
+            <Term T="650" Value="0.500"/>
+          </PivotX>
+          <PivotY>
+            <Term T="0" Value="0.500"/>
+            <Term T="650" Value="0.500"/>
+          </PivotY>
+          <Alpha>
+            <Term T="0" Value="0.000"/>
+            <Term T="250" Value="1.000"/>
+          </Alpha>
+          <Color>
+            <Term T="0" Value="16777215"/>
+            <Term T="250" Value="16777215"/>
+          </Color>
+          <Blending>
+            <Term T="0" Value="0"/>
+            <Term T="250" Value="0"/>
+          </Blending>
+        </Channel>
+        <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+          <AudioURL>
+            <Term T="0" Value="Game\01_Egypt\StoneGrind2.ogg"/>
+            <Term T="900" Value="Game\01_Egypt\StoneGrind2.ogg"/>
+          </AudioURL>
+          <Volume>
+            <Term T="0" Value="100"/>
+            <Term T="900" Value="0.000"/>
+          </Volume>
+          <Pan>
+            <Term T="0" Value="0"/>
+            <Term T="900" Value="0"/>
+          </Pan>
+          <IsMusic>
+            <Term T="0" Value="False"/>
+            <Term T="900" Value="False"/>
+          </IsMusic>
+          <IsLooped>
+            <Term T="0" Value="False"/>
+            <Term T="900" Value="False"/>
+          </IsLooped>
+          <CrossFadeTime>
+            <Term T="0" Value="50"/>
+            <Term T="900" Value="50"/>
+          </CrossFadeTime>
+          <UnbindSound>
+            <Term T="0" Value="False"/>
+            <Term T="900" Value="False"/>
+          </UnbindSound>
+        </Channel>
+        <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+          <AudioURL>
+            <Term T="100" Value="UI\spawn_new_group.ogg"/>
+            <Term T="1600" Value="UI\spawn_new_group.ogg"/>
+            <Term T="2050" Value="UI\spawn_new_group.ogg"/>
+          </AudioURL>
+          <Volume>
+            <Term T="100" Value="100"/>
+            <Term T="1600" Value="100"/>
+            <Term T="2050" Value="0.000"/>
+          </Volume>
+          <Pan>
+            <Term T="100" Value="0"/>
+            <Term T="1600" Value="0"/>
+            <Term T="2050" Value="0"/>
+          </Pan>
+          <IsMusic>
+            <Term T="100" Value="False"/>
+            <Term T="1600" Value="False"/>
+            <Term T="2050" Value="False"/>
+          </IsMusic>
+          <IsLooped>
+            <Term T="100" Value="False"/>
+            <Term T="1600" Value="False"/>
+            <Term T="2050" Value="False"/>
+          </IsLooped>
+          <CrossFadeTime>
+            <Term T="100" Value="50"/>
+            <Term T="1600" Value="50"/>
+            <Term T="2050" Value="50"/>
+          </CrossFadeTime>
+          <UnbindSound>
+            <Term T="100" Value="False"/>
+            <Term T="1600" Value="0"/>
+            <Term T="2050" Value="False"/>
+          </UnbindSound>
+        </Channel>
+      </Animation>
+    </ShowEffect>
+    <Widget
+      Name="Title"
+      ClassName="TGLabel"
+      Left="165"
+      Top="94"
+      Width="400"
+      Height="34"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="198"
+          OriginY="138.15"
+          Width="420"
+          Height="35.7"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <X>
+              <Term T="0" Value="408.000"/>
+              <Term T="700" Value="408.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="700" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="700" Value="False"/>
+              <Term T="900" Value="False"/>
+              <Term T="1000" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.500"/>
+              <Term T="700" Value="0.500"/>
+              <Term T="900" Value="1.050"/>
+              <Term T="1000" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.500"/>
+              <Term T="700" Value="0.500"/>
+              <Term T="900" Value="1.050"/>
+              <Term T="1000" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="700" Value="0"/>
+              <Term T="900" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="0.500"/>
+              <Term T="700" Value="0.500"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="700" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="700" Value="0.000"/>
+              <Term T="900" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="700" Value="16777215"/>
+              <Term T="900" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="700" Value="0"/>
+              <Term T="900" Value="0"/>
+            </Blending>
+          </Channel>
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="800" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="800" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="800" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="800" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="800" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="800" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="800" Value="False"/>
+            </UnbindSound>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="EpisodeNumber"
+        ClassName="TGLabel"
+        Left="140"
+        Top="0"
+        Width="43"
+        Height="34"
+        Visible="True"
+        Enabled="True"
+        Color="4294959360"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Btns.fnt" Align="Center" VAlign="Middle" LineSpacing="1">9</Text>
+      </Widget>
+      <Widget
+        Name="Label10"
+        ClassName="TGLabel"
+        Left="195"
+        Top="-1"
+        Width="43"
+        Height="34"
+        Visible="True"
+        Enabled="True"
+        Color="4294959360"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="True"
+      >
+        <Text FontURL="Btns.fnt" Align="Center" VAlign="Middle" LineSpacing="1">10</Text>
+      </Widget>
+      <Text FontURL="Btns.fnt" Align="Center" VAlign="Middle" LineSpacing="0.9">$EPISODE      OF       COMPLETE!$</Text>
+    </Widget>
+    <Widget
+      Name="LineTop"
+      ClassName="TGPicture"
+      Left="208"
+      Top="133"
+      Width="299"
+      Height="10"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+      GfxURL="UI\Components\BorderLineWide.ani"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="251"
+          OriginY="179"
+          Width="299"
+          Height="10"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <X>
+              <Term T="0" Value="400.500"/>
+            </X>
+            <Y>
+              <Term T="0" Value="184.000"/>
+            </Y>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="500" Value="0"/>
+              <Term T="950" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="0.500"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="500" Value="0.000"/>
+              <Term T="950" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="500" Value="16777215"/>
+              <Term T="950" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="500" Value="0"/>
+              <Term T="950" Value="0"/>
+            </Blending>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+    </Widget>
+    <Widget
+      Name="Score"
+      ClassName="TGLabel"
+      Left="214"
+      Top="179"
+      Width="140"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="275"
+          OriginY="144.5"
+          Width="161"
+          Height="23"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="950" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="950" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="950" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="950" Value="False"/>
+              <Term T="1200" Value="False"/>
+              <Term T="1300" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="950" Value="0.400"/>
+              <Term T="1200" Value="1.150"/>
+              <Term T="1300" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="950" Value="0.400"/>
+              <Term T="1200" Value="1.150"/>
+              <Term T="1300" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="950" Value="0"/>
+              <Term T="1200" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="950" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="950" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="950" Value="0.000"/>
+              <Term T="1200" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="950" Value="16777215"/>
+              <Term T="1200" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="950" Value="0"/>
+              <Term T="1200" Value="0"/>
+            </Blending>
+          </Channel>
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="1100" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="1100" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="1100" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="1100" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="1100" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="1100" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="1100" Value="False"/>
+            </UnbindSound>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="146"
+        Top="0"
+        Width="200"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284662236"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Btns.fnt" Align="Left" VAlign="Middle" LineSpacing="1"> 10,000</Text>
+      </Widget>
+      <Text FontURL="Btns.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$SCORE:$</Text>
+    </Widget>
+    <Widget
+      Name="SwiftBonus"
+      ClassName="TGLabel"
+      Left="215"
+      Top="204"
+      Width="140"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="False"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="282"
+          OriginY="145"
+          Width="154"
+          Height="22"
+        >
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="1600" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="1600" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="1600" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="1600" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="1600" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="1600" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="1600" Value="False"/>
+            </UnbindSound>
+          </Channel>
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="1450" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="1450" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="1450" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="1450" Value="False"/>
+              <Term T="1700" Value="False"/>
+              <Term T="1800" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="1450" Value="0.400"/>
+              <Term T="1700" Value="1.100"/>
+              <Term T="1800" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="1450" Value="0.400"/>
+              <Term T="1700" Value="1.100"/>
+              <Term T="1800" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="1450" Value="0"/>
+              <Term T="1700" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="1450" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="1450" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="1450" Value="0.000"/>
+              <Term T="1700" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="1450" Value="16777215"/>
+              <Term T="1700" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="1450" Value="0"/>
+              <Term T="1700" Value="0"/>
+            </Blending>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Def"
+        ClassName="TGLabel"
+        Left="147"
+        Top="0"
+        Width="200"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284660956"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Left" VAlign="Middle" LineSpacing="1">N x 2000 = </Text>
+      </Widget>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="239"
+        Top="0"
+        Width="100"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284661724"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Left" VAlign="Middle" LineSpacing="1">XXXX</Text>
+      </Widget>
+      <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$Swift Bonus:$</Text>
+    </Widget>
+    <Widget
+      Name="HintBonus"
+      ClassName="TGLabel"
+      Left="215"
+      Top="224"
+      Width="140"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="282"
+          OriginY="145"
+          Width="154"
+          Height="22"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="1750" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="1750" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="1750" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="1750" Value="False"/>
+              <Term T="2000" Value="False"/>
+              <Term T="2100" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="1750" Value="0.400"/>
+              <Term T="2000" Value="1.100"/>
+              <Term T="2100" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="1750" Value="0.400"/>
+              <Term T="2000" Value="1.100"/>
+              <Term T="2100" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="1750" Value="0"/>
+              <Term T="2000" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="1750" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="1750" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="1750" Value="0.000"/>
+              <Term T="2000" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="1750" Value="16777215"/>
+              <Term T="2000" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="1750" Value="0"/>
+              <Term T="2000" Value="0"/>
+            </Blending>
+          </Channel>
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="1900" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="1900" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="1900" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="1900" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="1900" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="1900" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="1900" Value="False"/>
+            </UnbindSound>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Def"
+        ClassName="TGLabel"
+        Left="147"
+        Top="0"
+        Width="200"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284660956"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Left" VAlign="Middle" LineSpacing="1"/>
+      </Widget>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="239"
+        Top="0"
+        Width="100"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284661724"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Left" VAlign="Middle" LineSpacing="1">XXXX</Text>
+      </Widget>
+      <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$Hint Bonus:$</Text>
+    </Widget>
+    <Widget
+      Name="TimeBonus"
+      ClassName="TGLabel"
+      Left="215"
+      Top="244"
+      Width="140"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="False"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="282"
+          OriginY="145"
+          Width="154"
+          Height="22"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="2050" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="2050" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="2050" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="2050" Value="False"/>
+              <Term T="2300" Value="False"/>
+              <Term T="2400" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="2050" Value="0.400"/>
+              <Term T="2300" Value="1.100"/>
+              <Term T="2400" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="2050" Value="0.400"/>
+              <Term T="2300" Value="1.100"/>
+              <Term T="2400" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="2050" Value="0"/>
+              <Term T="2300" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="2050" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="2050" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="2050" Value="0.000"/>
+              <Term T="2300" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="2050" Value="16777215"/>
+              <Term T="2300" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="2050" Value="0"/>
+              <Term T="2300" Value="0"/>
+            </Blending>
+          </Channel>
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="2200" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="2200" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="2200" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="2200" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="2200" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="2200" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="2200" Value="False"/>
+            </UnbindSound>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Def"
+        ClassName="TGLabel"
+        Left="147"
+        Top="0"
+        Width="200"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284660956"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Left" VAlign="Middle" LineSpacing="1">10 x N = </Text>
+      </Widget>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="239"
+        Top="0"
+        Width="100"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284661724"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Left" VAlign="Middle" LineSpacing="1">XXXX</Text>
+      </Widget>
+      <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$Time Bonus:$</Text>
+    </Widget>
+    <Widget
+      Name="ArtefactBonus"
+      ClassName="TGLabel"
+      Left="215"
+      Top="264"
+      Width="140"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="282"
+          OriginY="145"
+          Width="154"
+          Height="22"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="2350" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="2350" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="2350" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="2350" Value="False"/>
+              <Term T="2600" Value="False"/>
+              <Term T="2700" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="2350" Value="0.400"/>
+              <Term T="2600" Value="1.100"/>
+              <Term T="2700" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="2350" Value="0.400"/>
+              <Term T="2600" Value="1.100"/>
+              <Term T="2700" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="2350" Value="0"/>
+              <Term T="2600" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="2350" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="2350" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="2350" Value="0.000"/>
+              <Term T="2600" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="2350" Value="16777215"/>
+              <Term T="2600" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="2350" Value="0"/>
+              <Term T="2600" Value="0"/>
+            </Blending>
+          </Channel>
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="2500" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="2500" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="2500" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="2500" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="2500" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="2500" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="2500" Value="False"/>
+            </UnbindSound>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="239"
+        Top="0"
+        Width="100"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4284661724"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Left" VAlign="Middle" LineSpacing="1">XXXX</Text>
+      </Widget>
+      <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$Artifact Bonus:$</Text>
+    </Widget>
+    <Widget
+      Name="StageScore"
+      ClassName="TGLabel"
+      Left="159"
+      Top="301"
+      Width="196"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="282"
+          OriginY="145"
+          Width="154"
+          Height="22"
+        >
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="2800" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="2800" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="2800" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="2800" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="2800" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="2800" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="2800" Value="False"/>
+            </UnbindSound>
+          </Channel>
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="2650" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="2650" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="2650" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="2650" Value="False"/>
+              <Term T="2900" Value="False"/>
+              <Term T="3000" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="2650" Value="0.400"/>
+              <Term T="2900" Value="1.100"/>
+              <Term T="3000" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="2650" Value="0.400"/>
+              <Term T="2900" Value="1.100"/>
+              <Term T="3000" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="2650" Value="0"/>
+              <Term T="2900" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="2650" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="2650" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="2650" Value="0.000"/>
+              <Term T="2900" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="2650" Value="16777215"/>
+              <Term T="2900" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="2650" Value="0"/>
+              <Term T="2900" Value="0"/>
+            </Blending>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="203"
+        Top="0"
+        Width="90"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4294956288"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">10,000</Text>
+      </Widget>
+      <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$EPISODE SCORE:$</Text>
+    </Widget>
+    <Widget
+      Name="PreviousScore"
+      ClassName="TGLabel"
+      Left="158"
+      Top="321"
+      Width="197"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="282"
+          OriginY="145"
+          Width="154"
+          Height="22"
+        >
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="3100" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="3100" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="3100" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="3100" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="3100" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="3100" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="3100" Value="False"/>
+            </UnbindSound>
+          </Channel>
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="2950" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="2950" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="2950" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="2950" Value="False"/>
+              <Term T="3200" Value="False"/>
+              <Term T="3300" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="2950" Value="0.400"/>
+              <Term T="3200" Value="1.100"/>
+              <Term T="3300" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="2950" Value="0.400"/>
+              <Term T="3200" Value="1.100"/>
+              <Term T="3300" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="2950" Value="0"/>
+              <Term T="3200" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="2950" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="2950" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="2950" Value="0.000"/>
+              <Term T="3200" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="2950" Value="16777215"/>
+              <Term T="3200" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="2950" Value="0"/>
+              <Term T="3200" Value="0"/>
+            </Blending>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="204"
+        Top="0"
+        Width="90"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4294956288"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">555,000</Text>
+      </Widget>
+      <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$PREVIOUS SCORE:$</Text>
+    </Widget>
+    <Widget
+      Name="TotalScore"
+      ClassName="TGLabel"
+      Left="158"
+      Top="341"
+      Width="197"
+      Height="20"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="282"
+          OriginY="145"
+          Width="154"
+          Height="22"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="3250" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="3250" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="3250" Value="156.000"/>
+            </Y>
+            <SmoothScaling>
+              <Term T="0" Value="False"/>
+              <Term T="3250" Value="False"/>
+              <Term T="3500" Value="False"/>
+              <Term T="3600" Value="False"/>
+            </SmoothScaling>
+            <ScaleX>
+              <Term T="0" Value="0.400"/>
+              <Term T="3250" Value="0.400"/>
+              <Term T="3500" Value="1.100"/>
+              <Term T="3600" Value="1.000"/>
+            </ScaleX>
+            <ScaleY>
+              <Term T="0" Value="0.400"/>
+              <Term T="3250" Value="0.400"/>
+              <Term T="3500" Value="1.100"/>
+              <Term T="3600" Value="1.000"/>
+            </ScaleY>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="3250" Value="0"/>
+              <Term T="3500" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="3250" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="3250" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="3250" Value="0.000"/>
+              <Term T="3500" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="3250" Value="16777215"/>
+              <Term T="3500" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="3250" Value="0"/>
+              <Term T="3500" Value="0"/>
+            </Blending>
+          </Channel>
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="3400" Value="UI\StatsList.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="3400" Value="100"/>
+            </Volume>
+            <Pan>
+              <Term T="3400" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="3400" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="3400" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="3400" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="3400" Value="False"/>
+            </UnbindSound>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+      <Widget
+        Name="Value"
+        ClassName="TGLabel"
+        Left="204"
+        Top="0"
+        Width="90"
+        Height="20"
+        Visible="True"
+        Enabled="True"
+        Color="4294956288"
+        AllowFocus="False"
+        AllowMouse="False"
+        AllowDrag="False"
+        CursorURL=""
+        ClickSfxURL=""
+        OverSfxURL=""
+        CascadeEffect="True"
+        Expanded="False"
+      >
+        <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">62,565,000</Text>
+      </Widget>
+      <Text FontURL="Txt02.fnt" Align="Right" VAlign="Middle" LineSpacing="1">$TOTAL SCORE:$</Text>
+    </Widget>
+    <Widget
+      Name="LineBottom"
+      ClassName="TGPicture"
+      Left="208"
+      Top="446"
+      Width="299"
+      Height="10"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="False"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL=""
+      OverSfxURL=""
+      CascadeEffect="True"
+      Expanded="True"
+      GfxURL="UI\Components\BorderLineWide.ani"
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="251"
+          OriginY="179"
+          Width="299"
+          Height="10"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <X>
+              <Term T="0" Value="400.500"/>
+            </X>
+            <Y>
+              <Term T="0" Value="184.000"/>
+            </Y>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="500" Value="0"/>
+              <Term T="950" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="0.500"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="500" Value="0.000"/>
+              <Term T="950" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="500" Value="16777215"/>
+              <Term T="950" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="500" Value="0"/>
+              <Term T="950" Value="0"/>
+            </Blending>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+    </Widget>
+    <Widget
+      Name="BtnOk"
+      ClassName="TGButton"
+      Left="248"
+      Top="457"
+      Width="218.5"
+      Height="48"
+      Visible="True"
+      Enabled="True"
+      Color="4294967295"
+      AllowFocus="False"
+      AllowMouse="True"
+      AllowDrag="False"
+      CursorURL=""
+      ClickSfxURL="UI\button_click.ogg"
+      OverSfxURL="UI\button_highlight.ogg"
+      CascadeEffect="True"
+      Expanded="True"
+      Caption="$CONTINUE$"
+      UpGfxURL="UI\Components\Buttons\2SidedLong01.ani"
+      DownGfxURL="UI\Components\Buttons\2SidedLong03.ani"
+      OverGfxURL="UI\Components\Buttons\2SidedLong02.ani"
+      DisabledGfxURL="UI\Components\Buttons\2SidedLong00.ani"
+      UpFontURL="Btns.fnt"
+      DownFontURL="Btns.fnt"
+      OverFontURL="Btns.fnt"
+      DisabledFontURL="Btns.fnt"
+      HitMaskGfxURL=""
+    >
+      <ShowEffect>
+        <Animation
+          InternalLoopActive="False"
+          InternalLoopFrom="0"
+          InternalLoopTo="0"
+          Looped="False"
+          Speed="1"
+          SpeedEnv=""
+          OriginX="217.5"
+          OriginY="132"
+          Width="218.5"
+          Height="48"
+        >
+          <Channel ClassId="LiveWidget" Caption="Widget" Visible="True" Locked="False" Mask="False">
+            <SmoothMove>
+              <Term T="0" Value="False"/>
+              <Term T="3300" Value="False"/>
+            </SmoothMove>
+            <X>
+              <Term T="0" Value="436.000"/>
+              <Term T="3300" Value="436.000"/>
+            </X>
+            <Y>
+              <Term T="0" Value="156.000"/>
+              <Term T="3300" Value="156.000"/>
+            </Y>
+            <TextureFilter>
+              <Term T="0" Value="0"/>
+              <Term T="3300" Value="0"/>
+              <Term T="3550" Value="0"/>
+            </TextureFilter>
+            <PivotX>
+              <Term T="0" Value="1.000"/>
+              <Term T="3300" Value="1.000"/>
+            </PivotX>
+            <PivotY>
+              <Term T="0" Value="0.500"/>
+              <Term T="3300" Value="0.500"/>
+            </PivotY>
+            <Alpha>
+              <Term T="0" Value="0.000"/>
+              <Term T="3300" Value="0.000"/>
+              <Term T="3550" Value="1.000"/>
+            </Alpha>
+            <Color>
+              <Term T="0" Value="16777215"/>
+              <Term T="3300" Value="16777215"/>
+              <Term T="3550" Value="16777215"/>
+            </Color>
+            <Blending>
+              <Term T="0" Value="0"/>
+              <Term T="3300" Value="0"/>
+              <Term T="3550" Value="0"/>
+            </Blending>
+          </Channel>
+          <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+            <AudioURL>
+              <Term T="3300" Value="UI\WindowApperar.ogg"/>
+              <Term T="4000" Value="UI\WindowApperar.ogg"/>
+            </AudioURL>
+            <Volume>
+              <Term T="3300" Value="60"/>
+              <Term T="4000" Value="0.000"/>
+            </Volume>
+            <Pan>
+              <Term T="3300" Value="0"/>
+              <Term T="4000" Value="0"/>
+            </Pan>
+            <IsMusic>
+              <Term T="3300" Value="False"/>
+              <Term T="4000" Value="False"/>
+            </IsMusic>
+            <IsLooped>
+              <Term T="3300" Value="False"/>
+              <Term T="4000" Value="False"/>
+            </IsLooped>
+            <CrossFadeTime>
+              <Term T="3300" Value="50"/>
+              <Term T="4000" Value="50"/>
+            </CrossFadeTime>
+            <UnbindSound>
+              <Term T="3300" Value="0"/>
+              <Term T="4000" Value="0"/>
+            </UnbindSound>
+          </Channel>
+        </Animation>
+      </ShowEffect>
+    </Widget>
+  </Widget>
+</Widget>

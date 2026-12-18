@@ -1,0 +1,281 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Font
+  Height="93"
+  SpriteURL="fonts\BtnsMenu.png"
+  Color="4294967295"
+  SystemFontSettings="Name: Cartoon (EASTEUROPE_CHARSET), Size: 48, Style: []"
+>
+  <Char X="0" Y="0" W="65" H="93" L="5" T="2" R="6" B="3">0</Char>
+  <Char X="65" Y="0" W="33" H="93" L="5" T="2" R="5" B="3">1</Char>
+  <Char X="98" Y="0" W="52" H="93" L="5" T="2" R="5" B="3">2</Char>
+  <Char X="150" Y="0" W="49" H="93" L="5" T="2" R="5" B="3">3</Char>
+  <Char X="199" Y="0" W="60" H="93" L="5" T="2" R="5" B="3">4</Char>
+  <Char X="259" Y="0" W="48" H="93" L="5" T="2" R="6" B="3">5</Char>
+  <Char X="307" Y="0" W="53" H="93" L="5" T="2" R="5" B="3">6</Char>
+  <Char X="360" Y="0" W="52" H="93" L="5" T="2" R="5" B="3">7</Char>
+  <Char X="412" Y="0" W="54" H="93" L="5" T="2" R="5" B="3">8</Char>
+  <Char X="466" Y="0" W="55" H="93" L="5" T="2" R="5" B="3">9</Char>
+  <Char X="521" Y="0" W="60" H="93" L="7" T="2" R="7" B="3">A</Char>
+  <Char X="581" Y="0" W="59" H="93" L="5" T="2" R="5" B="3">B</Char>
+  <Char X="640" Y="0" W="53" H="93" L="5" T="2" R="5" B="3">C</Char>
+  <Char X="693" Y="0" W="66" H="93" L="6" T="2" R="6" B="3">D</Char>
+  <Char X="759" Y="0" W="56" H="93" L="6" T="2" R="6" B="3">E</Char>
+  <Char X="815" Y="0" W="52" H="93" L="5" T="2" R="5" B="3">F</Char>
+  <Char X="867" Y="0" W="61" H="93" L="5" T="2" R="5" B="3">G</Char>
+  <Char X="928" Y="0" W="60" H="93" L="5" T="2" R="5" B="3">H</Char>
+  <Char X="988" Y="0" W="32" H="93" L="4" T="2" R="4" B="3">I</Char>
+  <Char X="0" Y="93" W="39" H="93" L="5" T="2" R="5" B="3">J</Char>
+  <Char X="39" Y="93" W="61" H="93" L="5" T="2" R="6" B="3">K</Char>
+  <Char X="100" Y="93" W="53" H="93" L="6" T="2" R="7" B="3">L</Char>
+  <Char X="153" Y="93" W="70" H="93" L="5" T="2" R="5" B="3">M</Char>
+  <Char X="223" Y="93" W="54" H="93" L="5" T="2" R="6" B="3">N</Char>
+  <Char X="277" Y="93" W="62" H="93" L="5" T="2" R="5" B="3">O</Char>
+  <Char X="339" Y="93" W="57" H="93" L="5" T="2" R="6" B="3">P</Char>
+  <Char X="396" Y="93" W="64" H="93" L="5" T="2" R="5" B="3">Q</Char>
+  <Char X="460" Y="93" W="63" H="93" L="8" T="2" R="5" B="3">R</Char>
+  <Char X="523" Y="93" W="48" H="93" L="6" T="2" R="5" B="3">S</Char>
+  <Char X="571" Y="93" W="57" H="93" L="7" T="2" R="7" B="3">T</Char>
+  <Char X="628" Y="93" W="55" H="93" L="5" T="2" R="5" B="3">U</Char>
+  <Char X="683" Y="93" W="59" H="93" L="7" T="2" R="6" B="3">V</Char>
+  <Char X="742" Y="93" W="72" H="93" L="6" T="2" R="7" B="3">W</Char>
+  <Char X="814" Y="93" W="57" H="93" L="7" T="2" R="7" B="3">X</Char>
+  <Char X="871" Y="93" W="55" H="93" L="7" T="2" R="7" B="3">Y</Char>
+  <Char X="926" Y="93" W="55" H="93" L="7" T="2" R="7" B="3">Z</Char>
+  <Char X="981" Y="93" W="37" H="93" L="5" T="2" R="5" B="3">!</Char>
+  <Char X="0" Y="186" W="40" H="93" L="5" T="2" R="5" B="3">&quot;</Char>
+  <Char X="40" Y="186" W="60" H="93" L="5" T="2" R="5" B="3">#</Char>
+  <Char X="100" Y="186" W="46" H="93" L="5" T="2" R="5" B="3">$</Char>
+  <Char X="146" Y="186" W="87" H="93" L="5" T="2" R="5" B="3">%</Char>
+  <Char X="233" Y="186" W="68" H="93" L="5" T="2" R="5" B="3">&amp;</Char>
+  <Char X="301" Y="186" W="17" H="93" L="8" T="2" R="-23" B="3">ˆ</Char>
+  <Char X="318" Y="186" W="36" H="93" L="5" T="2" R="5" B="3">‘</Char>
+  <Char X="354" Y="186" W="36" H="93" L="5" T="2" R="5" B="3">’</Char>
+  <Char X="390" Y="186" W="57" H="93" L="5" T="2" R="5" B="3">“</Char>
+  <Char X="447" Y="186" W="57" H="93" L="5" T="2" R="5" B="3">”</Char>
+  <Char X="504" Y="186" W="36" H="93" L="5" T="2" R="5" B="3">´</Char>
+  <Char X="540" Y="186" W="17" H="93" L="8" T="2" R="-23" B="3">˜</Char>
+  <Char X="557" Y="186" W="37" H="93" L="5" T="2" R="6" B="3">`</Char>
+  <Char X="594" Y="186" W="36" H="93" L="5" T="2" R="5" B="3">'</Char>
+  <Char X="630" Y="186" W="17" H="93" L="8" T="2" R="-23" B="3">„</Char>
+  <Char X="647" Y="186" W="41" H="93" L="5" T="2" R="5" B="3">(</Char>
+  <Char X="688" Y="186" W="44" H="93" L="5" T="2" R="5" B="3">)</Char>
+  <Char X="732" Y="186" W="50" H="93" L="5" T="2" R="5" B="3">–</Char>
+  <Char X="782" Y="186" W="81" H="93" L="6" T="2" R="5" B="3">—</Char>
+  <Char X="863" Y="186" W="57" H="93" L="5" T="2" R="5" B="3">*</Char>
+  <Char X="920" Y="186" W="53" H="93" L="5" T="2" R="6" B="3">+</Char>
+  <Char X="973" Y="186" W="40" H="93" L="5" T="2" R="5" B="3">-</Char>
+  <Char X="0" Y="279" W="59" H="93" L="6" T="2" R="5" B="3">÷</Char>
+  <Char X="59" Y="279" W="42" H="93" L="5" T="2" R="5" B="3">~</Char>
+  <Char X="101" Y="279" W="34" H="93" L="5" T="2" R="5" B="3">,</Char>
+  <Char X="135" Y="279" W="31" H="93" L="5" T="2" R="5" B="3">.</Char>
+  <Char X="166" Y="279" W="70" H="93" L="5" T="2" R="5" B="3">…</Char>
+  <Char X="236" Y="279" W="63" H="93" L="5" T="2" R="4" B="3">/</Char>
+  <Char X="299" Y="279" W="32" H="93" L="5" T="2" R="5" B="3">:</Char>
+  <Char X="331" Y="279" W="37" H="93" L="5" T="2" R="5" B="3">;</Char>
+  <Char X="368" Y="279" W="39" H="93" L="5" T="2" R="5" B="3">&lt;</Char>
+  <Char X="407" Y="279" W="40" H="93" L="5" T="2" R="6" B="3">&gt;</Char>
+  <Char X="447" Y="279" W="42" H="93" L="5" T="2" R="5" B="3">=</Char>
+  <Char X="489" Y="279" W="44" H="93" L="5" T="2" R="5" B="3">?</Char>
+  <Char X="533" Y="279" W="67" H="93" L="6" T="2" R="5" B="3">@</Char>
+  <Char X="600" Y="279" W="30" H="93" L="5" T="2" R="6" B="3">[</Char>
+  <Char X="630" Y="279" W="31" H="93" L="6" T="2" R="6" B="3">]</Char>
+  <Char X="661" Y="279" W="68" H="93" L="5" T="2" R="6" B="3">\</Char>
+  <Char X="729" Y="279" W="46" H="93" L="5" T="2" R="5" B="3">^</Char>
+  <Char X="775" Y="279" W="62" H="93" L="8" T="2" R="10" B="3">_</Char>
+  <Char X="837" Y="279" W="17" H="93" L="8" T="2" R="-12" B="3">¯</Char>
+  <Char X="854" Y="279" W="33" H="93" L="5" T="2" R="6" B="3">{</Char>
+  <Char X="887" Y="279" W="34" H="93" L="6" T="2" R="6" B="3">}</Char>
+  <Char X="921" Y="279" W="20" H="93" L="5" T="2" R="5" B="3">|</Char>
+  <Char X="941" Y="279" W="17" H="93" L="8" T="2" R="-12" B="3">€</Char>
+  <Char X="958" Y="279" W="17" H="93" L="8" T="2" R="-23" B="3">‚</Char>
+  <Char X="975" Y="279" W="48" H="93" L="14" T="2" R="6" B="3">ƒ</Char>
+  <Char X="0" Y="372" W="17" H="93" L="8" T="2" R="-23" B="3">‹</Char>
+  <Char X="17" Y="372" W="17" H="93" L="8" T="2" R="-23" B="3">›</Char>
+  <Char X="34" Y="372" W="17" H="93" L="8" T="2" R="-23" B="3">•</Char>
+  <Char X="51" Y="372" W="49" H="93" L="5" T="2" R="5" B="3">§</Char>
+  <Char X="100" Y="372" W="49" H="93" L="5" T="2" R="5" B="3">«</Char>
+  <Char X="149" Y="372" W="49" H="93" L="5" T="2" R="5" B="3">»</Char>
+  <Char X="198" Y="372" W="66" H="93" L="5" T="2" R="5" B="3">©</Char>
+  <Char X="264" Y="372" W="66" H="93" L="5" T="2" R="5" B="3">®</Char>
+  <Char X="330" Y="372" W="59" H="93" L="5" T="2" R="5" B="3">™</Char>
+  <Char X="389" Y="372" W="42" H="93" L="5" T="2" R="6" B="3">¨</Char>
+  <Char X="431" Y="372" W="17" H="93" L="8" T="2" R="-23" B="3">°</Char>
+  <Char X="448" Y="372" W="44" H="93" L="5" T="2" R="5" B="3">¿</Char>
+  <Char X="492" Y="372" W="60" H="93" L="6" T="2" R="7" B="3">À</Char>
+  <Char X="552" Y="372" W="60" H="93" L="7" T="2" R="6" B="3">Á</Char>
+  <Char X="612" Y="372" W="60" H="93" L="7" T="2" R="7" B="3">Â</Char>
+  <Char X="672" Y="372" W="60" H="93" L="7" T="2" R="7" B="3">Ã</Char>
+  <Char X="732" Y="372" W="60" H="93" L="7" T="2" R="7" B="3">Ä</Char>
+  <Char X="792" Y="372" W="60" H="93" L="7" T="2" R="7" B="3">Å</Char>
+  <Char X="852" Y="372" W="79" H="93" L="5" T="2" R="5" B="3">Æ</Char>
+  <Char X="931" Y="372" W="54" H="93" L="5" T="2" R="6" B="3">Ç</Char>
+  <Char X="0" Y="465" W="56" H="93" L="6" T="2" R="4" B="3">È</Char>
+  <Char X="56" Y="465" W="56" H="93" L="6" T="2" R="5" B="3">É</Char>
+  <Char X="112" Y="465" W="56" H="93" L="6" T="2" R="5" B="3">Ê</Char>
+  <Char X="168" Y="465" W="56" H="93" L="6" T="2" R="5" B="3">Ë</Char>
+  <Char X="224" Y="465" W="37" H="93" L="6" T="2" R="5" B="3">Ì</Char>
+  <Char X="261" Y="465" W="37" H="93" L="5" T="2" R="6" B="3">Í</Char>
+  <Char X="298" Y="465" W="46" H="93" L="8" T="2" R="9" B="3">Î</Char>
+  <Char X="344" Y="465" W="42" H="93" L="9" T="2" R="8" B="3">Ï</Char>
+  <Char X="386" Y="465" W="17" H="93" L="8" T="2" R="-23" B="3">Ð</Char>
+  <Char X="403" Y="465" W="54" H="93" L="5" T="2" R="6" B="3">Ñ</Char>
+  <Char X="457" Y="465" W="17" H="93" L="8" T="2" R="-12" B="3">Ò</Char>
+  <Char X="474" Y="465" W="62" H="93" L="5" T="2" R="5" B="3">Ó</Char>
+  <Char X="536" Y="465" W="63" H="93" L="6" T="2" R="5" B="3">Ô</Char>
+  <Char X="599" Y="465" W="62" H="93" L="5" T="2" R="5" B="3">Õ</Char>
+  <Char X="661" Y="465" W="62" H="93" L="5" T="2" R="5" B="3">Ö</Char>
+  <Char X="723" Y="465" W="66" H="93" L="6" T="2" R="6" B="3">Ø</Char>
+  <Char X="789" Y="465" W="55" H="93" L="5" T="2" R="5" B="3">Ù</Char>
+  <Char X="844" Y="465" W="56" H="93" L="5" T="2" R="6" B="3">Ú</Char>
+  <Char X="900" Y="465" W="56" H="93" L="6" T="2" R="5" B="3">Û</Char>
+  <Char X="956" Y="465" W="55" H="93" L="5" T="2" R="5" B="3">Ü</Char>
+  <Char X="0" Y="558" W="17" H="93" L="8" T="2" R="-12" B="3">Ý</Char>
+  <Char X="17" Y="558" W="17" H="93" L="8" T="2" R="-23" B="3">Þ</Char>
+  <Char X="34" Y="558" W="54" H="93" L="5" T="2" R="5" B="3">ß</Char>
+  <Char X="88" Y="558" W="60" H="93" L="7" T="2" R="7" B="3">à</Char>
+  <Char X="148" Y="558" W="60" H="93" L="7" T="2" R="6" B="3">á</Char>
+  <Char X="208" Y="558" W="60" H="93" L="7" T="2" R="7" B="3">â</Char>
+  <Char X="268" Y="558" W="60" H="93" L="7" T="2" R="7" B="3">ã</Char>
+  <Char X="328" Y="558" W="60" H="93" L="7" T="2" R="7" B="3">ä</Char>
+  <Char X="388" Y="558" W="60" H="93" L="7" T="2" R="7" B="3">å</Char>
+  <Char X="448" Y="558" W="79" H="93" L="5" T="2" R="5" B="3">æ</Char>
+  <Char X="527" Y="558" W="54" H="93" L="5" T="2" R="6" B="3">ç</Char>
+  <Char X="581" Y="558" W="56" H="93" L="6" T="2" R="4" B="3">è</Char>
+  <Char X="637" Y="558" W="56" H="93" L="6" T="2" R="5" B="3">é</Char>
+  <Char X="693" Y="558" W="56" H="93" L="6" T="2" R="5" B="3">ê</Char>
+  <Char X="749" Y="558" W="56" H="93" L="6" T="2" R="5" B="3">ë</Char>
+  <Char X="805" Y="558" W="37" H="93" L="6" T="2" R="7" B="3">ì</Char>
+  <Char X="842" Y="558" W="37" H="93" L="4" T="2" R="9" B="3">í</Char>
+  <Char X="879" Y="558" W="46" H="93" L="8" T="2" R="14" B="3">î</Char>
+  <Char X="925" Y="558" W="42" H="93" L="9" T="2" R="9" B="3">ï</Char>
+  <Char X="967" Y="558" W="17" H="93" L="8" T="2" R="-23" B="3">ð</Char>
+  <Char X="0" Y="651" W="54" H="93" L="5" T="2" R="6" B="3">ñ</Char>
+  <Char X="54" Y="651" W="62" H="93" L="5" T="2" R="5" B="3">ò</Char>
+  <Char X="116" Y="651" W="62" H="93" L="5" T="2" R="5" B="3">ó</Char>
+  <Char X="178" Y="651" W="63" H="93" L="6" T="2" R="5" B="3">ô</Char>
+  <Char X="241" Y="651" W="62" H="93" L="5" T="2" R="5" B="3">õ</Char>
+  <Char X="303" Y="651" W="62" H="93" L="5" T="2" R="5" B="3">ö</Char>
+  <Char X="365" Y="651" W="66" H="93" L="6" T="2" R="4" B="3">ø</Char>
+  <Char X="431" Y="651" W="55" H="93" L="5" T="2" R="5" B="3">ù</Char>
+  <Char X="486" Y="651" W="56" H="93" L="5" T="2" R="6" B="3">ú</Char>
+  <Char X="542" Y="651" W="56" H="93" L="6" T="2" R="5" B="3">û</Char>
+  <Char X="598" Y="651" W="55" H="93" L="5" T="2" R="5" B="3">ü</Char>
+  <Char X="653" Y="651" W="17" H="93" L="8" T="2" R="-12" B="3">ý</Char>
+  <Char X="670" Y="651" W="17" H="93" L="8" T="2" R="-23" B="3">þ</Char>
+  <Char X="687" Y="651" W="55" H="93" L="3" T="2" R="8" B="3">ÿ</Char>
+  <Char X="742" Y="651" W="17" H="93" L="8" T="2" R="-23" B="3">š</Char>
+  <Char X="759" Y="651" W="80" H="93" L="6" T="2" R="5" B="3">œ</Char>
+  <Char X="839" Y="651" W="17" H="93" L="8" T="2" R="-23" B="3">ž</Char>
+  <Char X="856" Y="651" W="17" H="93" L="8" T="2" R="-23" B="3">Ÿ</Char>
+  <Char X="873" Y="651" W="80" H="93" L="6" T="2" R="5" B="3">Œ</Char>
+  <Char X="953" Y="651" W="17" H="93" L="8" T="2" R="-23" B="3">Ž</Char>
+  <Char X="970" Y="651" W="17" H="93" L="8" T="2" R="-23" B="3">Š</Char>
+  <Char X="987" Y="651" W="37" H="93" L="5" T="2" R="6" B="3">¡</Char>
+  <Char X="0" Y="744" W="41" H="93" L="5" T="2" R="5" B="3">¢</Char>
+  <Char X="41" Y="744" W="56" H="93" L="5" T="2" R="5" B="3">£</Char>
+  <Char X="97" Y="744" W="17" H="93" L="8" T="2" R="-23" B="3">¤</Char>
+  <Char X="114" Y="744" W="54" H="93" L="5" T="2" R="5" B="3">¥</Char>
+  <Char X="168" Y="744" W="56" H="93" L="7" T="2" R="6" B="3">µ</Char>
+  <Char X="224" Y="744" W="48" H="93" L="5" T="2" R="5" B="3">¶</Char>
+  <Char X="272" Y="744" W="17" H="93" L="8" T="2" R="-12" B="3"> </Char>
+  <Char X="289" Y="744" W="60" H="93" L="7" T="2" R="7" B="3">А</Char>
+  <Char X="349" Y="744" W="59" H="93" L="5" T="2" R="5" B="3">Б</Char>
+  <Char X="408" Y="744" W="59" H="93" L="5" T="2" R="5" B="3">В</Char>
+  <Char X="467" Y="744" W="57" H="93" L="7" T="2" R="7" B="3">Г</Char>
+  <Char X="524" Y="744" W="66" H="93" L="6" T="2" R="6" B="3">Д</Char>
+  <Char X="590" Y="744" W="56" H="93" L="6" T="2" R="6" B="3">Е</Char>
+  <Char X="646" Y="744" W="72" H="93" L="6" T="2" R="7" B="3">Ж</Char>
+  <Char X="718" Y="744" W="49" H="93" L="5" T="2" R="5" B="3">З</Char>
+  <Char X="767" Y="744" W="54" H="93" L="5" T="2" R="6" B="3">И</Char>
+  <Char X="821" Y="744" W="54" H="93" L="5" T="2" R="6" B="3">Й</Char>
+  <Char X="875" Y="744" W="61" H="93" L="5" T="2" R="6" B="3">К</Char>
+  <Char X="936" Y="744" W="54" H="93" L="5" T="2" R="6" B="3">Л</Char>
+  <Char X="0" Y="837" W="70" H="93" L="5" T="2" R="5" B="3">М</Char>
+  <Char X="70" Y="837" W="60" H="93" L="5" T="2" R="5" B="3">Н</Char>
+  <Char X="130" Y="837" W="62" H="93" L="5" T="2" R="5" B="3">О</Char>
+  <Char X="192" Y="837" W="60" H="93" L="5" T="2" R="5" B="3">П</Char>
+  <Char X="252" Y="837" W="57" H="93" L="5" T="2" R="6" B="3">Р</Char>
+  <Char X="309" Y="837" W="53" H="93" L="5" T="2" R="5" B="3">С</Char>
+  <Char X="362" Y="837" W="57" H="93" L="7" T="2" R="7" B="3">Т</Char>
+  <Char X="419" Y="837" W="55" H="93" L="7" T="2" R="7" B="3">У</Char>
+  <Char X="474" Y="837" W="52" H="93" L="5" T="2" R="5" B="3">Ф</Char>
+  <Char X="526" Y="837" W="57" H="93" L="7" T="2" R="7" B="3">Х</Char>
+  <Char X="583" Y="837" W="72" H="93" L="6" T="2" R="7" B="3">Ш</Char>
+  <Char X="655" Y="837" W="72" H="93" L="6" T="2" R="7" B="3">Щ</Char>
+  <Char X="727" Y="837" W="60" H="93" L="5" T="2" R="5" B="3">Ч</Char>
+  <Char X="787" Y="837" W="60" H="93" L="5" T="2" R="5" B="3">Ц</Char>
+  <Char X="847" Y="837" W="59" H="93" L="5" T="2" R="5" B="3">Ъ</Char>
+  <Char X="906" Y="837" W="59" H="93" L="5" T="2" R="5" B="3">Ь</Char>
+  <Char X="0" Y="930" W="70" H="93" L="5" T="2" R="5" B="3">Ы</Char>
+  <Char X="70" Y="930" W="56" H="93" L="6" T="2" R="6" B="3">Э</Char>
+  <Char X="126" Y="930" W="72" H="93" L="6" T="2" R="7" B="3">Ю</Char>
+  <Char X="198" Y="930" W="63" H="93" L="8" T="2" R="5" B="3">Я</Char>
+  <Pair CharA="&quot;" CharB="A" KernAmount="-7"/>
+  <Pair CharA="A" CharB="&quot;" KernAmount="-4"/>
+  <Pair CharA="A" CharB="'" KernAmount="-2"/>
+  <Pair CharA="A" CharB="T" KernAmount="-5"/>
+  <Pair CharA="A" CharB="V" KernAmount="-2"/>
+  <Pair CharA="A" CharB="W" KernAmount="-2"/>
+  <Pair CharA="A" CharB="Y" KernAmount="-2"/>
+  <Pair CharA="E" CharB="W" KernAmount="3"/>
+  <Pair CharA="E" CharB="Y" KernAmount="3"/>
+  <Pair CharA="F" CharB="," KernAmount="-8"/>
+  <Pair CharA="F" CharB="." KernAmount="-8"/>
+  <Pair CharA="F" CharB="A" KernAmount="-6"/>
+  <Pair CharA="F" CharB="L" KernAmount="-4"/>
+  <Pair CharA="F" CharB="O" KernAmount="-1"/>
+  <Pair CharA="K" CharB="-" KernAmount="-5"/>
+  <Pair CharA="K" CharB="O" KernAmount="-3"/>
+  <Pair CharA="L" CharB="'" KernAmount="-4"/>
+  <Pair CharA="L" CharB="T" KernAmount="-6"/>
+  <Pair CharA="L" CharB="V" KernAmount="-5"/>
+  <Pair CharA="L" CharB="W" KernAmount="-5"/>
+  <Pair CharA="L" CharB="Y" KernAmount="-4"/>
+  <Pair CharA="P" CharB="," KernAmount="-13"/>
+  <Pair CharA="P" CharB="." KernAmount="-11"/>
+  <Pair CharA="P" CharB="A" KernAmount="-8"/>
+  <Pair CharA="R" CharB="C" KernAmount="-4"/>
+  <Pair CharA="R" CharB="G" KernAmount="-2"/>
+  <Pair CharA="R" CharB="O" KernAmount="-1"/>
+  <Pair CharA="R" CharB="Q" KernAmount="-1"/>
+  <Pair CharA="R" CharB="T" KernAmount="-3"/>
+  <Pair CharA="R" CharB="V" KernAmount="-2"/>
+  <Pair CharA="R" CharB="W" KernAmount="-4"/>
+  <Pair CharA="R" CharB="Y" KernAmount="-4"/>
+  <Pair CharA="T" CharB="," KernAmount="-8"/>
+  <Pair CharA="T" CharB="-" KernAmount="-7"/>
+  <Pair CharA="T" CharB="." KernAmount="-8"/>
+  <Pair CharA="T" CharB=":" KernAmount="-6"/>
+  <Pair CharA="T" CharB=";" KernAmount="-8"/>
+  <Pair CharA="T" CharB="A" KernAmount="-9"/>
+  <Pair CharA="T" CharB="C" KernAmount="-3"/>
+  <Pair CharA="T" CharB="H" KernAmount="-4"/>
+  <Pair CharA="T" CharB="L" KernAmount="-3"/>
+  <Pair CharA="T" CharB="O" KernAmount="-5"/>
+  <Pair CharA="T" CharB="S" KernAmount="-6"/>
+  <Pair CharA="V" CharB="," KernAmount="-8"/>
+  <Pair CharA="V" CharB="-" KernAmount="-4"/>
+  <Pair CharA="V" CharB="." KernAmount="-6"/>
+  <Pair CharA="V" CharB=":" KernAmount="-5"/>
+  <Pair CharA="V" CharB=";" KernAmount="-7"/>
+  <Pair CharA="V" CharB="A" KernAmount="-8"/>
+  <Pair CharA="V" CharB="C" KernAmount="-4"/>
+  <Pair CharA="V" CharB="O" KernAmount="-4"/>
+  <Pair CharA="W" CharB="," KernAmount="-8"/>
+  <Pair CharA="W" CharB="-" KernAmount="-2"/>
+  <Pair CharA="W" CharB="." KernAmount="-8"/>
+  <Pair CharA="W" CharB=":" KernAmount="-2"/>
+  <Pair CharA="W" CharB=";" KernAmount="-6"/>
+  <Pair CharA="W" CharB="A" KernAmount="-6"/>
+  <Pair CharA="W" CharB="C" KernAmount="-2"/>
+  <Pair CharA="W" CharB="O" KernAmount="-2"/>
+  <Pair CharA="Y" CharB="," KernAmount="-9"/>
+  <Pair CharA="Y" CharB="-" KernAmount="-5"/>
+  <Pair CharA="Y" CharB="." KernAmount="-9"/>
+  <Pair CharA="Y" CharB=":" KernAmount="-5"/>
+  <Pair CharA="Y" CharB=";" KernAmount="-9"/>
+  <Pair CharA="Y" CharB="A" KernAmount="-10"/>
+  <Pair CharA="Y" CharB="C" KernAmount="-3"/>
+  <Pair CharA="Y" CharB="O" KernAmount="-3"/>
+  <Pair CharA="Y" CharB="Q" KernAmount="-3"/>
+</Font>

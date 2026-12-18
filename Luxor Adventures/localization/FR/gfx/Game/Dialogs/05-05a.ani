@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Animation
+  InternalLoopActive="False"
+  InternalLoopFrom="0"
+  InternalLoopTo="0"
+  Looped="False"
+  Speed="1"
+  SpeedEnv=""
+  OriginX="0"
+  OriginY="0"
+  Width="699.04"
+  Height="600"
+>
+  <Channel ClassId="LivePicture" Caption="Win" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="20.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="0.840"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="1.000"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.000"/>
+    </PivotY>
+    <Alpha>
+      <Term T="1000" Value="1.000"/>
+      <Term T="1500" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="1000" Value="16777215"/>
+      <Term T="1500" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="UI\Dialog\BubbleHuge.jp2"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="NameBarLeft" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="200.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="22.000"/>
+    </Y>
+    <TextureFilter>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="1000" Value="1.000"/>
+      <Term T="1500" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="1000" Value="16777215"/>
+      <Term T="1500" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="UI\Dialog\Title.jp2"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LiveText" Caption="NameLeft" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="200.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="20.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="0.900"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="0.900"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="1000" Value="1.000"/>
+      <Term T="1500" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="1000" Value="16777215"/>
+      <Term T="1500" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </Blending>
+    <FontURL>
+      <Term T="0" Value="TxtBig.fnt"/>
+    </FontURL>
+    <Align>
+      <Term T="0" Value="2"/>
+    </Align>
+    <VAlign>
+      <Term T="0" Value="1"/>
+    </VAlign>
+    <Data>
+      <Term T="0" Value="$John$"/>
+    </Data>
+    <Width>
+      <Term T="0" Value="140.000"/>
+    </Width>
+    <Height>
+      <Term T="0" Value="20.000"/>
+    </Height>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="Cursor" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="318.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="38.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="0.500"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="0.500"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="0" Value="0"/>
+      <Term T="500" Value="0"/>
+      <Term T="550" Value="0"/>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="0" Value="0.000"/>
+      <Term T="500" Value="0.800"/>
+      <Term T="550" Value="1.000"/>
+      <Term T="1000" Value="0.000"/>
+      <Term T="1500" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="0" Value="16777215"/>
+      <Term T="500" Value="16777215"/>
+      <Term T="550" Value="16777215"/>
+      <Term T="1000" Value="16777215"/>
+      <Term T="1500" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="0" Value="0"/>
+      <Term T="500" Value="0"/>
+      <Term T="550" Value="5"/>
+      <Term T="1000" Value="5"/>
+      <Term T="1500" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="Cursors\Pointer.png"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LiveText" Caption="Tip" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="334.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="38.000"/>
+    </Y>
+    <TextureFilter>
+      <Term T="0" Value="0"/>
+      <Term T="500" Value="0"/>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.000"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="0" Value="0.000"/>
+      <Term T="500" Value="1.000"/>
+      <Term T="1000" Value="0.000"/>
+      <Term T="1500" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="0" Value="65280"/>
+      <Term T="500" Value="65280"/>
+      <Term T="1000" Value="65280"/>
+      <Term T="1500" Value="65280"/>
+    </Color>
+    <Blending>
+      <Term T="0" Value="0"/>
+      <Term T="500" Value="0"/>
+      <Term T="1000" Value="0"/>
+      <Term T="1500" Value="0"/>
+    </Blending>
+    <FontURL>
+      <Term T="0" Value="Txt02Sm.fnt"/>
+    </FontURL>
+    <Align>
+      <Term T="0" Value="0"/>
+    </Align>
+    <VAlign>
+      <Term T="0" Value="0"/>
+    </VAlign>
+    <Data>
+      <Term T="0" Value="$Click anywhere to continue$"/>
+    </Data>
+    <Width>
+      <Term T="0" Value="219.000"/>
+    </Width>
+    <Height>
+      <Term T="0" Value="20.000"/>
+    </Height>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="Jane" Visible="True" Locked="False" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="173.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="600.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="1.000"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="1.000"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="0" Value="0"/>
+      <Term T="500" Value="0"/>
+      <Term T="1000" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="1.000"/>
+    </PivotY>
+    <Alpha>
+      <Term T="0" Value="1.000"/>
+      <Term T="500" Value="1.000"/>
+      <Term T="1000" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="0" Value="16777215"/>
+      <Term T="500" Value="16777215"/>
+      <Term T="1000" Value="7960953"/>
+    </Color>
+    <Blending>
+      <Term T="0" Value="0"/>
+      <Term T="500" Value="0"/>
+      <Term T="1000" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="Game\Characters\JohnBig.jp2"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LiveText" Caption="Text" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="141.000"/>
+    </Y>
+    <TextureFilter>
+      <Term T="500" Value="0"/>
+      <Term T="1000" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="500" Value="1.000"/>
+      <Term T="1000" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="500" Value="16777215"/>
+      <Term T="1000" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="500" Value="0"/>
+      <Term T="1000" Value="0"/>
+    </Blending>
+    <FontURL>
+      <Term T="0" Value="Txt02.fnt"/>
+    </FontURL>
+    <Align>
+      <Term T="0" Value="2"/>
+    </Align>
+    <VAlign>
+      <Term T="0" Value="1"/>
+    </VAlign>
+    <Data>
+      <Term T="0" Value="$This armor will be a good protection for Richard the Lionheart.$"/>
+    </Data>
+    <Width>
+      <Term T="0" Value="450.000"/>
+    </Width>
+    <Height>
+      <Term T="0" Value="130.000"/>
+    </Height>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="KeyStop" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="500" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="500" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="500" Value="300.000"/>
+    </Y>
+    <PivotX>
+      <Term T="500" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="500" Value="0.500"/>
+    </PivotY>
+  </Channel>
+</Animation>

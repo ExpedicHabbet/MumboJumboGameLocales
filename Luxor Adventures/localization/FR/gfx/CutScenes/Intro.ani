@@ -1,0 +1,1727 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Animation
+  InternalLoopActive="False"
+  InternalLoopFrom="0"
+  InternalLoopTo="0"
+  Looped="False"
+  Speed="1"
+  SpeedEnv=""
+  OriginX="-639"
+  OriginY="-504.65"
+  Width="2068"
+  Height="1607.15"
+>
+  <Channel ClassId="LivePicture" Caption="Black" Visible="True" Locked="True" Mask="False">
+    <X>
+      <Term T="0" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="4.020"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="4.020"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="66050" Value="0"/>
+      <Term T="66100" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="66050" Value="1.000"/>
+      <Term T="66100" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="66050" Value="16777215"/>
+      <Term T="66100" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="66050" Value="0"/>
+      <Term T="66100" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="CutScenes\Black.jp2"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="03_GuyRun_09_MakeStake" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="15250" Value="False"/>
+      <Term T="18550" Value="False"/>
+      <Term T="44350" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="15250" Value="443.000"/>
+      <Term T="18550" Value="443.000"/>
+      <Term T="44350" Value="378.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="15250" Value="229.000"/>
+      <Term T="18550" Value="229.000"/>
+      <Term T="44350" Value="321.000"/>
+    </Y>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="15250" Value="0.500"/>
+      <Term T="18550" Value="0.500"/>
+      <Term T="44350" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="15250" Value="0.500"/>
+      <Term T="18550" Value="0.500"/>
+      <Term T="44350" Value="0.500"/>
+    </PivotY>
+    <GfxURL>
+      <Term T="15250" Value="CutScenes\Intro\03.ani"/>
+      <Term T="18550" Value=""/>
+      <Term T="44350" Value="CutScenes\Intro\09.ani"/>
+      <Term T="45600" Value=""/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="15250" Value="False"/>
+      <Term T="18550" Value="False"/>
+      <Term T="44350" Value="False"/>
+      <Term T="45600" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="15250" Value="0.000"/>
+      <Term T="18550" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="15250" Value="0.000"/>
+      <Term T="18550" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="15250" Value="0.000"/>
+      <Term T="18550" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="15250" Value="0.000"/>
+      <Term T="18550" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="15250" Value="False"/>
+      <Term T="18550" Value="False"/>
+      <Term T="44350" Value="False"/>
+      <Term T="45600" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="06_Bike_08_Casino_12_Toth2" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="25550" Value="False"/>
+      <Term T="38150" Value="False"/>
+      <Term T="38200" Value="False"/>
+      <Term T="59050" Value="False"/>
+      <Term T="59100" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="25550" Value="360.000"/>
+      <Term T="38150" Value="360.000"/>
+      <Term T="38200" Value="320.000"/>
+      <Term T="59050" Value="320.000"/>
+      <Term T="59100" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="25550" Value="282.000"/>
+      <Term T="38150" Value="282.000"/>
+      <Term T="38200" Value="293.000"/>
+      <Term T="59050" Value="293.000"/>
+      <Term T="59100" Value="262.000"/>
+    </Y>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="25550" Value="0.500"/>
+      <Term T="38150" Value="0.500"/>
+      <Term T="38200" Value="0.500"/>
+      <Term T="59050" Value="0.500"/>
+      <Term T="59100" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="25550" Value="0.500"/>
+      <Term T="38150" Value="0.500"/>
+      <Term T="38200" Value="0.500"/>
+      <Term T="59050" Value="0.500"/>
+      <Term T="59100" Value="0.500"/>
+    </PivotY>
+    <GfxURL>
+      <Term T="25550" Value="CutScenes\Intro\06.ani"/>
+      <Term T="30950" Value=""/>
+      <Term T="38200" Value="CutScenes\Intro\08.ani"/>
+      <Term T="44350" Value=""/>
+      <Term T="59100" Value="CutScenes\Intro\12.ani"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="25550" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="38200" Value="False"/>
+      <Term T="44350" Value="False"/>
+      <Term T="59100" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="25550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="38200" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="59100" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="25550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="38200" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="59100" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="25550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="38200" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="59100" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="25550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="38200" Value="0.000"/>
+      <Term T="44350" Value="0.000"/>
+      <Term T="59100" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="25550" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="38200" Value="False"/>
+      <Term T="44350" Value="False"/>
+      <Term T="59100" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="Mask_Maximize" Visible="False" Locked="True" Mask="True">
+    <SmoothMove>
+      <Term T="25550" Value="False"/>
+      <Term T="25800" Value="False"/>
+      <Term T="26450" Value="False"/>
+      <Term T="38150" Value="False"/>
+      <Term T="38200" Value="False"/>
+      <Term T="38650" Value="False"/>
+      <Term T="39150" Value="False"/>
+      <Term T="59050" Value="False"/>
+      <Term T="59100" Value="False"/>
+      <Term T="59600" Value="False"/>
+      <Term T="60100" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="25550" Value="248.000"/>
+      <Term T="25800" Value="255.000"/>
+      <Term T="26450" Value="400.000"/>
+      <Term T="38150" Value="400.000"/>
+      <Term T="38200" Value="396.000"/>
+      <Term T="38650" Value="396.000"/>
+      <Term T="39150" Value="400.000"/>
+      <Term T="59050" Value="400.000"/>
+      <Term T="59100" Value="425.000"/>
+      <Term T="59600" Value="425.000"/>
+      <Term T="60100" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="25550" Value="299.000"/>
+      <Term T="25800" Value="302.000"/>
+      <Term T="26450" Value="300.000"/>
+      <Term T="38150" Value="300.000"/>
+      <Term T="38200" Value="460.000"/>
+      <Term T="38650" Value="458.000"/>
+      <Term T="39150" Value="300.000"/>
+      <Term T="59050" Value="300.000"/>
+      <Term T="59100" Value="200.000"/>
+      <Term T="59600" Value="200.000"/>
+      <Term T="60100" Value="300.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+      <Term T="25550" Value="False"/>
+      <Term T="25800" Value="False"/>
+      <Term T="26450" Value="False"/>
+      <Term T="38150" Value="False"/>
+      <Term T="38200" Value="False"/>
+      <Term T="38650" Value="False"/>
+      <Term T="39150" Value="False"/>
+      <Term T="59050" Value="False"/>
+      <Term T="59100" Value="False"/>
+      <Term T="59600" Value="False"/>
+      <Term T="60100" Value="False"/>
+      <Term T="60550" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="0.000"/>
+      <Term T="25550" Value="0.000"/>
+      <Term T="25800" Value="0.257"/>
+      <Term T="26450" Value="3.600"/>
+      <Term T="38150" Value="3.600"/>
+      <Term T="38200" Value="0.000"/>
+      <Term T="38650" Value="0.250"/>
+      <Term T="39150" Value="3.600"/>
+      <Term T="59050" Value="3.600"/>
+      <Term T="59100" Value="0.000"/>
+      <Term T="59600" Value="0.280"/>
+      <Term T="60100" Value="3.600"/>
+      <Term T="60550" Value="4.000"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="0.000"/>
+      <Term T="25550" Value="0.000"/>
+      <Term T="25800" Value="0.257"/>
+      <Term T="26450" Value="3.600"/>
+      <Term T="38150" Value="3.600"/>
+      <Term T="38200" Value="0.000"/>
+      <Term T="38650" Value="0.250"/>
+      <Term T="39150" Value="3.600"/>
+      <Term T="59050" Value="3.600"/>
+      <Term T="59100" Value="0.000"/>
+      <Term T="59600" Value="0.280"/>
+      <Term T="60100" Value="3.600"/>
+      <Term T="60550" Value="4.000"/>
+    </ScaleY>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="25550" Value="0.500"/>
+      <Term T="25800" Value="0.500"/>
+      <Term T="26450" Value="0.500"/>
+      <Term T="38150" Value="0.500"/>
+      <Term T="38200" Value="0.500"/>
+      <Term T="38650" Value="0.500"/>
+      <Term T="39150" Value="0.500"/>
+      <Term T="59050" Value="0.500"/>
+      <Term T="59100" Value="0.500"/>
+      <Term T="59600" Value="0.500"/>
+      <Term T="60100" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="25550" Value="0.500"/>
+      <Term T="25800" Value="0.500"/>
+      <Term T="26450" Value="0.500"/>
+      <Term T="38150" Value="0.500"/>
+      <Term T="38200" Value="0.500"/>
+      <Term T="38650" Value="0.500"/>
+      <Term T="39150" Value="0.500"/>
+      <Term T="59050" Value="0.500"/>
+      <Term T="59100" Value="0.500"/>
+      <Term T="59600" Value="0.500"/>
+      <Term T="60100" Value="0.500"/>
+    </PivotY>
+    <GfxURL>
+      <Term T="0" Value="CutScenes\Intro\CircleMask.jp2"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="05_Car_07_Sheeps_11_Kick" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="23550" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="55750" Value="False"/>
+      <Term T="55800" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="23550" Value="399.000"/>
+      <Term T="30950" Value="399.000"/>
+      <Term T="55750" Value="399.000"/>
+      <Term T="55800" Value="-87.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="23550" Value="310.000"/>
+      <Term T="30950" Value="286.000"/>
+      <Term T="55750" Value="286.000"/>
+      <Term T="55800" Value="-9.000"/>
+    </Y>
+    <TextureFilter>
+      <Term T="30950" Value="0"/>
+      <Term T="31450" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="23550" Value="0.500"/>
+      <Term T="30950" Value="0.500"/>
+      <Term T="55750" Value="0.500"/>
+      <Term T="55800" Value="0.000"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="23550" Value="0.500"/>
+      <Term T="30950" Value="0.500"/>
+      <Term T="55750" Value="0.500"/>
+      <Term T="55800" Value="0.000"/>
+    </PivotY>
+    <Alpha>
+      <Term T="30950" Value="0.000"/>
+      <Term T="31450" Value="1.000"/>
+    </Alpha>
+    <Color>
+      <Term T="30950" Value="16777215"/>
+      <Term T="31450" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="30950" Value="0"/>
+      <Term T="31450" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="23550" Value="CutScenes\Intro\05.ani"/>
+      <Term T="30950" Value="CutScenes\Intro\07.ani"/>
+      <Term T="55800" Value="CutScenes\Intro\11.ani"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="23550" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="55800" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="23550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="23550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="23550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="23550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="23550" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="55800" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="Mask_MInimize" Visible="False" Locked="True" Mask="True">
+    <SmoothMove>
+      <Term T="24450" Value="False"/>
+      <Term T="25000" Value="False"/>
+      <Term T="25550" Value="False"/>
+      <Term T="30900" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="37100" Value="False"/>
+      <Term T="37650" Value="False"/>
+      <Term T="55750" Value="False"/>
+      <Term T="55800" Value="False"/>
+      <Term T="58050" Value="False"/>
+      <Term T="58600" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="24450" Value="400.000"/>
+      <Term T="25000" Value="334.000"/>
+      <Term T="25550" Value="331.000"/>
+      <Term T="30900" Value="331.000"/>
+      <Term T="30950" Value="400.000"/>
+      <Term T="37100" Value="400.000"/>
+      <Term T="37650" Value="659.000"/>
+      <Term T="55750" Value="659.000"/>
+      <Term T="55800" Value="400.000"/>
+      <Term T="58050" Value="400.000"/>
+      <Term T="58600" Value="572.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="24450" Value="300.000"/>
+      <Term T="25000" Value="317.000"/>
+      <Term T="25550" Value="328.000"/>
+      <Term T="30900" Value="328.000"/>
+      <Term T="30950" Value="300.000"/>
+      <Term T="37100" Value="300.000"/>
+      <Term T="37650" Value="325.000"/>
+      <Term T="55750" Value="325.000"/>
+      <Term T="55800" Value="300.000"/>
+      <Term T="58050" Value="300.000"/>
+      <Term T="58600" Value="335.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+      <Term T="24450" Value="False"/>
+      <Term T="25000" Value="False"/>
+      <Term T="25550" Value="False"/>
+      <Term T="30900" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="37100" Value="False"/>
+      <Term T="37650" Value="False"/>
+      <Term T="55750" Value="False"/>
+      <Term T="55800" Value="False"/>
+      <Term T="58050" Value="False"/>
+      <Term T="58600" Value="False"/>
+      <Term T="59100" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="3.600"/>
+      <Term T="24450" Value="3.600"/>
+      <Term T="25000" Value="0.310"/>
+      <Term T="25550" Value="0.000"/>
+      <Term T="30900" Value="0.000"/>
+      <Term T="30950" Value="3.600"/>
+      <Term T="37100" Value="3.600"/>
+      <Term T="37650" Value="0.220"/>
+      <Term T="55750" Value="0.220"/>
+      <Term T="55800" Value="3.600"/>
+      <Term T="58050" Value="3.600"/>
+      <Term T="58600" Value="0.260"/>
+      <Term T="59100" Value="0.000"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="3.600"/>
+      <Term T="24450" Value="3.600"/>
+      <Term T="25000" Value="0.310"/>
+      <Term T="25550" Value="0.000"/>
+      <Term T="30900" Value="0.000"/>
+      <Term T="30950" Value="3.600"/>
+      <Term T="37100" Value="3.600"/>
+      <Term T="37650" Value="0.220"/>
+      <Term T="55750" Value="0.220"/>
+      <Term T="55800" Value="3.600"/>
+      <Term T="58050" Value="3.600"/>
+      <Term T="58600" Value="0.260"/>
+      <Term T="59100" Value="0.000"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="37650" Value="0"/>
+      <Term T="38200" Value="0"/>
+      <Term T="55750" Value="0"/>
+      <Term T="55800" Value="0"/>
+      <Term T="58600" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="24450" Value="0.500"/>
+      <Term T="25000" Value="0.500"/>
+      <Term T="25550" Value="0.500"/>
+      <Term T="30900" Value="0.500"/>
+      <Term T="30950" Value="0.500"/>
+      <Term T="37100" Value="0.500"/>
+      <Term T="37650" Value="0.500"/>
+      <Term T="55750" Value="0.500"/>
+      <Term T="55800" Value="0.500"/>
+      <Term T="58050" Value="0.500"/>
+      <Term T="58600" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="24450" Value="0.500"/>
+      <Term T="25000" Value="0.500"/>
+      <Term T="25550" Value="0.500"/>
+      <Term T="30900" Value="0.500"/>
+      <Term T="30950" Value="0.500"/>
+      <Term T="37100" Value="0.500"/>
+      <Term T="37650" Value="0.500"/>
+      <Term T="55750" Value="0.500"/>
+      <Term T="55800" Value="0.500"/>
+      <Term T="58050" Value="0.500"/>
+      <Term T="58600" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="37650" Value="1.000"/>
+      <Term T="38200" Value="0.000"/>
+      <Term T="55750" Value="0.000"/>
+      <Term T="55800" Value="1.000"/>
+      <Term T="58600" Value="1.000"/>
+    </Alpha>
+    <Color>
+      <Term T="37650" Value="16777215"/>
+      <Term T="38200" Value="16777215"/>
+      <Term T="55750" Value="16777215"/>
+      <Term T="55800" Value="16777215"/>
+      <Term T="58600" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="37650" Value="0"/>
+      <Term T="38200" Value="0"/>
+      <Term T="55750" Value="0"/>
+      <Term T="55800" Value="0"/>
+      <Term T="58600" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="CutScenes\Intro\CircleMask.jp2"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="04_GiveTheBall" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="18550" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="18550" Value="0.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="18550" Value="0.000"/>
+    </Y>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="18550" Value="0.000"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="18550" Value="0.000"/>
+    </PivotY>
+    <GfxURL>
+      <Term T="18550" Value="CutScenes\Intro\04.ani"/>
+      <Term T="23550" Value=""/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="18550" Value="False"/>
+      <Term T="23550" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="18550" Value="0.000"/>
+      <Term T="23550" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="18550" Value="0.000"/>
+      <Term T="23550" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="18550" Value="0.000"/>
+      <Term T="23550" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="18550" Value="0.000"/>
+      <Term T="23550" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="18550" Value="False"/>
+      <Term T="23550" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="02_GuyWall_10_Gumbling" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="11300" Value="False"/>
+      <Term T="15250" Value="False"/>
+      <Term T="45550" Value="False"/>
+      <Term T="45600" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="11300" Value="1429.000"/>
+      <Term T="15250" Value="1429.000"/>
+      <Term T="45550" Value="1429.000"/>
+      <Term T="45600" Value="0.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="11300" Value="-60.000"/>
+      <Term T="15250" Value="-65.000"/>
+      <Term T="45550" Value="-60.000"/>
+      <Term T="45600" Value="78.000"/>
+    </Y>
+    <TextureFilter>
+      <Term T="15250" Value="0"/>
+      <Term T="15950" Value="0"/>
+      <Term T="16000" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="11300" Value="1.000"/>
+      <Term T="15250" Value="1.000"/>
+      <Term T="45550" Value="1.000"/>
+      <Term T="45600" Value="0.000"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="11300" Value="0.000"/>
+      <Term T="15250" Value="0.000"/>
+      <Term T="45550" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+    </PivotY>
+    <Alpha>
+      <Term T="15250" Value="1.000"/>
+      <Term T="15950" Value="0.000"/>
+      <Term T="16000" Value="1.000"/>
+    </Alpha>
+    <Color>
+      <Term T="15250" Value="16777215"/>
+      <Term T="15950" Value="16777215"/>
+      <Term T="16000" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="15250" Value="0"/>
+      <Term T="15950" Value="0"/>
+      <Term T="16000" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="11300" Value="CutScenes\Intro\02.ani"/>
+      <Term T="15950" Value=""/>
+      <Term T="45600" Value="CutScenes\Intro\10.ani"/>
+      <Term T="55800" Value=""/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="11300" Value="False"/>
+      <Term T="15950" Value="False"/>
+      <Term T="45600" Value="False"/>
+      <Term T="55800" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="11300" Value="0.000"/>
+      <Term T="15950" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="11300" Value="0.000"/>
+      <Term T="15950" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="11300" Value="0.000"/>
+      <Term T="15950" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="11300" Value="0.000"/>
+      <Term T="15950" Value="0.000"/>
+      <Term T="45600" Value="0.000"/>
+      <Term T="55800" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="11300" Value="False"/>
+      <Term T="15950" Value="False"/>
+      <Term T="45600" Value="False"/>
+      <Term T="55800" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="01_Toth" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="432.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="299.000"/>
+    </Y>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <GfxURL>
+      <Term T="0" Value="CutScenes\Intro\01.ani"/>
+      <Term T="12500" Value=""/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+      <Term T="12500" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+      <Term T="12500" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+      <Term T="12500" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+      <Term T="12500" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+      <Term T="12500" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+      <Term T="12500" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="Black" Visible="True" Locked="True" Mask="False">
+    <X>
+      <Term T="0" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="0" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="0" Value="4.020"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="0" Value="4.020"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="0" Value="0"/>
+      <Term T="17950" Value="0"/>
+      <Term T="18550" Value="0"/>
+      <Term T="19100" Value="0"/>
+      <Term T="23000" Value="0"/>
+      <Term T="23550" Value="0"/>
+      <Term T="24100" Value="0"/>
+      <Term T="30300" Value="0"/>
+      <Term T="30950" Value="0"/>
+      <Term T="31450" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="44350" Value="0"/>
+      <Term T="44900" Value="0"/>
+      <Term T="44950" Value="0"/>
+      <Term T="45600" Value="0"/>
+      <Term T="46150" Value="0"/>
+      <Term T="55200" Value="0"/>
+      <Term T="55800" Value="0"/>
+      <Term T="56350" Value="0"/>
+      <Term T="56400" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="0" Value="0.000"/>
+      <Term T="17950" Value="0.000"/>
+      <Term T="18550" Value="1.000"/>
+      <Term T="19100" Value="0.000"/>
+      <Term T="23000" Value="0.000"/>
+      <Term T="23550" Value="1.000"/>
+      <Term T="24100" Value="0.000"/>
+      <Term T="30300" Value="0.000"/>
+      <Term T="30950" Value="1.000"/>
+      <Term T="31450" Value="0.000"/>
+      <Term T="43700" Value="0.000"/>
+      <Term T="44350" Value="1.000"/>
+      <Term T="44900" Value="0.000"/>
+      <Term T="44950" Value="0.000"/>
+      <Term T="45600" Value="1.000"/>
+      <Term T="46150" Value="0.000"/>
+      <Term T="55200" Value="0.000"/>
+      <Term T="55800" Value="1.000"/>
+      <Term T="56350" Value="0.000"/>
+      <Term T="56400" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="0" Value="16777215"/>
+      <Term T="17950" Value="16777215"/>
+      <Term T="18550" Value="16777215"/>
+      <Term T="19100" Value="16777215"/>
+      <Term T="23000" Value="16777215"/>
+      <Term T="23550" Value="16777215"/>
+      <Term T="24100" Value="16777215"/>
+      <Term T="30300" Value="16777215"/>
+      <Term T="30950" Value="16777215"/>
+      <Term T="31450" Value="16777215"/>
+      <Term T="43700" Value="16777215"/>
+      <Term T="44350" Value="16777215"/>
+      <Term T="44900" Value="16777215"/>
+      <Term T="44950" Value="16777215"/>
+      <Term T="45600" Value="16777215"/>
+      <Term T="46150" Value="16777215"/>
+      <Term T="55200" Value="16777215"/>
+      <Term T="55800" Value="16777215"/>
+      <Term T="56350" Value="16777215"/>
+      <Term T="56400" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="0" Value="0"/>
+      <Term T="17950" Value="0"/>
+      <Term T="18550" Value="0"/>
+      <Term T="19100" Value="0"/>
+      <Term T="23000" Value="0"/>
+      <Term T="23550" Value="0"/>
+      <Term T="24100" Value="0"/>
+      <Term T="30300" Value="0"/>
+      <Term T="30950" Value="0"/>
+      <Term T="31450" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="44350" Value="0"/>
+      <Term T="44900" Value="0"/>
+      <Term T="44950" Value="0"/>
+      <Term T="45600" Value="0"/>
+      <Term T="46150" Value="0"/>
+      <Term T="55200" Value="0"/>
+      <Term T="55800" Value="0"/>
+      <Term T="56350" Value="0"/>
+      <Term T="56400" Value="0"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="CutScenes\Black.jp2"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="FX" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="399.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="285.000"/>
+    </Y>
+    <TextureFilter>
+      <Term T="0" Value="0"/>
+      <Term T="500" Value="0"/>
+      <Term T="67250" Value="0"/>
+      <Term T="68250" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="0" Value="0.000"/>
+      <Term T="500" Value="0.800"/>
+      <Term T="67250" Value="0.800"/>
+      <Term T="68250" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="0" Value="16777215"/>
+      <Term T="500" Value="16775900"/>
+      <Term T="67250" Value="16775900"/>
+      <Term T="68250" Value="16775900"/>
+    </Color>
+    <Blending>
+      <Term T="0" Value="5"/>
+      <Term T="500" Value="5"/>
+      <Term T="67250" Value="5"/>
+      <Term T="68250" Value="5"/>
+    </Blending>
+    <GfxURL>
+      <Term T="0" Value="CutScenes\OldMovieGrain.ani"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="LetterBoxes" Visible="True" Locked="True" Mask="False">
+    <X>
+      <Term T="0" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+    </Y>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+    </PivotY>
+    <GfxURL>
+      <Term T="0" Value="CutScenes\LetterBoxes.ani"/>
+      <Term T="66200" Value="CutScenes\LetterBoxesOff.ani"/>
+    </GfxURL>
+    <SpriteClipping>
+      <Term T="0" Value="False"/>
+      <Term T="66200" Value="False"/>
+    </SpriteClipping>
+    <SpriteLeft>
+      <Term T="0" Value="0.000"/>
+      <Term T="66200" Value="0.000"/>
+    </SpriteLeft>
+    <SpriteTop>
+      <Term T="0" Value="0.000"/>
+      <Term T="66200" Value="0.000"/>
+    </SpriteTop>
+    <SpriteRight>
+      <Term T="0" Value="0.000"/>
+      <Term T="66200" Value="0.000"/>
+    </SpriteRight>
+    <SpriteBottom>
+      <Term T="0" Value="0.000"/>
+      <Term T="66200" Value="0.000"/>
+    </SpriteBottom>
+    <Grayscale>
+      <Term T="0" Value="False"/>
+      <Term T="66200" Value="False"/>
+    </Grayscale>
+  </Channel>
+  <Channel ClassId="LiveText" Caption="TxtDates" Visible="True" Locked="True" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+      <Term T="11300" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="11300" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="556.000"/>
+      <Term T="11300" Value="556.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="11300" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="11300" Value="0.800"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="11300" Value="0.800"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="11300" Value="0"/>
+      <Term T="11850" Value="0"/>
+      <Term T="13800" Value="0"/>
+      <Term T="15050" Value="0"/>
+      <Term T="25550" Value="0"/>
+      <Term T="26100" Value="0"/>
+      <Term T="29600" Value="0"/>
+      <Term T="30850" Value="0"/>
+      <Term T="38900" Value="0"/>
+      <Term T="39450" Value="0"/>
+      <Term T="42450" Value="0"/>
+      <Term T="43700" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="11300" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="11300" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="11300" Value="0.000"/>
+      <Term T="11850" Value="1.000"/>
+      <Term T="13800" Value="1.000"/>
+      <Term T="15050" Value="0.000"/>
+      <Term T="25550" Value="0.000"/>
+      <Term T="26100" Value="1.000"/>
+      <Term T="29600" Value="1.000"/>
+      <Term T="30850" Value="0.000"/>
+      <Term T="38900" Value="0.000"/>
+      <Term T="39450" Value="1.000"/>
+      <Term T="42450" Value="1.000"/>
+      <Term T="43700" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="11300" Value="16777215"/>
+      <Term T="11850" Value="16777215"/>
+      <Term T="13800" Value="16777215"/>
+      <Term T="15050" Value="16777215"/>
+      <Term T="25550" Value="16777215"/>
+      <Term T="26100" Value="16777215"/>
+      <Term T="29600" Value="16777215"/>
+      <Term T="30850" Value="16777215"/>
+      <Term T="38900" Value="16777215"/>
+      <Term T="39450" Value="16777215"/>
+      <Term T="42450" Value="16777215"/>
+      <Term T="43700" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="11300" Value="0"/>
+      <Term T="11850" Value="0"/>
+      <Term T="13800" Value="0"/>
+      <Term T="15050" Value="0"/>
+      <Term T="25550" Value="0"/>
+      <Term T="26100" Value="0"/>
+      <Term T="29600" Value="0"/>
+      <Term T="30850" Value="0"/>
+      <Term T="38900" Value="0"/>
+      <Term T="39450" Value="0"/>
+      <Term T="42450" Value="0"/>
+      <Term T="43700" Value="0"/>
+    </Blending>
+    <FontURL>
+      <Term T="11300" Value="Big.fnt"/>
+      <Term T="25550" Value="Big.fnt"/>
+      <Term T="38900" Value="Big.fnt"/>
+    </FontURL>
+    <Align>
+      <Term T="11300" Value="2"/>
+      <Term T="25550" Value="2"/>
+      <Term T="38900" Value="2"/>
+    </Align>
+    <VAlign>
+      <Term T="11300" Value="0"/>
+      <Term T="25550" Value="0"/>
+      <Term T="38900" Value="0"/>
+    </VAlign>
+    <Data>
+      <Term T="11300" Value="$#Cinema#Egypt - 1940's$"/>
+      <Term T="25550" Value="$#Cinema#Scotland - 1960's$"/>
+      <Term T="38900" Value="$#Cinema#Monte Carlo - 1950's$"/>
+    </Data>
+    <Width>
+      <Term T="11300" Value="270.000"/>
+      <Term T="25550" Value="430.000"/>
+      <Term T="38900" Value="430.000"/>
+    </Width>
+    <Height>
+      <Term T="11300" Value="40.000"/>
+      <Term T="25550" Value="40.000"/>
+      <Term T="38900" Value="40.000"/>
+    </Height>
+  </Channel>
+  <Channel ClassId="LiveText" Caption="SubTitles" Visible="True" Locked="False" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+      <Term T="15050" Value="False"/>
+      <Term T="18550" Value="False"/>
+      <Term T="23550" Value="False"/>
+      <Term T="30900" Value="False"/>
+      <Term T="30950" Value="False"/>
+      <Term T="35600" Value="False"/>
+      <Term T="35650" Value="False"/>
+      <Term T="52400" Value="False"/>
+      <Term T="52450" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="15050" Value="400.000"/>
+      <Term T="18550" Value="400.000"/>
+      <Term T="23550" Value="400.000"/>
+      <Term T="30900" Value="400.000"/>
+      <Term T="30950" Value="400.000"/>
+      <Term T="35600" Value="400.000"/>
+      <Term T="35650" Value="400.000"/>
+      <Term T="52400" Value="400.000"/>
+      <Term T="52450" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="550.000"/>
+      <Term T="15050" Value="560.000"/>
+      <Term T="18550" Value="560.000"/>
+      <Term T="23550" Value="560.000"/>
+      <Term T="30900" Value="560.000"/>
+      <Term T="30950" Value="545.000"/>
+      <Term T="35600" Value="545.000"/>
+      <Term T="35650" Value="540.000"/>
+      <Term T="52400" Value="545.000"/>
+      <Term T="52450" Value="560.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="18500" Value="False"/>
+      <Term T="18550" Value="False"/>
+      <Term T="23500" Value="False"/>
+      <Term T="23550" Value="False"/>
+      <Term T="43650" Value="False"/>
+      <Term T="43700" Value="False"/>
+      <Term T="45550" Value="False"/>
+      <Term T="45600" Value="False"/>
+      <Term T="55750" Value="False"/>
+      <Term T="55800" Value="False"/>
+      <Term T="59000" Value="False"/>
+      <Term T="59050" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="18500" Value="1.000"/>
+      <Term T="18550" Value="0.900"/>
+      <Term T="23500" Value="0.900"/>
+      <Term T="23550" Value="1.000"/>
+      <Term T="43650" Value="1.000"/>
+      <Term T="43700" Value="0.900"/>
+      <Term T="45550" Value="0.900"/>
+      <Term T="45600" Value="1.000"/>
+      <Term T="55750" Value="1.000"/>
+      <Term T="55800" Value="0.900"/>
+      <Term T="59000" Value="0.900"/>
+      <Term T="59050" Value="0.880"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="18500" Value="1.000"/>
+      <Term T="18550" Value="0.900"/>
+      <Term T="23500" Value="0.900"/>
+      <Term T="23550" Value="1.000"/>
+      <Term T="43650" Value="1.000"/>
+      <Term T="43700" Value="0.900"/>
+      <Term T="45550" Value="0.900"/>
+      <Term T="45600" Value="1.000"/>
+      <Term T="55750" Value="1.000"/>
+      <Term T="55800" Value="0.900"/>
+      <Term T="59000" Value="0.900"/>
+      <Term T="59050" Value="0.880"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="15050" Value="0"/>
+      <Term T="15550" Value="0"/>
+      <Term T="17950" Value="0"/>
+      <Term T="18550" Value="0"/>
+      <Term T="19100" Value="0"/>
+      <Term T="23000" Value="0"/>
+      <Term T="23550" Value="0"/>
+      <Term T="24100" Value="0"/>
+      <Term T="24450" Value="0"/>
+      <Term T="25550" Value="0"/>
+      <Term T="30950" Value="0"/>
+      <Term T="31450" Value="0"/>
+      <Term T="35050" Value="0"/>
+      <Term T="35650" Value="0"/>
+      <Term T="36150" Value="0"/>
+      <Term T="36500" Value="0"/>
+      <Term T="37100" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="44350" Value="0"/>
+      <Term T="44950" Value="0"/>
+      <Term T="45600" Value="0"/>
+      <Term T="46150" Value="0"/>
+      <Term T="51800" Value="0"/>
+      <Term T="52450" Value="0"/>
+      <Term T="53000" Value="0"/>
+      <Term T="55200" Value="0"/>
+      <Term T="55800" Value="0"/>
+      <Term T="56350" Value="0"/>
+      <Term T="58050" Value="0"/>
+      <Term T="58650" Value="0"/>
+      <Term T="59050" Value="0"/>
+      <Term T="59550" Value="0"/>
+      <Term T="65600" Value="0"/>
+      <Term T="66200" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="15050" Value="0.500"/>
+      <Term T="18550" Value="0.500"/>
+      <Term T="23550" Value="0.500"/>
+      <Term T="30900" Value="0.500"/>
+      <Term T="30950" Value="0.500"/>
+      <Term T="35600" Value="0.500"/>
+      <Term T="35650" Value="0.500"/>
+      <Term T="52400" Value="0.500"/>
+      <Term T="52450" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="15050" Value="0.500"/>
+      <Term T="18550" Value="0.500"/>
+      <Term T="23550" Value="0.500"/>
+      <Term T="30900" Value="0.500"/>
+      <Term T="30950" Value="0.500"/>
+      <Term T="35600" Value="0.500"/>
+      <Term T="35650" Value="0.500"/>
+      <Term T="52400" Value="0.500"/>
+      <Term T="52450" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="15050" Value="0.000"/>
+      <Term T="15550" Value="1.000"/>
+      <Term T="17950" Value="1.000"/>
+      <Term T="18550" Value="0.000"/>
+      <Term T="19100" Value="1.000"/>
+      <Term T="23000" Value="1.000"/>
+      <Term T="23550" Value="0.000"/>
+      <Term T="24100" Value="1.000"/>
+      <Term T="24450" Value="1.000"/>
+      <Term T="25550" Value="0.000"/>
+      <Term T="30950" Value="0.000"/>
+      <Term T="31450" Value="1.000"/>
+      <Term T="35050" Value="1.000"/>
+      <Term T="35650" Value="0.000"/>
+      <Term T="36150" Value="1.000"/>
+      <Term T="36500" Value="1.000"/>
+      <Term T="37100" Value="0.000"/>
+      <Term T="43700" Value="0.000"/>
+      <Term T="44350" Value="1.000"/>
+      <Term T="44950" Value="1.000"/>
+      <Term T="45600" Value="0.000"/>
+      <Term T="46150" Value="1.000"/>
+      <Term T="51800" Value="1.000"/>
+      <Term T="52450" Value="0.000"/>
+      <Term T="53000" Value="1.000"/>
+      <Term T="55200" Value="1.000"/>
+      <Term T="55800" Value="0.000"/>
+      <Term T="56350" Value="1.000"/>
+      <Term T="58050" Value="1.000"/>
+      <Term T="58650" Value="0.000"/>
+      <Term T="59050" Value="0.000"/>
+      <Term T="59550" Value="1.000"/>
+      <Term T="65600" Value="1.000"/>
+      <Term T="66200" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="15050" Value="16777215"/>
+      <Term T="15550" Value="16777215"/>
+      <Term T="17950" Value="16777215"/>
+      <Term T="18550" Value="16777215"/>
+      <Term T="19100" Value="16777215"/>
+      <Term T="23000" Value="16777215"/>
+      <Term T="23550" Value="16777215"/>
+      <Term T="24100" Value="16777215"/>
+      <Term T="24450" Value="16777215"/>
+      <Term T="25550" Value="16777215"/>
+      <Term T="30950" Value="16777215"/>
+      <Term T="31450" Value="16777215"/>
+      <Term T="35050" Value="16777215"/>
+      <Term T="35650" Value="16777215"/>
+      <Term T="36150" Value="16777215"/>
+      <Term T="36500" Value="16777215"/>
+      <Term T="37100" Value="16777215"/>
+      <Term T="43700" Value="16777215"/>
+      <Term T="44350" Value="16777215"/>
+      <Term T="44950" Value="16777215"/>
+      <Term T="45600" Value="16777215"/>
+      <Term T="46150" Value="16777215"/>
+      <Term T="51800" Value="16777215"/>
+      <Term T="52450" Value="16777215"/>
+      <Term T="53000" Value="16777215"/>
+      <Term T="55200" Value="16777215"/>
+      <Term T="55800" Value="16777215"/>
+      <Term T="56350" Value="16777215"/>
+      <Term T="58050" Value="16777215"/>
+      <Term T="58650" Value="16777215"/>
+      <Term T="59050" Value="16777215"/>
+      <Term T="59550" Value="16777215"/>
+      <Term T="65600" Value="16777215"/>
+      <Term T="66200" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="15050" Value="0"/>
+      <Term T="15550" Value="0"/>
+      <Term T="17950" Value="0"/>
+      <Term T="18550" Value="0"/>
+      <Term T="19100" Value="0"/>
+      <Term T="23000" Value="0"/>
+      <Term T="23550" Value="0"/>
+      <Term T="24100" Value="0"/>
+      <Term T="24450" Value="0"/>
+      <Term T="25550" Value="0"/>
+      <Term T="30950" Value="0"/>
+      <Term T="31450" Value="0"/>
+      <Term T="35050" Value="0"/>
+      <Term T="35650" Value="0"/>
+      <Term T="36150" Value="0"/>
+      <Term T="36500" Value="0"/>
+      <Term T="37100" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="44350" Value="0"/>
+      <Term T="44950" Value="0"/>
+      <Term T="45600" Value="0"/>
+      <Term T="46150" Value="0"/>
+      <Term T="51800" Value="0"/>
+      <Term T="52450" Value="0"/>
+      <Term T="53000" Value="0"/>
+      <Term T="55200" Value="0"/>
+      <Term T="55800" Value="0"/>
+      <Term T="56350" Value="0"/>
+      <Term T="58050" Value="0"/>
+      <Term T="58650" Value="0"/>
+      <Term T="59050" Value="0"/>
+      <Term T="59550" Value="0"/>
+      <Term T="65600" Value="0"/>
+      <Term T="66200" Value="0"/>
+    </Blending>
+    <FontURL>
+      <Term T="15050" Value="TxtBig.fnt"/>
+      <Term T="18550" Value="TxtBig.fnt"/>
+      <Term T="23550" Value="TxtBig.fnt"/>
+      <Term T="30950" Value="TxtBig.fnt"/>
+      <Term T="35650" Value="TxtBig.fnt"/>
+      <Term T="43700" Value="TxtBig.fnt"/>
+      <Term T="45600" Value="TxtBig.fnt"/>
+      <Term T="52450" Value="TxtBig.fnt"/>
+      <Term T="55800" Value="TxtBig.fnt"/>
+      <Term T="59050" Value="TxtBig.fnt"/>
+    </FontURL>
+    <Align>
+      <Term T="15050" Value="2"/>
+      <Term T="18550" Value="2"/>
+      <Term T="23550" Value="2"/>
+      <Term T="30950" Value="2"/>
+      <Term T="35650" Value="2"/>
+      <Term T="43700" Value="2"/>
+      <Term T="45600" Value="2"/>
+      <Term T="52450" Value="2"/>
+      <Term T="55800" Value="2"/>
+      <Term T="59050" Value="2"/>
+    </Align>
+    <VAlign>
+      <Term T="15050" Value="0"/>
+      <Term T="18550" Value="0"/>
+      <Term T="23550" Value="0"/>
+      <Term T="30950" Value="0"/>
+      <Term T="35650" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="45600" Value="0"/>
+      <Term T="52450" Value="0"/>
+      <Term T="55800" Value="0"/>
+      <Term T="59050" Value="0"/>
+    </VAlign>
+    <Data>
+      <Term T="15050" Value="$#Cinema#Stop him!$"/>
+      <Term T="18550" Value="$#Cinema#Forget about me. Don’t let this orb fall into their hands!$"/>
+      <Term T="23550" Value="$#Cinema#Hang on, John. We'll get him to the doctor.$"/>
+      <Term T="30950" Value="$#Cinema#I can't believe my teacher, &quot;Mr. Busy-Work&quot;, is making me do this!$"/>
+      <Term T="35650" Value="$#Cinema#He knows I can translate this stuff in my sleep.$"/>
+      <Term T="43700" Value="$#Cinema#My probability theorem works. All calculations are correct.$"/>
+      <Term T="45600" Value="$#Cinema#Sorry, Cain Hisster. A guy could get into real trouble if they$"/>
+      <Term T="52450" Value="$#Cinema#Didn’t your equation teach you, the house always wins?$"/>
+      <Term T="55800" Value="$#Cinema#Gotta love chaos theory. It's all the rage at the university.$"/>
+      <Term T="59050" Value="$#Cinema#At a place and time, seldom of our own choosing, paths combine.$"/>
+    </Data>
+    <Width>
+      <Term T="15050" Value="270.000"/>
+      <Term T="18550" Value="780.000"/>
+      <Term T="23550" Value="780.000"/>
+      <Term T="30950" Value="760.000"/>
+      <Term T="35650" Value="790.000"/>
+      <Term T="43700" Value="850.000"/>
+      <Term T="45600" Value="790.000"/>
+      <Term T="52450" Value="880.000"/>
+      <Term T="55800" Value="880.000"/>
+      <Term T="59050" Value="880.000"/>
+    </Width>
+    <Height>
+      <Term T="15050" Value="40.000"/>
+      <Term T="18550" Value="40.000"/>
+      <Term T="23550" Value="40.000"/>
+      <Term T="30950" Value="40.000"/>
+      <Term T="35650" Value="40.000"/>
+      <Term T="43700" Value="40.000"/>
+      <Term T="45600" Value="40.000"/>
+      <Term T="52450" Value="40.000"/>
+      <Term T="55800" Value="40.000"/>
+      <Term T="59050" Value="40.000"/>
+    </Height>
+  </Channel>
+  <Channel ClassId="LiveText" Caption="SubTitles02" Visible="True" Locked="False" Mask="False">
+    <SmoothMove>
+      <Term T="0" Value="False"/>
+      <Term T="35600" Value="False"/>
+      <Term T="35650" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="35600" Value="400.000"/>
+      <Term T="35650" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="550.000"/>
+      <Term T="35600" Value="545.009"/>
+      <Term T="35650" Value="570.000"/>
+    </Y>
+    <SmoothScaling>
+      <Term T="43650" Value="False"/>
+      <Term T="43700" Value="False"/>
+      <Term T="45550" Value="False"/>
+      <Term T="45600" Value="False"/>
+    </SmoothScaling>
+    <ScaleX>
+      <Term T="43650" Value="1.000"/>
+      <Term T="43700" Value="0.900"/>
+      <Term T="45550" Value="0.900"/>
+      <Term T="45600" Value="1.000"/>
+    </ScaleX>
+    <ScaleY>
+      <Term T="43650" Value="1.000"/>
+      <Term T="43700" Value="0.900"/>
+      <Term T="45550" Value="0.900"/>
+      <Term T="45600" Value="1.000"/>
+    </ScaleY>
+    <TextureFilter>
+      <Term T="35650" Value="0"/>
+      <Term T="36150" Value="0"/>
+      <Term T="36500" Value="0"/>
+      <Term T="37100" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="44350" Value="0"/>
+      <Term T="44950" Value="0"/>
+      <Term T="45600" Value="0"/>
+      <Term T="46150" Value="0"/>
+      <Term T="51800" Value="0"/>
+      <Term T="52450" Value="0"/>
+    </TextureFilter>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="35600" Value="0.500"/>
+      <Term T="35650" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="35600" Value="0.500"/>
+      <Term T="35650" Value="0.500"/>
+    </PivotY>
+    <Alpha>
+      <Term T="35650" Value="0.000"/>
+      <Term T="36150" Value="1.000"/>
+      <Term T="36500" Value="1.000"/>
+      <Term T="37100" Value="0.000"/>
+      <Term T="43700" Value="0.000"/>
+      <Term T="44350" Value="1.000"/>
+      <Term T="44950" Value="1.000"/>
+      <Term T="45600" Value="0.000"/>
+      <Term T="46150" Value="1.000"/>
+      <Term T="51800" Value="1.000"/>
+      <Term T="52450" Value="0.000"/>
+    </Alpha>
+    <Color>
+      <Term T="35650" Value="16777215"/>
+      <Term T="36150" Value="16777215"/>
+      <Term T="36500" Value="16777215"/>
+      <Term T="37100" Value="16777215"/>
+      <Term T="43700" Value="16777215"/>
+      <Term T="44350" Value="16777215"/>
+      <Term T="44950" Value="16777215"/>
+      <Term T="45600" Value="16777215"/>
+      <Term T="46150" Value="16777215"/>
+      <Term T="51800" Value="16777215"/>
+      <Term T="52450" Value="16777215"/>
+    </Color>
+    <Blending>
+      <Term T="35650" Value="0"/>
+      <Term T="36150" Value="0"/>
+      <Term T="36500" Value="0"/>
+      <Term T="37100" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="44350" Value="0"/>
+      <Term T="44950" Value="0"/>
+      <Term T="45600" Value="0"/>
+      <Term T="46150" Value="0"/>
+      <Term T="51800" Value="0"/>
+      <Term T="52450" Value="0"/>
+    </Blending>
+    <FontURL>
+      <Term T="35650" Value="TxtBig.fnt"/>
+      <Term T="43700" Value="TxtBig.fnt"/>
+      <Term T="45600" Value="TxtBig.fnt"/>
+    </FontURL>
+    <Align>
+      <Term T="35650" Value="2"/>
+      <Term T="43700" Value="2"/>
+      <Term T="45600" Value="2"/>
+    </Align>
+    <VAlign>
+      <Term T="35650" Value="0"/>
+      <Term T="43700" Value="0"/>
+      <Term T="45600" Value="0"/>
+    </VAlign>
+    <Data>
+      <Term T="35650" Value="$#Cinema#These sheep get more excitement than I do.$"/>
+      <Term T="43700" Value="$#Cinema#This should break your boss’s back… 23 red!$"/>
+      <Term T="45600" Value="$#Cinema#were to allow a big payout like that to happen.$"/>
+    </Data>
+    <Width>
+      <Term T="35650" Value="790.000"/>
+      <Term T="43700" Value="850.000"/>
+      <Term T="45600" Value="790.000"/>
+    </Width>
+    <Height>
+      <Term T="35650" Value="40.000"/>
+      <Term T="43700" Value="40.000"/>
+      <Term T="45600" Value="40.000"/>
+    </Height>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="KeyStop" Visible="True" Locked="False" Mask="False">
+    <SmoothMove>
+      <Term T="24150" Value="False"/>
+      <Term T="36500" Value="False"/>
+      <Term T="44950" Value="False"/>
+      <Term T="58050" Value="False"/>
+      <Term T="64200" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="0" Value="400.000"/>
+      <Term T="24150" Value="400.000"/>
+      <Term T="36500" Value="400.000"/>
+      <Term T="44950" Value="400.000"/>
+      <Term T="58050" Value="400.000"/>
+      <Term T="64200" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="0" Value="300.000"/>
+      <Term T="24150" Value="300.000"/>
+      <Term T="36500" Value="300.000"/>
+      <Term T="44950" Value="300.000"/>
+      <Term T="58050" Value="300.000"/>
+      <Term T="64200" Value="300.000"/>
+    </Y>
+    <PivotX>
+      <Term T="0" Value="0.500"/>
+      <Term T="24150" Value="0.500"/>
+      <Term T="36500" Value="0.500"/>
+      <Term T="44950" Value="0.500"/>
+      <Term T="58050" Value="0.500"/>
+      <Term T="64200" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="0" Value="0.500"/>
+      <Term T="24150" Value="0.500"/>
+      <Term T="36500" Value="0.500"/>
+      <Term T="44950" Value="0.500"/>
+      <Term T="58050" Value="0.500"/>
+      <Term T="64200" Value="0.500"/>
+    </PivotY>
+  </Channel>
+  <Channel ClassId="LivePicture" Caption="SkipHidder" Visible="True" Locked="False" Mask="False">
+    <SmoothMove>
+      <Term T="66200" Value="False"/>
+    </SmoothMove>
+    <X>
+      <Term T="66200" Value="400.000"/>
+    </X>
+    <Y>
+      <Term T="66200" Value="300.000"/>
+    </Y>
+    <PivotX>
+      <Term T="66200" Value="0.500"/>
+    </PivotX>
+    <PivotY>
+      <Term T="66200" Value="0.500"/>
+    </PivotY>
+  </Channel>
+  <Channel ClassId="LiveAudio" Caption="Audio" Visible="True" Locked="False" Mask="False">
+    <AudioURL>
+      <Term T="50" Value="Music\Intro\IntroBeg.ogg"/>
+      <Term T="11350" Value="Music\Intro\IntroEgypt.ogg"/>
+      <Term T="25200" Value="Music\Intro\IntroScotland.ogg"/>
+      <Term T="39050" Value="Music\Intro\IntroMonteCarlo.ogg"/>
+      <Term T="58650" Value="Music\Intro\IntroEnding.ogg"/>
+    </AudioURL>
+    <Volume>
+      <Term T="50" Value="100"/>
+      <Term T="11350" Value="100"/>
+      <Term T="25200" Value="100"/>
+      <Term T="39050" Value="100"/>
+      <Term T="58650" Value="100.000"/>
+    </Volume>
+    <Pan>
+      <Term T="50" Value="0"/>
+      <Term T="11350" Value="0"/>
+      <Term T="25200" Value="0"/>
+      <Term T="39050" Value="0"/>
+      <Term T="58650" Value="0"/>
+    </Pan>
+    <IsMusic>
+      <Term T="50" Value="True"/>
+      <Term T="11350" Value="True"/>
+      <Term T="25200" Value="True"/>
+      <Term T="39050" Value="True"/>
+      <Term T="58650" Value="True"/>
+    </IsMusic>
+    <IsLooped>
+      <Term T="50" Value="False"/>
+      <Term T="11350" Value="True"/>
+      <Term T="25200" Value="True"/>
+      <Term T="39050" Value="True"/>
+      <Term T="58650" Value="False"/>
+    </IsLooped>
+    <CrossFadeTime>
+      <Term T="50" Value="50"/>
+      <Term T="11350" Value="50"/>
+      <Term T="25200" Value="1000"/>
+      <Term T="39050" Value="1500"/>
+      <Term T="58650" Value="1500.000"/>
+    </CrossFadeTime>
+    <UnbindSound>
+      <Term T="50" Value="-1"/>
+      <Term T="11350" Value="-1"/>
+      <Term T="25200" Value="-1"/>
+      <Term T="39050" Value="-1"/>
+      <Term T="58650" Value="True"/>
+    </UnbindSound>
+  </Channel>
+</Animation>

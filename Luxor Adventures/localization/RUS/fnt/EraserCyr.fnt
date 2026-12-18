@@ -1,0 +1,1180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Font
+  Height="48"
+  SpriteURL="fonts\Eraser Cyr.png"
+  Color="4294967295"
+  SystemFontSettings="Name: DS Eraser Cyr (RUSSIAN_CHARSET), Size: 30, Style: []"
+>
+  <Char X="0" Y="0" W="27" H="48" L="0" T="1" R="0" B="1">0</Char>
+  <Char X="27" Y="0" W="11" H="48" L="1" T="1" R="0" B="1">1</Char>
+  <Char X="38" Y="0" W="27" H="48" L="1" T="1" R="1" B="1">2</Char>
+  <Char X="65" Y="0" W="27" H="48" L="1" T="1" R="1" B="1">3</Char>
+  <Char X="92" Y="0" W="27" H="48" L="1" T="1" R="0" B="1">4</Char>
+  <Char X="119" Y="0" W="28" H="48" L="1" T="1" R="0" B="1">5</Char>
+  <Char X="147" Y="0" W="33" H="48" L="1" T="1" R="1" B="1">6</Char>
+  <Char X="180" Y="0" W="22" H="48" L="1" T="1" R="0" B="1">7</Char>
+  <Char X="202" Y="0" W="27" H="48" L="0" T="1" R="0" B="1">8</Char>
+  <Char X="229" Y="0" W="25" H="48" L="0" T="1" R="0" B="1">9</Char>
+  <Char X="254" Y="0" W="26" H="48" L="0" T="1" R="0" B="1">A</Char>
+  <Char X="280" Y="0" W="24" H="48" L="1" T="1" R="0" B="1">B</Char>
+  <Char X="304" Y="0" W="33" H="48" L="0" T="1" R="0" B="1">C</Char>
+  <Char X="337" Y="0" W="31" H="48" L="1" T="1" R="1" B="1">D</Char>
+  <Char X="368" Y="0" W="28" H="48" L="1" T="1" R="1" B="1">E</Char>
+  <Char X="396" Y="0" W="30" H="48" L="1" T="1" R="1" B="1">F</Char>
+  <Char X="426" Y="0" W="30" H="48" L="0" T="1" R="1" B="1">G</Char>
+  <Char X="456" Y="0" W="28" H="48" L="1" T="1" R="0" B="1">H</Char>
+  <Char X="484" Y="0" W="13" H="48" L="1" T="1" R="0" B="1">I</Char>
+  <Char X="497" Y="0" W="22" H="48" L="0" T="1" R="0" B="1">J</Char>
+  <Char X="519" Y="0" W="32" H="48" L="1" T="1" R="1" B="1">K</Char>
+  <Char X="551" Y="0" W="24" H="48" L="0" T="1" R="1" B="1">L</Char>
+  <Char X="575" Y="0" W="45" H="48" L="1" T="1" R="1" B="1">M</Char>
+  <Char X="620" Y="0" W="32" H="48" L="1" T="1" R="1" B="1">N</Char>
+  <Char X="652" Y="0" W="30" H="48" L="1" T="1" R="2" B="1">O</Char>
+  <Char X="682" Y="0" W="31" H="48" L="0" T="1" R="0" B="1">P</Char>
+  <Char X="713" Y="0" W="42" H="48" L="0" T="1" R="1" B="1">Q</Char>
+  <Char X="755" Y="0" W="34" H="48" L="1" T="1" R="0" B="1">R</Char>
+  <Char X="789" Y="0" W="27" H="48" L="0" T="1" R="0" B="1">S</Char>
+  <Char X="816" Y="0" W="30" H="48" L="1" T="1" R="0" B="1">T</Char>
+  <Char X="846" Y="0" W="34" H="48" L="2" T="1" R="1" B="1">U</Char>
+  <Char X="880" Y="0" W="35" H="48" L="1" T="1" R="0" B="1">V</Char>
+  <Char X="915" Y="0" W="34" H="48" L="1" T="1" R="0" B="1">W</Char>
+  <Char X="949" Y="0" W="25" H="48" L="0" T="1" R="1" B="1">X</Char>
+  <Char X="974" Y="0" W="22" H="48" L="0" T="1" R="1" B="1">Y</Char>
+  <Char X="0" Y="48" W="31" H="48" L="1" T="1" R="1" B="1">Z</Char>
+  <Char X="31" Y="48" W="26" H="48" L="0" T="1" R="0" B="1">a</Char>
+  <Char X="57" Y="48" W="24" H="48" L="1" T="1" R="0" B="1">b</Char>
+  <Char X="81" Y="48" W="33" H="48" L="0" T="1" R="0" B="1">c</Char>
+  <Char X="114" Y="48" W="31" H="48" L="1" T="1" R="1" B="1">d</Char>
+  <Char X="145" Y="48" W="28" H="48" L="1" T="1" R="1" B="1">e</Char>
+  <Char X="173" Y="48" W="30" H="48" L="1" T="1" R="1" B="1">f</Char>
+  <Char X="203" Y="48" W="30" H="48" L="0" T="1" R="1" B="1">g</Char>
+  <Char X="233" Y="48" W="28" H="48" L="1" T="1" R="0" B="1">h</Char>
+  <Char X="261" Y="48" W="13" H="48" L="1" T="1" R="0" B="1">i</Char>
+  <Char X="274" Y="48" W="22" H="48" L="0" T="1" R="0" B="1">j</Char>
+  <Char X="296" Y="48" W="32" H="48" L="1" T="1" R="1" B="1">k</Char>
+  <Char X="328" Y="48" W="24" H="48" L="0" T="1" R="1" B="1">l</Char>
+  <Char X="352" Y="48" W="45" H="48" L="1" T="1" R="1" B="1">m</Char>
+  <Char X="397" Y="48" W="32" H="48" L="1" T="1" R="1" B="1">n</Char>
+  <Char X="429" Y="48" W="30" H="48" L="1" T="1" R="2" B="1">o</Char>
+  <Char X="459" Y="48" W="31" H="48" L="0" T="1" R="0" B="1">p</Char>
+  <Char X="490" Y="48" W="42" H="48" L="0" T="1" R="1" B="1">q</Char>
+  <Char X="532" Y="48" W="34" H="48" L="1" T="1" R="0" B="1">r</Char>
+  <Char X="566" Y="48" W="27" H="48" L="0" T="1" R="0" B="1">s</Char>
+  <Char X="593" Y="48" W="30" H="48" L="1" T="1" R="0" B="1">t</Char>
+  <Char X="623" Y="48" W="34" H="48" L="2" T="1" R="1" B="1">u</Char>
+  <Char X="657" Y="48" W="35" H="48" L="1" T="1" R="0" B="1">v</Char>
+  <Char X="692" Y="48" W="34" H="48" L="1" T="1" R="0" B="1">w</Char>
+  <Char X="726" Y="48" W="25" H="48" L="0" T="1" R="1" B="1">x</Char>
+  <Char X="751" Y="48" W="22" H="48" L="0" T="1" R="1" B="1">y</Char>
+  <Char X="773" Y="48" W="31" H="48" L="1" T="1" R="1" B="1">z</Char>
+  <Char X="804" Y="48" W="11" H="48" L="0" T="1" R="0" B="1">!</Char>
+  <Char X="815" Y="48" W="15" H="48" L="1" T="1" R="0" B="1">&quot;</Char>
+  <Char X="830" Y="48" W="24" H="48" L="1" T="1" R="0" B="1">#</Char>
+  <Char X="854" Y="48" W="20" H="48" L="0" T="1" R="0" B="1">$</Char>
+  <Char X="874" Y="48" W="26" H="48" L="0" T="1" R="0" B="1">%</Char>
+  <Char X="900" Y="48" W="23" H="48" L="0" T="1" R="1" B="1">&amp;</Char>
+  <Char X="923" Y="48" W="23" H="48" L="1" T="1" R="0" B="1">ˆ</Char>
+  <Char X="946" Y="48" W="10" H="48" L="1" T="1" R="1" B="1">‘</Char>
+  <Char X="956" Y="48" W="9" H="48" L="1" T="1" R="0" B="1">’</Char>
+  <Char X="965" Y="48" W="16" H="48" L="1" T="1" R="0" B="1">“</Char>
+  <Char X="981" Y="48" W="15" H="48" L="1" T="1" R="0" B="1">”</Char>
+  <Char X="996" Y="48" W="26" H="48" L="-1" T="1" R="-1" B="1">´</Char>
+  <Char X="0" Y="96" W="33" H="48" L="1" T="1" R="1" B="1">˜</Char>
+  <Char X="33" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">`</Char>
+  <Char X="59" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">'</Char>
+  <Char X="85" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">„</Char>
+  <Char X="111" Y="96" W="17" H="48" L="0" T="1" R="1" B="1">(</Char>
+  <Char X="128" Y="96" W="18" H="48" L="1" T="1" R="1" B="1">)</Char>
+  <Char X="146" Y="96" W="25" H="48" L="0" T="1" R="0" B="1">–</Char>
+  <Char X="171" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">—</Char>
+  <Char X="197" Y="96" W="28" H="48" L="0" T="1" R="1" B="1">*</Char>
+  <Char X="225" Y="96" W="24" H="48" L="1" T="1" R="0" B="1">+</Char>
+  <Char X="249" Y="96" W="23" H="48" L="0" T="1" R="0" B="1">-</Char>
+  <Char X="272" Y="96" W="26" H="48" L="0" T="1" R="1" B="1">÷</Char>
+  <Char X="298" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">~</Char>
+  <Char X="324" Y="96" W="9" H="48" L="1" T="1" R="0" B="1">,</Char>
+  <Char X="333" Y="96" W="9" H="48" L="1" T="1" R="0" B="1">.</Char>
+  <Char X="342" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">…</Char>
+  <Char X="368" Y="96" W="29" H="48" L="1" T="1" R="1" B="1">/</Char>
+  <Char X="397" Y="96" W="10" H="48" L="1" T="1" R="1" B="1">:</Char>
+  <Char X="407" Y="96" W="10" H="48" L="1" T="1" R="1" B="1">;</Char>
+  <Char X="417" Y="96" W="30" H="48" L="0" T="1" R="1" B="1">&lt;</Char>
+  <Char X="447" Y="96" W="30" H="48" L="1" T="1" R="0" B="1">&gt;</Char>
+  <Char X="477" Y="96" W="23" H="48" L="0" T="1" R="0" B="1">=</Char>
+  <Char X="500" Y="96" W="15" H="48" L="0" T="1" R="0" B="1">?</Char>
+  <Char X="515" Y="96" W="26" H="48" L="0" T="1" R="1" B="1">@</Char>
+  <Char X="541" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">[</Char>
+  <Char X="567" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">]</Char>
+  <Char X="593" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">\</Char>
+  <Char X="619" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">^</Char>
+  <Char X="645" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">_</Char>
+  <Char X="671" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">¯</Char>
+  <Char X="697" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">{</Char>
+  <Char X="723" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">}</Char>
+  <Char X="749" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">|</Char>
+  <Char X="775" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">€</Char>
+  <Char X="801" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">‚</Char>
+  <Char X="827" Y="96" W="10" H="48" L="1" T="1" R="1" B="1">ƒ</Char>
+  <Char X="837" Y="96" W="23" H="48" L="0" T="1" R="0" B="1">‹</Char>
+  <Char X="860" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">›</Char>
+  <Char X="886" Y="96" W="9" H="48" L="1" T="1" R="0" B="1">•</Char>
+  <Char X="895" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">§</Char>
+  <Char X="921" Y="96" W="28" H="48" L="1" T="1" R="1" B="1">«</Char>
+  <Char X="949" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">»</Char>
+  <Char X="975" Y="96" W="26" H="48" L="-1" T="1" R="-1" B="1">©</Char>
+  <Char X="0" Y="144" W="26" H="48" L="-1" T="1" R="-1" B="1">®</Char>
+  <Char X="26" Y="144" W="26" H="48" L="-1" T="1" R="-1" B="1">™</Char>
+  <Char X="52" Y="144" W="26" H="48" L="-1" T="1" R="-1" B="1">¨</Char>
+  <Char X="78" Y="144" W="26" H="48" L="-1" T="1" R="-1" B="1">°</Char>
+  <Char X="104" Y="144" W="26" H="48" L="-1" T="1" R="-1" B="1">¿</Char>
+  <Char X="130" Y="144" W="26" H="48" L="1" T="1" R="0" B="1">À</Char>
+  <Char X="156" Y="144" W="23" H="48" L="1" T="1" R="0" B="1">Á</Char>
+  <Char X="179" Y="144" W="24" H="48" L="1" T="1" R="0" B="1">Â</Char>
+  <Char X="203" Y="144" W="23" H="48" L="1" T="1" R="0" B="1">Ã</Char>
+  <Char X="226" Y="144" W="33" H="48" L="1" T="1" R="1" B="1">Ä</Char>
+  <Char X="259" Y="144" W="29" H="48" L="0" T="1" R="1" B="1">Å</Char>
+  <Char X="288" Y="144" W="35" H="48" L="1" T="1" R="1" B="1">Æ</Char>
+  <Char X="323" Y="144" W="24" H="48" L="1" T="1" R="0" B="1">Ç</Char>
+  <Char X="347" Y="144" W="31" H="48" L="1" T="1" R="0" B="1">È</Char>
+  <Char X="378" Y="144" W="31" H="48" L="1" T="1" R="0" B="1">É</Char>
+  <Char X="409" Y="144" W="32" H="48" L="1" T="1" R="1" B="1">Ê</Char>
+  <Char X="441" Y="144" W="35" H="48" L="1" T="1" R="0" B="1">Ë</Char>
+  <Char X="476" Y="144" W="45" H="48" L="1" T="1" R="1" B="1">Ì</Char>
+  <Char X="521" Y="144" W="28" H="48" L="1" T="1" R="0" B="1">Í</Char>
+  <Char X="549" Y="144" W="26" H="48" L="0" T="1" R="0" B="1">Î</Char>
+  <Char X="575" Y="144" W="25" H="48" L="0" T="1" R="1" B="1">Ï</Char>
+  <Char X="600" Y="144" W="31" H="48" L="0" T="1" R="0" B="1">Ð</Char>
+  <Char X="631" Y="144" W="33" H="48" L="0" T="1" R="0" B="1">Ñ</Char>
+  <Char X="664" Y="144" W="30" H="48" L="1" T="1" R="0" B="1">Ò</Char>
+  <Char X="694" Y="144" W="26" H="48" L="1" T="1" R="0" B="1">Ó</Char>
+  <Char X="720" Y="144" W="45" H="48" L="1" T="1" R="0" B="1">Ô</Char>
+  <Char X="765" Y="144" W="25" H="48" L="0" T="1" R="1" B="1">Õ</Char>
+  <Char X="790" Y="144" W="30" H="48" L="1" T="1" R="0" B="1">Ö</Char>
+  <Char X="820" Y="144" W="38" H="48" L="1" T="1" R="1" B="1">Ø</Char>
+  <Char X="858" Y="144" W="41" H="48" L="1" T="1" R="0" B="1">Ù</Char>
+  <Char X="899" Y="144" W="30" H="48" L="0" T="1" R="1" B="1">Ú</Char>
+  <Char X="929" Y="144" W="36" H="48" L="0" T="1" R="1" B="1">Û</Char>
+  <Char X="965" Y="144" W="26" H="48" L="0" T="1" R="1" B="1">Ü</Char>
+  <Char X="991" Y="144" W="33" H="48" L="0" T="1" R="0" B="1">Ý</Char>
+  <Char X="0" Y="192" W="41" H="48" L="1" T="1" R="1" B="1">Þ</Char>
+  <Char X="41" Y="192" W="25" H="48" L="0" T="1" R="1" B="1">ß</Char>
+  <Char X="66" Y="192" W="26" H="48" L="1" T="1" R="0" B="1">à</Char>
+  <Char X="92" Y="192" W="23" H="48" L="1" T="1" R="0" B="1">á</Char>
+  <Char X="115" Y="192" W="24" H="48" L="1" T="1" R="0" B="1">â</Char>
+  <Char X="139" Y="192" W="23" H="48" L="1" T="1" R="0" B="1">ã</Char>
+  <Char X="162" Y="192" W="33" H="48" L="1" T="1" R="1" B="1">ä</Char>
+  <Char X="195" Y="192" W="29" H="48" L="0" T="1" R="1" B="1">å</Char>
+  <Char X="224" Y="192" W="35" H="48" L="1" T="1" R="1" B="1">æ</Char>
+  <Char X="259" Y="192" W="24" H="48" L="1" T="1" R="0" B="1">ç</Char>
+  <Char X="283" Y="192" W="31" H="48" L="1" T="1" R="0" B="1">è</Char>
+  <Char X="314" Y="192" W="31" H="48" L="1" T="1" R="0" B="1">é</Char>
+  <Char X="345" Y="192" W="32" H="48" L="1" T="1" R="1" B="1">ê</Char>
+  <Char X="377" Y="192" W="35" H="48" L="1" T="1" R="0" B="1">ë</Char>
+  <Char X="412" Y="192" W="45" H="48" L="1" T="1" R="1" B="1">ì</Char>
+  <Char X="457" Y="192" W="28" H="48" L="1" T="1" R="0" B="1">í</Char>
+  <Char X="485" Y="192" W="26" H="48" L="0" T="1" R="0" B="1">î</Char>
+  <Char X="511" Y="192" W="25" H="48" L="0" T="1" R="1" B="1">ï</Char>
+  <Char X="536" Y="192" W="31" H="48" L="0" T="1" R="0" B="1">ð</Char>
+  <Char X="567" Y="192" W="33" H="48" L="0" T="1" R="0" B="1">ñ</Char>
+  <Char X="600" Y="192" W="30" H="48" L="1" T="1" R="0" B="1">ò</Char>
+  <Char X="630" Y="192" W="26" H="48" L="1" T="1" R="0" B="1">ó</Char>
+  <Char X="656" Y="192" W="45" H="48" L="1" T="1" R="0" B="1">ô</Char>
+  <Char X="701" Y="192" W="25" H="48" L="0" T="1" R="1" B="1">õ</Char>
+  <Char X="726" Y="192" W="30" H="48" L="1" T="1" R="0" B="1">ö</Char>
+  <Char X="756" Y="192" W="38" H="48" L="1" T="1" R="1" B="1">ø</Char>
+  <Char X="794" Y="192" W="41" H="48" L="1" T="1" R="0" B="1">ù</Char>
+  <Char X="835" Y="192" W="30" H="48" L="0" T="1" R="1" B="1">ú</Char>
+  <Char X="865" Y="192" W="36" H="48" L="0" T="1" R="1" B="1">û</Char>
+  <Char X="901" Y="192" W="26" H="48" L="0" T="1" R="1" B="1">ü</Char>
+  <Char X="927" Y="192" W="33" H="48" L="0" T="1" R="0" B="1">ý</Char>
+  <Char X="960" Y="192" W="41" H="48" L="1" T="1" R="1" B="1">þ</Char>
+  <Char X="0" Y="240" W="25" H="48" L="0" T="1" R="1" B="1">ÿ</Char>
+  <Char X="25" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">š</Char>
+  <Char X="51" Y="240" W="30" H="48" L="0" T="1" R="1" B="1">œ</Char>
+  <Char X="81" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">ž</Char>
+  <Char X="107" Y="240" W="25" H="48" L="0" T="1" R="1" B="1">Ÿ</Char>
+  <Char X="132" Y="240" W="32" H="48" L="1" T="1" R="1" B="1">Œ</Char>
+  <Char X="164" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">Ž</Char>
+  <Char X="190" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">Š</Char>
+  <Char X="216" Y="240" W="14" H="48" L="2" T="1" R="1" B="1">¡</Char>
+  <Char X="230" Y="240" W="25" H="48" L="0" T="1" R="1" B="1">¢</Char>
+  <Char X="255" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">£</Char>
+  <Char X="281" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">¤</Char>
+  <Char X="307" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">¥</Char>
+  <Char X="333" Y="240" W="26" H="48" L="-1" T="1" R="-1" B="1">µ</Char>
+  <Char X="359" Y="240" W="36" H="48" L="1" T="1" R="0" B="1">¶</Char>
+  <Char X="395" Y="240" W="3" H="48" L="1" T="1" R="-18" B="1"> </Char>
+  <Char X="398" Y="240" W="26" H="48" L="1" T="1" R="0" B="1">А</Char>
+  <Char X="424" Y="240" W="23" H="48" L="1" T="1" R="0" B="1">Б</Char>
+  <Char X="447" Y="240" W="24" H="48" L="1" T="1" R="0" B="1">В</Char>
+  <Char X="471" Y="240" W="23" H="48" L="1" T="1" R="0" B="1">Г</Char>
+  <Char X="494" Y="240" W="33" H="48" L="1" T="1" R="1" B="1">Д</Char>
+  <Char X="527" Y="240" W="29" H="48" L="0" T="1" R="1" B="1">Е</Char>
+  <Char X="556" Y="240" W="35" H="48" L="1" T="1" R="1" B="1">Ж</Char>
+  <Char X="591" Y="240" W="24" H="48" L="1" T="1" R="0" B="1">З</Char>
+  <Char X="615" Y="240" W="31" H="48" L="1" T="1" R="0" B="1">И</Char>
+  <Char X="646" Y="240" W="31" H="48" L="1" T="1" R="0" B="1">Й</Char>
+  <Char X="677" Y="240" W="32" H="48" L="1" T="1" R="1" B="1">К</Char>
+  <Char X="709" Y="240" W="35" H="48" L="1" T="1" R="0" B="1">Л</Char>
+  <Char X="744" Y="240" W="45" H="48" L="1" T="1" R="1" B="1">М</Char>
+  <Char X="789" Y="240" W="28" H="48" L="1" T="1" R="0" B="1">Н</Char>
+  <Char X="817" Y="240" W="26" H="48" L="0" T="1" R="0" B="1">О</Char>
+  <Char X="843" Y="240" W="25" H="48" L="0" T="1" R="1" B="1">П</Char>
+  <Char X="868" Y="240" W="31" H="48" L="0" T="1" R="0" B="1">Р</Char>
+  <Char X="899" Y="240" W="33" H="48" L="0" T="1" R="0" B="1">С</Char>
+  <Char X="932" Y="240" W="30" H="48" L="1" T="1" R="0" B="1">Т</Char>
+  <Char X="962" Y="240" W="26" H="48" L="1" T="1" R="0" B="1">У</Char>
+  <Char X="0" Y="288" W="45" H="48" L="1" T="1" R="0" B="1">Ф</Char>
+  <Char X="45" Y="288" W="25" H="48" L="0" T="1" R="1" B="1">Х</Char>
+  <Char X="70" Y="288" W="38" H="48" L="1" T="1" R="1" B="1">Ш</Char>
+  <Char X="108" Y="288" W="41" H="48" L="1" T="1" R="0" B="1">Щ</Char>
+  <Char X="149" Y="288" W="26" H="48" L="0" T="1" R="1" B="1">Ч</Char>
+  <Char X="175" Y="288" W="30" H="48" L="1" T="1" R="0" B="1">Ц</Char>
+  <Char X="205" Y="288" W="30" H="48" L="0" T="1" R="1" B="1">Ъ</Char>
+  <Char X="235" Y="288" W="26" H="48" L="0" T="1" R="1" B="1">Ь</Char>
+  <Char X="261" Y="288" W="36" H="48" L="0" T="1" R="1" B="1">Ы</Char>
+  <Char X="297" Y="288" W="33" H="48" L="0" T="1" R="0" B="1">Э</Char>
+  <Char X="330" Y="288" W="41" H="48" L="1" T="1" R="1" B="1">Ю</Char>
+  <Char X="371" Y="288" W="25" H="48" L="0" T="1" R="1" B="1">Я</Char>
+  <Char X="396" Y="288" W="26" H="48" L="1" T="1" R="0" B="1">а</Char>
+  <Char X="422" Y="288" W="23" H="48" L="1" T="1" R="0" B="1">б</Char>
+  <Char X="445" Y="288" W="24" H="48" L="1" T="1" R="0" B="1">в</Char>
+  <Char X="469" Y="288" W="23" H="48" L="1" T="1" R="0" B="1">г</Char>
+  <Char X="492" Y="288" W="33" H="48" L="1" T="1" R="1" B="1">д</Char>
+  <Char X="525" Y="288" W="29" H="48" L="0" T="1" R="1" B="1">е</Char>
+  <Char X="554" Y="288" W="35" H="48" L="1" T="1" R="1" B="1">ж</Char>
+  <Char X="589" Y="288" W="24" H="48" L="1" T="1" R="0" B="1">з</Char>
+  <Char X="613" Y="288" W="31" H="48" L="1" T="1" R="0" B="1">и</Char>
+  <Char X="644" Y="288" W="31" H="48" L="1" T="1" R="0" B="1">й</Char>
+  <Char X="675" Y="288" W="32" H="48" L="1" T="1" R="1" B="1">к</Char>
+  <Char X="707" Y="288" W="35" H="48" L="1" T="1" R="0" B="1">л</Char>
+  <Char X="742" Y="288" W="45" H="48" L="1" T="1" R="1" B="1">м</Char>
+  <Char X="787" Y="288" W="28" H="48" L="1" T="1" R="0" B="1">н</Char>
+  <Char X="815" Y="288" W="26" H="48" L="0" T="1" R="0" B="1">о</Char>
+  <Char X="841" Y="288" W="25" H="48" L="0" T="1" R="1" B="1">п</Char>
+  <Char X="866" Y="288" W="31" H="48" L="0" T="1" R="0" B="1">р</Char>
+  <Char X="897" Y="288" W="33" H="48" L="0" T="1" R="0" B="1">с</Char>
+  <Char X="930" Y="288" W="30" H="48" L="1" T="1" R="0" B="1">т</Char>
+  <Char X="960" Y="288" W="26" H="48" L="1" T="1" R="0" B="1">у</Char>
+  <Char X="0" Y="336" W="45" H="48" L="1" T="1" R="0" B="1">ф</Char>
+  <Char X="45" Y="336" W="25" H="48" L="0" T="1" R="1" B="1">х</Char>
+  <Char X="70" Y="336" W="38" H="48" L="1" T="1" R="1" B="1">ш</Char>
+  <Char X="108" Y="336" W="41" H="48" L="1" T="1" R="0" B="1">щ</Char>
+  <Char X="149" Y="336" W="26" H="48" L="0" T="1" R="1" B="1">ч</Char>
+  <Char X="175" Y="336" W="30" H="48" L="1" T="1" R="0" B="1">ц</Char>
+  <Char X="205" Y="336" W="30" H="48" L="0" T="1" R="1" B="1">ъ</Char>
+  <Char X="235" Y="336" W="26" H="48" L="0" T="1" R="1" B="1">ь</Char>
+  <Char X="261" Y="336" W="36" H="48" L="0" T="1" R="1" B="1">ы</Char>
+  <Char X="297" Y="336" W="33" H="48" L="0" T="1" R="0" B="1">э</Char>
+  <Char X="330" Y="336" W="41" H="48" L="1" T="1" R="1" B="1">ю</Char>
+  <Char X="371" Y="336" W="25" H="48" L="0" T="1" R="1" B="1">я</Char>
+  <Pair CharA="L" CharB="î" KernAmount="-1"/>
+  <Pair CharA="L" CharB="å" KernAmount="-1"/>
+  <Pair CharA="L" CharB="ò" KernAmount="-3"/>
+  <Pair CharA="L" CharB="þ" KernAmount="-1"/>
+  <Pair CharA="L" CharB="ç" KernAmount="-3"/>
+  <Pair CharA="L" CharB="÷" KernAmount="-1"/>
+  <Pair CharA="L" CharB=")" KernAmount="-1"/>
+  <Pair CharA="L" CharB="ä" KernAmount="-2"/>
+  <Pair CharA="L" CharB="ó" KernAmount="-4"/>
+  <Pair CharA="L" CharB="é" KernAmount="-3"/>
+  <Pair CharA="L" CharB="Ä" KernAmount="-2"/>
+  <Pair CharA="L" CharB="Å" KernAmount="-1"/>
+  <Pair CharA="L" CharB="Ç" KernAmount="-3"/>
+  <Pair CharA="L" CharB="Î" KernAmount="-1"/>
+  <Pair CharA="l" CharB="L" KernAmount="-2"/>
+  <Pair CharA="l" CharB="î" KernAmount="-1"/>
+  <Pair CharA="l" CharB="ò" KernAmount="-1"/>
+  <Pair CharA="l" CharB="å" KernAmount="-1"/>
+  <Pair CharA="l" CharB="í" KernAmount="-1"/>
+  <Pair CharA="l" CharB="Å" KernAmount="-1"/>
+  <Pair CharA="l" CharB="Í" KernAmount="-1"/>
+  <Pair CharA="l" CharB="Î" KernAmount="-1"/>
+  <Pair CharA="&quot;" CharB="N" KernAmount="-4"/>
+  <Pair CharA="&quot;" CharB="D" KernAmount="-1"/>
+  <Pair CharA="&quot;" CharB="&gt;" KernAmount="-4"/>
+  <Pair CharA="&quot;" CharB="r" KernAmount="-2"/>
+  <Pair CharA="&quot;" CharB="d" KernAmount="-1"/>
+  <Pair CharA="&quot;" CharB="ì" KernAmount="-3"/>
+  <Pair CharA="&quot;" CharB="," KernAmount="-4"/>
+  <Pair CharA="&quot;" CharB="m" KernAmount="-3"/>
+  <Pair CharA="&quot;" CharB="l" KernAmount="-2"/>
+  <Pair CharA="&quot;" CharB="h" KernAmount="-1"/>
+  <Pair CharA="&quot;" CharB="c" KernAmount="-1"/>
+  <Pair CharA="&quot;" CharB="&lt;" KernAmount="-2"/>
+  <Pair CharA="&quot;" CharB="-" KernAmount="-4"/>
+  <Pair CharA="(" CharB="ä" KernAmount="-1"/>
+  <Pair CharA="(" CharB="Ä" KernAmount="-1"/>
+  <Pair CharA=")" CharB="à" KernAmount="-3"/>
+  <Pair CharA=")" CharB="," KernAmount="-1"/>
+  <Pair CharA="-" CharB="à" KernAmount="-4"/>
+  <Pair CharA="-" CharB="ï" KernAmount="-2"/>
+  <Pair CharA="-" CharB="É" KernAmount="-2"/>
+  <Pair CharA="-" CharB="K" KernAmount="-1"/>
+  <Pair CharA="-" CharB="Ê" KernAmount="-1"/>
+  <Pair CharA="-" CharB="ê" KernAmount="-1"/>
+  <Pair CharA="-" CharB="Ï" KernAmount="-2"/>
+  <Pair CharA="/" CharB="w" KernAmount="-4"/>
+  <Pair CharA="0" CharB="&gt;" KernAmount="-4"/>
+  <Pair CharA="0" CharB="7" KernAmount="-4"/>
+  <Pair CharA="0" CharB="3" KernAmount="-2"/>
+  <Pair CharA="0" CharB="2" KernAmount="-2"/>
+  <Pair CharA="0" CharB="4" KernAmount="-1"/>
+  <Pair CharA="0" CharB="5" KernAmount="-1"/>
+  <Pair CharA="0" CharB="8" KernAmount="-2"/>
+  <Pair CharA="1" CharB="0" KernAmount="-2"/>
+  <Pair CharA="1" CharB="4" KernAmount="-3"/>
+  <Pair CharA="1" CharB="5" KernAmount="-3"/>
+  <Pair CharA="1" CharB="1" KernAmount="-1"/>
+  <Pair CharA="1" CharB="6" KernAmount="-2"/>
+  <Pair CharA="1" CharB="3" KernAmount="-1"/>
+  <Pair CharA="1" CharB="8" KernAmount="-3"/>
+  <Pair CharA="1" CharB="9" KernAmount="-1"/>
+  <Pair CharA="1" CharB="2" KernAmount="-2"/>
+  <Pair CharA="2" CharB="7" KernAmount="-3"/>
+  <Pair CharA="2" CharB="0" KernAmount="-1"/>
+  <Pair CharA="2" CharB="4" KernAmount="-4"/>
+  <Pair CharA="2" CharB="6" KernAmount="-1"/>
+  <Pair CharA="2" CharB="9" KernAmount="-2"/>
+  <Pair CharA="3" CharB="&lt;" KernAmount="-2"/>
+  <Pair CharA="3" CharB="2" KernAmount="-2"/>
+  <Pair CharA="3" CharB="8" KernAmount="-1"/>
+  <Pair CharA="3" CharB="5" KernAmount="-1"/>
+  <Pair CharA="3" CharB="6" KernAmount="-1"/>
+  <Pair CharA="3" CharB="7" KernAmount="-1"/>
+  <Pair CharA="4" CharB="&gt;" KernAmount="-4"/>
+  <Pair CharA="4" CharB="5" KernAmount="-1"/>
+  <Pair CharA="4" CharB="7" KernAmount="-4"/>
+  <Pair CharA="4" CharB="2" KernAmount="-4"/>
+  <Pair CharA="4" CharB="8" KernAmount="-2"/>
+  <Pair CharA="4" CharB="3" KernAmount="-4"/>
+  <Pair CharA="4" CharB="4" KernAmount="-1"/>
+  <Pair CharA="4" CharB="9" KernAmount="-3"/>
+  <Pair CharA="5" CharB="0" KernAmount="-4"/>
+  <Pair CharA="5" CharB="3" KernAmount="-3"/>
+  <Pair CharA="5" CharB="1" KernAmount="-1"/>
+  <Pair CharA="5" CharB="8" KernAmount="-4"/>
+  <Pair CharA="5" CharB="2" KernAmount="-4"/>
+  <Pair CharA="5" CharB="4" KernAmount="-4"/>
+  <Pair CharA="5" CharB="5" KernAmount="-4"/>
+  <Pair CharA="5" CharB="6" KernAmount="-4"/>
+  <Pair CharA="5" CharB="9" KernAmount="-3"/>
+  <Pair CharA="6" CharB="5" KernAmount="-1"/>
+  <Pair CharA="6" CharB="8" KernAmount="-1"/>
+  <Pair CharA="6" CharB="9" KernAmount="-2"/>
+  <Pair CharA="6" CharB="2" KernAmount="-4"/>
+  <Pair CharA="6" CharB="3" KernAmount="-1"/>
+  <Pair CharA="7" CharB="5" KernAmount="-4"/>
+  <Pair CharA="7" CharB="2" KernAmount="-3"/>
+  <Pair CharA="7" CharB="1" KernAmount="-1"/>
+  <Pair CharA="7" CharB="3" KernAmount="-2"/>
+  <Pair CharA="7" CharB="0" KernAmount="-4"/>
+  <Pair CharA="7" CharB="4" KernAmount="-4"/>
+  <Pair CharA="7" CharB="6" KernAmount="-4"/>
+  <Pair CharA="7" CharB="8" KernAmount="-4"/>
+  <Pair CharA="7" CharB="9" KernAmount="-2"/>
+  <Pair CharA="8" CharB="7" KernAmount="-3"/>
+  <Pair CharA="8" CharB="2" KernAmount="-3"/>
+  <Pair CharA="8" CharB="9" KernAmount="-1"/>
+  <Pair CharA="9" CharB="0" KernAmount="-1"/>
+  <Pair CharA="9" CharB="2" KernAmount="-1"/>
+  <Pair CharA="9" CharB="3" KernAmount="-1"/>
+  <Pair CharA="9" CharB="4" KernAmount="-1"/>
+  <Pair CharA="9" CharB="5" KernAmount="-2"/>
+  <Pair CharA="9" CharB="7" KernAmount="-2"/>
+  <Pair CharA="9" CharB="8" KernAmount="-2"/>
+  <Pair CharA=":" CharB="k" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="H" KernAmount="-2"/>
+  <Pair CharA="&lt;" CharB="T" KernAmount="-3"/>
+  <Pair CharA="&lt;" CharB="M" KernAmount="-5"/>
+  <Pair CharA="&lt;" CharB="B" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="f" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="b" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="p" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="t" KernAmount="-2"/>
+  <Pair CharA="&lt;" CharB="â" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="ç" KernAmount="-2"/>
+  <Pair CharA="&lt;" CharB="å" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="à" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="î" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="í" KernAmount="-2"/>
+  <Pair CharA="&lt;" CharB="ò" KernAmount="-2"/>
+  <Pair CharA="&lt;" CharB="ÿ" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="ð" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="e" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="s" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="a" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="Á" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="á" KernAmount="-1"/>
+  <Pair CharA="&lt;" CharB="Å" KernAmount="-4"/>
+  <Pair CharA="&lt;" CharB="Ç" KernAmount="-2"/>
+  <Pair CharA="&lt;" CharB="Í" KernAmount="-2"/>
+  <Pair CharA="&lt;" CharB="Î" KernAmount="-4"/>
+  <Pair CharA="=" CharB="&quot;" KernAmount="-4"/>
+  <Pair CharA="=" CharB="2" KernAmount="-4"/>
+  <Pair CharA="&gt;" CharB="t" KernAmount="-4"/>
+  <Pair CharA="&gt;" CharB="ä" KernAmount="-3"/>
+  <Pair CharA="&gt;" CharB="ï" KernAmount="-2"/>
+  <Pair CharA="&gt;" CharB="s" KernAmount="-1"/>
+  <Pair CharA="&gt;" CharB="à" KernAmount="-4"/>
+  <Pair CharA="&gt;" CharB="&quot;" KernAmount="-4"/>
+  <Pair CharA="&gt;" CharB="È" KernAmount="-2"/>
+  <Pair CharA="&gt;" CharB="è" KernAmount="-2"/>
+  <Pair CharA="&gt;" CharB="Ä" KernAmount="-3"/>
+  <Pair CharA="&gt;" CharB="Ï" KernAmount="-2"/>
+  <Pair CharA="@" CharB="c" KernAmount="-3"/>
+  <Pair CharA="A" CharB="V" KernAmount="-8"/>
+  <Pair CharA="A" CharB="v" KernAmount="-8"/>
+  <Pair CharA="A" CharB="D" KernAmount="-4"/>
+  <Pair CharA="A" CharB="C" KernAmount="-4"/>
+  <Pair CharA="A" CharB="B" KernAmount="-1"/>
+  <Pair CharA="A" CharB="F" KernAmount="-4"/>
+  <Pair CharA="A" CharB="E" KernAmount="-1"/>
+  <Pair CharA="A" CharB="G" KernAmount="-3"/>
+  <Pair CharA="A" CharB="H" KernAmount="-1"/>
+  <Pair CharA="A" CharB="I" KernAmount="-3"/>
+  <Pair CharA="A" CharB="J" KernAmount="-3"/>
+  <Pair CharA="A" CharB="K" KernAmount="-3"/>
+  <Pair CharA="A" CharB="L" KernAmount="-2"/>
+  <Pair CharA="A" CharB="O" KernAmount="-2"/>
+  <Pair CharA="A" CharB="R" KernAmount="-1"/>
+  <Pair CharA="A" CharB="Q" KernAmount="-3"/>
+  <Pair CharA="A" CharB="S" KernAmount="-6"/>
+  <Pair CharA="A" CharB="T" KernAmount="-7"/>
+  <Pair CharA="A" CharB="U" KernAmount="-4"/>
+  <Pair CharA="A" CharB="W" KernAmount="-1"/>
+  <Pair CharA="A" CharB="X" KernAmount="-1"/>
+  <Pair CharA="A" CharB="Y" KernAmount="-4"/>
+  <Pair CharA="A" CharB="Z" KernAmount="-2"/>
+  <Pair CharA="A" CharB="b" KernAmount="-1"/>
+  <Pair CharA="A" CharB="c" KernAmount="-5"/>
+  <Pair CharA="A" CharB="d" KernAmount="-4"/>
+  <Pair CharA="A" CharB="e" KernAmount="-1"/>
+  <Pair CharA="A" CharB="f" KernAmount="-4"/>
+  <Pair CharA="A" CharB="g" KernAmount="-3"/>
+  <Pair CharA="A" CharB="h" KernAmount="-1"/>
+  <Pair CharA="A" CharB="i" KernAmount="-3"/>
+  <Pair CharA="A" CharB="j" KernAmount="-3"/>
+  <Pair CharA="A" CharB="k" KernAmount="-3"/>
+  <Pair CharA="A" CharB="l" KernAmount="-2"/>
+  <Pair CharA="A" CharB="o" KernAmount="-2"/>
+  <Pair CharA="A" CharB="q" KernAmount="-3"/>
+  <Pair CharA="A" CharB="r" KernAmount="-1"/>
+  <Pair CharA="A" CharB="s" KernAmount="-6"/>
+  <Pair CharA="A" CharB="t" KernAmount="-8"/>
+  <Pair CharA="A" CharB="u" KernAmount="-4"/>
+  <Pair CharA="A" CharB="w" KernAmount="-1"/>
+  <Pair CharA="A" CharB="x" KernAmount="-1"/>
+  <Pair CharA="A" CharB="y" KernAmount="-5"/>
+  <Pair CharA="A" CharB="z" KernAmount="-2"/>
+  <Pair CharA="A" CharB="Ê" KernAmount="-3"/>
+  <Pair CharA="A" CharB="ê" KernAmount="-3"/>
+  <Pair CharA="B" CharB="O" KernAmount="-1"/>
+  <Pair CharA="B" CharB="A" KernAmount="-2"/>
+  <Pair CharA="B" CharB="C" KernAmount="-2"/>
+  <Pair CharA="B" CharB="E" KernAmount="-1"/>
+  <Pair CharA="B" CharB="F" KernAmount="-2"/>
+  <Pair CharA="B" CharB="G" KernAmount="-1"/>
+  <Pair CharA="B" CharB="H" KernAmount="-1"/>
+  <Pair CharA="B" CharB="I" KernAmount="-1"/>
+  <Pair CharA="B" CharB="J" KernAmount="-2"/>
+  <Pair CharA="B" CharB="K" KernAmount="-1"/>
+  <Pair CharA="B" CharB="L" KernAmount="-1"/>
+  <Pair CharA="B" CharB="M" KernAmount="-2"/>
+  <Pair CharA="B" CharB="N" KernAmount="-2"/>
+  <Pair CharA="B" CharB="P" KernAmount="-1"/>
+  <Pair CharA="B" CharB="Q" KernAmount="-2"/>
+  <Pair CharA="B" CharB="R" KernAmount="-2"/>
+  <Pair CharA="B" CharB="S" KernAmount="-2"/>
+  <Pair CharA="B" CharB="U" KernAmount="-1"/>
+  <Pair CharA="B" CharB="X" KernAmount="-2"/>
+  <Pair CharA="B" CharB="Z" KernAmount="-4"/>
+  <Pair CharA="B" CharB="a" KernAmount="-2"/>
+  <Pair CharA="B" CharB="c" KernAmount="-3"/>
+  <Pair CharA="B" CharB="d" KernAmount="-2"/>
+  <Pair CharA="B" CharB="e" KernAmount="-1"/>
+  <Pair CharA="B" CharB="f" KernAmount="-2"/>
+  <Pair CharA="B" CharB="g" KernAmount="-1"/>
+  <Pair CharA="B" CharB="h" KernAmount="-1"/>
+  <Pair CharA="B" CharB="j" KernAmount="-3"/>
+  <Pair CharA="B" CharB="k" KernAmount="-1"/>
+  <Pair CharA="B" CharB="l" KernAmount="-1"/>
+  <Pair CharA="B" CharB="m" KernAmount="-1"/>
+  <Pair CharA="B" CharB="n" KernAmount="-3"/>
+  <Pair CharA="B" CharB="o" KernAmount="-1"/>
+  <Pair CharA="B" CharB="p" KernAmount="-1"/>
+  <Pair CharA="B" CharB="q" KernAmount="-1"/>
+  <Pair CharA="B" CharB="r" KernAmount="-2"/>
+  <Pair CharA="B" CharB="s" KernAmount="-1"/>
+  <Pair CharA="B" CharB="u" KernAmount="-1"/>
+  <Pair CharA="B" CharB="x" KernAmount="-2"/>
+  <Pair CharA="B" CharB="z" KernAmount="-3"/>
+  <Pair CharA="B" CharB="Ê" KernAmount="-1"/>
+  <Pair CharA="B" CharB="ê" KernAmount="-1"/>
+  <Pair CharA="C" CharB="a" KernAmount="-1"/>
+  <Pair CharA="C" CharB="C" KernAmount="-3"/>
+  <Pair CharA="C" CharB="D" KernAmount="-3"/>
+  <Pair CharA="C" CharB="F" KernAmount="-3"/>
+  <Pair CharA="C" CharB="I" KernAmount="-1"/>
+  <Pair CharA="C" CharB="S" KernAmount="-6"/>
+  <Pair CharA="C" CharB="T" KernAmount="-7"/>
+  <Pair CharA="C" CharB="U" KernAmount="-1"/>
+  <Pair CharA="C" CharB="V" KernAmount="-4"/>
+  <Pair CharA="C" CharB="X" KernAmount="-2"/>
+  <Pair CharA="C" CharB="Y" KernAmount="-5"/>
+  <Pair CharA="C" CharB="Z" KernAmount="-1"/>
+  <Pair CharA="C" CharB="c" KernAmount="-3"/>
+  <Pair CharA="C" CharB="d" KernAmount="-2"/>
+  <Pair CharA="C" CharB="f" KernAmount="-3"/>
+  <Pair CharA="C" CharB="g" KernAmount="-1"/>
+  <Pair CharA="C" CharB="h" KernAmount="-1"/>
+  <Pair CharA="C" CharB="i" KernAmount="-1"/>
+  <Pair CharA="C" CharB="l" KernAmount="-1"/>
+  <Pair CharA="C" CharB="p" KernAmount="-1"/>
+  <Pair CharA="C" CharB="q" KernAmount="-1"/>
+  <Pair CharA="C" CharB="r" KernAmount="-1"/>
+  <Pair CharA="C" CharB="s" KernAmount="-7"/>
+  <Pair CharA="C" CharB="t" KernAmount="-7"/>
+  <Pair CharA="C" CharB="u" KernAmount="-1"/>
+  <Pair CharA="C" CharB="v" KernAmount="-7"/>
+  <Pair CharA="C" CharB="x" KernAmount="-1"/>
+  <Pair CharA="C" CharB="y" KernAmount="-4"/>
+  <Pair CharA="C" CharB="z" KernAmount="-1"/>
+  <Pair CharA="D" CharB="&gt;" KernAmount="-4"/>
+  <Pair CharA="D" CharB="u" KernAmount="-1"/>
+  <Pair CharA="D" CharB="Y" KernAmount="-2"/>
+  <Pair CharA="D" CharB="A" KernAmount="-3"/>
+  <Pair CharA="D" CharB="D" KernAmount="-3"/>
+  <Pair CharA="D" CharB="I" KernAmount="-1"/>
+  <Pair CharA="D" CharB="J" KernAmount="-2"/>
+  <Pair CharA="D" CharB="K" KernAmount="-1"/>
+  <Pair CharA="D" CharB="M" KernAmount="-1"/>
+  <Pair CharA="D" CharB="N" KernAmount="-2"/>
+  <Pair CharA="D" CharB="O" KernAmount="-1"/>
+  <Pair CharA="D" CharB="R" KernAmount="-2"/>
+  <Pair CharA="D" CharB="S" KernAmount="-1"/>
+  <Pair CharA="D" CharB="T" KernAmount="-3"/>
+  <Pair CharA="D" CharB="U" KernAmount="-1"/>
+  <Pair CharA="D" CharB="V" KernAmount="-4"/>
+  <Pair CharA="D" CharB="X" KernAmount="-4"/>
+  <Pair CharA="D" CharB="a" KernAmount="-3"/>
+  <Pair CharA="D" CharB="c" KernAmount="-1"/>
+  <Pair CharA="D" CharB="d" KernAmount="-3"/>
+  <Pair CharA="D" CharB="e" KernAmount="-1"/>
+  <Pair CharA="D" CharB="j" KernAmount="-3"/>
+  <Pair CharA="D" CharB="k" KernAmount="-1"/>
+  <Pair CharA="D" CharB="l" KernAmount="-1"/>
+  <Pair CharA="D" CharB="m" KernAmount="-1"/>
+  <Pair CharA="D" CharB="n" KernAmount="-3"/>
+  <Pair CharA="D" CharB="o" KernAmount="-1"/>
+  <Pair CharA="D" CharB="p" KernAmount="-1"/>
+  <Pair CharA="D" CharB="q" KernAmount="-1"/>
+  <Pair CharA="D" CharB="r" KernAmount="-1"/>
+  <Pair CharA="D" CharB="s" KernAmount="-1"/>
+  <Pair CharA="D" CharB="t" KernAmount="-4"/>
+  <Pair CharA="D" CharB="v" KernAmount="-4"/>
+  <Pair CharA="D" CharB="x" KernAmount="-4"/>
+  <Pair CharA="D" CharB="y" KernAmount="-2"/>
+  <Pair CharA="D" CharB="z" KernAmount="-5"/>
+  <Pair CharA="D" CharB="Ê" KernAmount="-1"/>
+  <Pair CharA="D" CharB="ê" KernAmount="-1"/>
+  <Pair CharA="E" CharB="A" KernAmount="-1"/>
+  <Pair CharA="E" CharB="T" KernAmount="-5"/>
+  <Pair CharA="E" CharB="C" KernAmount="-2"/>
+  <Pair CharA="E" CharB="D" KernAmount="-3"/>
+  <Pair CharA="E" CharB="F" KernAmount="-3"/>
+  <Pair CharA="E" CharB="I" KernAmount="-1"/>
+  <Pair CharA="E" CharB="S" KernAmount="-6"/>
+  <Pair CharA="E" CharB="Q" KernAmount="-1"/>
+  <Pair CharA="E" CharB="U" KernAmount="-1"/>
+  <Pair CharA="E" CharB="V" KernAmount="-3"/>
+  <Pair CharA="E" CharB="Z" KernAmount="-1"/>
+  <Pair CharA="E" CharB="a" KernAmount="-1"/>
+  <Pair CharA="E" CharB="c" KernAmount="-3"/>
+  <Pair CharA="E" CharB="d" KernAmount="-3"/>
+  <Pair CharA="E" CharB="f" KernAmount="-3"/>
+  <Pair CharA="E" CharB="i" KernAmount="-1"/>
+  <Pair CharA="E" CharB="q" KernAmount="-1"/>
+  <Pair CharA="E" CharB="r" KernAmount="-1"/>
+  <Pair CharA="E" CharB="s" KernAmount="-7"/>
+  <Pair CharA="E" CharB="t" KernAmount="-6"/>
+  <Pair CharA="E" CharB="u" KernAmount="-1"/>
+  <Pair CharA="E" CharB="v" KernAmount="-2"/>
+  <Pair CharA="E" CharB="x" KernAmount="-1"/>
+  <Pair CharA="E" CharB="y" KernAmount="-4"/>
+  <Pair CharA="E" CharB="z" KernAmount="-1"/>
+  <Pair CharA="F" CharB="A" KernAmount="-7"/>
+  <Pair CharA="F" CharB="a" KernAmount="-6"/>
+  <Pair CharA="F" CharB="B" KernAmount="-1"/>
+  <Pair CharA="F" CharB="C" KernAmount="-4"/>
+  <Pair CharA="F" CharB="D" KernAmount="-3"/>
+  <Pair CharA="F" CharB="E" KernAmount="-3"/>
+  <Pair CharA="F" CharB="F" KernAmount="-4"/>
+  <Pair CharA="F" CharB="G" KernAmount="-4"/>
+  <Pair CharA="F" CharB="H" KernAmount="-2"/>
+  <Pair CharA="F" CharB="I" KernAmount="-1"/>
+  <Pair CharA="F" CharB="J" KernAmount="-12"/>
+  <Pair CharA="F" CharB="K" KernAmount="-4"/>
+  <Pair CharA="F" CharB="L" KernAmount="-5"/>
+  <Pair CharA="F" CharB="M" KernAmount="-5"/>
+  <Pair CharA="F" CharB="N" KernAmount="-5"/>
+  <Pair CharA="F" CharB="O" KernAmount="-5"/>
+  <Pair CharA="F" CharB="P" KernAmount="-3"/>
+  <Pair CharA="F" CharB="Q" KernAmount="-5"/>
+  <Pair CharA="F" CharB="R" KernAmount="-4"/>
+  <Pair CharA="F" CharB="S" KernAmount="-4"/>
+  <Pair CharA="F" CharB="T" KernAmount="-3"/>
+  <Pair CharA="F" CharB="U" KernAmount="-4"/>
+  <Pair CharA="F" CharB="V" KernAmount="-2"/>
+  <Pair CharA="F" CharB="W" KernAmount="-4"/>
+  <Pair CharA="F" CharB="X" KernAmount="-4"/>
+  <Pair CharA="F" CharB="Y" KernAmount="-2"/>
+  <Pair CharA="F" CharB="Z" KernAmount="-5"/>
+  <Pair CharA="F" CharB="b" KernAmount="-1"/>
+  <Pair CharA="F" CharB="c" KernAmount="-5"/>
+  <Pair CharA="F" CharB="d" KernAmount="-3"/>
+  <Pair CharA="F" CharB="e" KernAmount="-4"/>
+  <Pair CharA="F" CharB="f" KernAmount="-5"/>
+  <Pair CharA="F" CharB="g" KernAmount="-5"/>
+  <Pair CharA="F" CharB="h" KernAmount="-3"/>
+  <Pair CharA="F" CharB="i" KernAmount="-1"/>
+  <Pair CharA="F" CharB="j" KernAmount="-13"/>
+  <Pair CharA="F" CharB="k" KernAmount="-4"/>
+  <Pair CharA="F" CharB="l" KernAmount="-6"/>
+  <Pair CharA="F" CharB="m" KernAmount="-6"/>
+  <Pair CharA="F" CharB="n" KernAmount="-6"/>
+  <Pair CharA="F" CharB="o" KernAmount="-5"/>
+  <Pair CharA="F" CharB="p" KernAmount="-3"/>
+  <Pair CharA="F" CharB="q" KernAmount="-4"/>
+  <Pair CharA="F" CharB="r" KernAmount="-4"/>
+  <Pair CharA="F" CharB="s" KernAmount="-4"/>
+  <Pair CharA="F" CharB="t" KernAmount="-2"/>
+  <Pair CharA="F" CharB="u" KernAmount="-4"/>
+  <Pair CharA="F" CharB="v" KernAmount="-2"/>
+  <Pair CharA="F" CharB="w" KernAmount="-4"/>
+  <Pair CharA="F" CharB="x" KernAmount="-4"/>
+  <Pair CharA="F" CharB="y" KernAmount="-3"/>
+  <Pair CharA="F" CharB="z" KernAmount="-5"/>
+  <Pair CharA="F" CharB="Ê" KernAmount="-4"/>
+  <Pair CharA="F" CharB="ê" KernAmount="-4"/>
+  <Pair CharA="G" CharB="A" KernAmount="-3"/>
+  <Pair CharA="G" CharB="B" KernAmount="-1"/>
+  <Pair CharA="G" CharB="C" KernAmount="-1"/>
+  <Pair CharA="G" CharB="D" KernAmount="-3"/>
+  <Pair CharA="G" CharB="E" KernAmount="-1"/>
+  <Pair CharA="G" CharB="F" KernAmount="-2"/>
+  <Pair CharA="G" CharB="I" KernAmount="-2"/>
+  <Pair CharA="G" CharB="J" KernAmount="-4"/>
+  <Pair CharA="G" CharB="K" KernAmount="-1"/>
+  <Pair CharA="G" CharB="Z" KernAmount="-4"/>
+  <Pair CharA="G" CharB="H" KernAmount="-1"/>
+  <Pair CharA="G" CharB="L" KernAmount="-1"/>
+  <Pair CharA="G" CharB="M" KernAmount="-1"/>
+  <Pair CharA="G" CharB="N" KernAmount="-3"/>
+  <Pair CharA="G" CharB="O" KernAmount="-2"/>
+  <Pair CharA="G" CharB="P" KernAmount="-1"/>
+  <Pair CharA="G" CharB="Q" KernAmount="-1"/>
+  <Pair CharA="G" CharB="S" KernAmount="-4"/>
+  <Pair CharA="G" CharB="T" KernAmount="-7"/>
+  <Pair CharA="G" CharB="U" KernAmount="-1"/>
+  <Pair CharA="G" CharB="R" KernAmount="-2"/>
+  <Pair CharA="G" CharB="X" KernAmount="-4"/>
+  <Pair CharA="G" CharB="Y" KernAmount="-4"/>
+  <Pair CharA="G" CharB="a" KernAmount="-4"/>
+  <Pair CharA="G" CharB="b" KernAmount="-1"/>
+  <Pair CharA="G" CharB="c" KernAmount="-1"/>
+  <Pair CharA="G" CharB="d" KernAmount="-3"/>
+  <Pair CharA="G" CharB="e" KernAmount="-1"/>
+  <Pair CharA="G" CharB="f" KernAmount="-1"/>
+  <Pair CharA="G" CharB="g" KernAmount="-1"/>
+  <Pair CharA="G" CharB="i" KernAmount="-2"/>
+  <Pair CharA="G" CharB="j" KernAmount="-4"/>
+  <Pair CharA="G" CharB="k" KernAmount="-1"/>
+  <Pair CharA="G" CharB="m" KernAmount="-1"/>
+  <Pair CharA="G" CharB="n" KernAmount="-3"/>
+  <Pair CharA="G" CharB="o" KernAmount="-1"/>
+  <Pair CharA="G" CharB="p" KernAmount="-1"/>
+  <Pair CharA="G" CharB="q" KernAmount="-1"/>
+  <Pair CharA="G" CharB="r" KernAmount="-1"/>
+  <Pair CharA="G" CharB="s" KernAmount="-4"/>
+  <Pair CharA="G" CharB="t" KernAmount="-7"/>
+  <Pair CharA="G" CharB="u" KernAmount="-1"/>
+  <Pair CharA="G" CharB="v" KernAmount="-6"/>
+  <Pair CharA="G" CharB="w" KernAmount="-1"/>
+  <Pair CharA="G" CharB="x" KernAmount="-7"/>
+  <Pair CharA="G" CharB="y" KernAmount="-4"/>
+  <Pair CharA="G" CharB="z" KernAmount="-5"/>
+  <Pair CharA="G" CharB="Ê" KernAmount="-1"/>
+  <Pair CharA="G" CharB="ê" KernAmount="-1"/>
+  <Pair CharA="H" CharB="E" KernAmount="-1"/>
+  <Pair CharA="H" CharB="a" KernAmount="-2"/>
+  <Pair CharA="H" CharB="o" KernAmount="-1"/>
+  <Pair CharA="H" CharB="A" KernAmount="-2"/>
+  <Pair CharA="H" CharB="C" KernAmount="-1"/>
+  <Pair CharA="H" CharB="D" KernAmount="-2"/>
+  <Pair CharA="H" CharB="F" KernAmount="-1"/>
+  <Pair CharA="H" CharB="G" KernAmount="-1"/>
+  <Pair CharA="H" CharB="H" KernAmount="-1"/>
+  <Pair CharA="H" CharB="J" KernAmount="-2"/>
+  <Pair CharA="H" CharB="K" KernAmount="-2"/>
+  <Pair CharA="H" CharB="L" KernAmount="-1"/>
+  <Pair CharA="H" CharB="Z" KernAmount="-1"/>
+  <Pair CharA="H" CharB="M" KernAmount="-1"/>
+  <Pair CharA="H" CharB="N" KernAmount="-1"/>
+  <Pair CharA="H" CharB="O" KernAmount="-1"/>
+  <Pair CharA="H" CharB="P" KernAmount="-1"/>
+  <Pair CharA="H" CharB="Q" KernAmount="-2"/>
+  <Pair CharA="H" CharB="R" KernAmount="-1"/>
+  <Pair CharA="H" CharB="S" KernAmount="-1"/>
+  <Pair CharA="H" CharB="X" KernAmount="-2"/>
+  <Pair CharA="H" CharB="c" KernAmount="-1"/>
+  <Pair CharA="H" CharB="d" KernAmount="-2"/>
+  <Pair CharA="H" CharB="e" KernAmount="-1"/>
+  <Pair CharA="H" CharB="f" KernAmount="-1"/>
+  <Pair CharA="H" CharB="g" KernAmount="-1"/>
+  <Pair CharA="H" CharB="h" KernAmount="-1"/>
+  <Pair CharA="H" CharB="j" KernAmount="-2"/>
+  <Pair CharA="H" CharB="k" KernAmount="-1"/>
+  <Pair CharA="H" CharB="l" KernAmount="-2"/>
+  <Pair CharA="H" CharB="m" KernAmount="-1"/>
+  <Pair CharA="H" CharB="n" KernAmount="-1"/>
+  <Pair CharA="H" CharB="p" KernAmount="-1"/>
+  <Pair CharA="H" CharB="q" KernAmount="-1"/>
+  <Pair CharA="H" CharB="r" KernAmount="-2"/>
+  <Pair CharA="H" CharB="s" KernAmount="-1"/>
+  <Pair CharA="H" CharB="u" KernAmount="-2"/>
+  <Pair CharA="H" CharB="w" KernAmount="-1"/>
+  <Pair CharA="H" CharB="x" KernAmount="-2"/>
+  <Pair CharA="H" CharB="y" KernAmount="-1"/>
+  <Pair CharA="H" CharB="z" KernAmount="-2"/>
+  <Pair CharA="H" CharB="Ê" KernAmount="-2"/>
+  <Pair CharA="H" CharB="ê" KernAmount="-2"/>
+  <Pair CharA="I" CharB="I" KernAmount="-1"/>
+  <Pair CharA="I" CharB="A" KernAmount="-1"/>
+  <Pair CharA="I" CharB="D" KernAmount="-1"/>
+  <Pair CharA="I" CharB="M" KernAmount="-1"/>
+  <Pair CharA="I" CharB="Z" KernAmount="-2"/>
+  <Pair CharA="I" CharB="N" KernAmount="-1"/>
+  <Pair CharA="I" CharB="O" KernAmount="-1"/>
+  <Pair CharA="I" CharB="V" KernAmount="-1"/>
+  <Pair CharA="I" CharB="X" KernAmount="-3"/>
+  <Pair CharA="I" CharB="a" KernAmount="-1"/>
+  <Pair CharA="I" CharB="d" KernAmount="-1"/>
+  <Pair CharA="I" CharB="j" KernAmount="-1"/>
+  <Pair CharA="I" CharB="k" KernAmount="-1"/>
+  <Pair CharA="I" CharB="m" KernAmount="-1"/>
+  <Pair CharA="I" CharB="n" KernAmount="-1"/>
+  <Pair CharA="I" CharB="x" KernAmount="-1"/>
+  <Pair CharA="I" CharB="z" KernAmount="-2"/>
+  <Pair CharA="J" CharB="I" KernAmount="-1"/>
+  <Pair CharA="J" CharB="X" KernAmount="-1"/>
+  <Pair CharA="J" CharB="d" KernAmount="-1"/>
+  <Pair CharA="J" CharB="s" KernAmount="-1"/>
+  <Pair CharA="J" CharB="x" KernAmount="-1"/>
+  <Pair CharA="J" CharB="z" KernAmount="-1"/>
+  <Pair CharA="K" CharB="e" KernAmount="-3"/>
+  <Pair CharA="K" CharB="N" KernAmount="-5"/>
+  <Pair CharA="K" CharB="a" KernAmount="-6"/>
+  <Pair CharA="K" CharB="A" KernAmount="-7"/>
+  <Pair CharA="K" CharB="B" KernAmount="-2"/>
+  <Pair CharA="K" CharB="C" KernAmount="-8"/>
+  <Pair CharA="K" CharB="D" KernAmount="-4"/>
+  <Pair CharA="K" CharB="E" KernAmount="-3"/>
+  <Pair CharA="K" CharB="F" KernAmount="-6"/>
+  <Pair CharA="K" CharB="G" KernAmount="-7"/>
+  <Pair CharA="K" CharB="H" KernAmount="-3"/>
+  <Pair CharA="K" CharB="J" KernAmount="-9"/>
+  <Pair CharA="K" CharB="K" KernAmount="-6"/>
+  <Pair CharA="K" CharB="L" KernAmount="-7"/>
+  <Pair CharA="K" CharB="M" KernAmount="-5"/>
+  <Pair CharA="K" CharB="O" KernAmount="-7"/>
+  <Pair CharA="K" CharB="Z" KernAmount="-3"/>
+  <Pair CharA="K" CharB="P" KernAmount="-3"/>
+  <Pair CharA="K" CharB="Q" KernAmount="-8"/>
+  <Pair CharA="K" CharB="R" KernAmount="-4"/>
+  <Pair CharA="K" CharB="S" KernAmount="-6"/>
+  <Pair CharA="K" CharB="T" KernAmount="-4"/>
+  <Pair CharA="K" CharB="U" KernAmount="-3"/>
+  <Pair CharA="K" CharB="W" KernAmount="-4"/>
+  <Pair CharA="K" CharB="X" KernAmount="-4"/>
+  <Pair CharA="K" CharB="Y" KernAmount="-2"/>
+  <Pair CharA="K" CharB="V" KernAmount="-1"/>
+  <Pair CharA="K" CharB="b" KernAmount="-1"/>
+  <Pair CharA="K" CharB="c" KernAmount="-9"/>
+  <Pair CharA="K" CharB="d" KernAmount="-4"/>
+  <Pair CharA="K" CharB="f" KernAmount="-6"/>
+  <Pair CharA="K" CharB="g" KernAmount="-8"/>
+  <Pair CharA="K" CharB="h" KernAmount="-2"/>
+  <Pair CharA="K" CharB="j" KernAmount="-10"/>
+  <Pair CharA="K" CharB="k" KernAmount="-6"/>
+  <Pair CharA="K" CharB="l" KernAmount="-7"/>
+  <Pair CharA="K" CharB="m" KernAmount="-7"/>
+  <Pair CharA="K" CharB="n" KernAmount="-6"/>
+  <Pair CharA="K" CharB="o" KernAmount="-6"/>
+  <Pair CharA="K" CharB="p" KernAmount="-3"/>
+  <Pair CharA="K" CharB="q" KernAmount="-9"/>
+  <Pair CharA="K" CharB="r" KernAmount="-4"/>
+  <Pair CharA="K" CharB="s" KernAmount="-7"/>
+  <Pair CharA="K" CharB="t" KernAmount="-4"/>
+  <Pair CharA="K" CharB="u" KernAmount="-4"/>
+  <Pair CharA="K" CharB="v" KernAmount="-1"/>
+  <Pair CharA="K" CharB="w" KernAmount="-6"/>
+  <Pair CharA="K" CharB="x" KernAmount="-5"/>
+  <Pair CharA="K" CharB="y" KernAmount="-4"/>
+  <Pair CharA="K" CharB="z" KernAmount="-3"/>
+  <Pair CharA="K" CharB="Ê" KernAmount="-6"/>
+  <Pair CharA="K" CharB="ê" KernAmount="-6"/>
+  <Pair CharA="L" CharB="A" KernAmount="-1"/>
+  <Pair CharA="L" CharB="C" KernAmount="-2"/>
+  <Pair CharA="L" CharB="D" KernAmount="-3"/>
+  <Pair CharA="L" CharB="F" KernAmount="-3"/>
+  <Pair CharA="L" CharB="G" KernAmount="-1"/>
+  <Pair CharA="L" CharB="I" KernAmount="-1"/>
+  <Pair CharA="L" CharB="M" KernAmount="-1"/>
+  <Pair CharA="L" CharB="N" KernAmount="-1"/>
+  <Pair CharA="L" CharB="Z" KernAmount="-2"/>
+  <Pair CharA="L" CharB="R" KernAmount="-1"/>
+  <Pair CharA="L" CharB="S" KernAmount="-8"/>
+  <Pair CharA="L" CharB="T" KernAmount="-6"/>
+  <Pair CharA="L" CharB="U" KernAmount="-1"/>
+  <Pair CharA="L" CharB="V" KernAmount="-6"/>
+  <Pair CharA="L" CharB="X" KernAmount="-2"/>
+  <Pair CharA="L" CharB="Y" KernAmount="-4"/>
+  <Pair CharA="L" CharB="a" KernAmount="-1"/>
+  <Pair CharA="L" CharB="c" KernAmount="-3"/>
+  <Pair CharA="L" CharB="d" KernAmount="-2"/>
+  <Pair CharA="L" CharB="f" KernAmount="-3"/>
+  <Pair CharA="L" CharB="n" KernAmount="-1"/>
+  <Pair CharA="L" CharB="r" KernAmount="-1"/>
+  <Pair CharA="L" CharB="s" KernAmount="-9"/>
+  <Pair CharA="L" CharB="t" KernAmount="-7"/>
+  <Pair CharA="L" CharB="u" KernAmount="-1"/>
+  <Pair CharA="L" CharB="v" KernAmount="-7"/>
+  <Pair CharA="L" CharB="x" KernAmount="-2"/>
+  <Pair CharA="L" CharB="y" KernAmount="-4"/>
+  <Pair CharA="L" CharB="z" KernAmount="-3"/>
+  <Pair CharA="M" CharB="C" KernAmount="-2"/>
+  <Pair CharA="M" CharB="D" KernAmount="-3"/>
+  <Pair CharA="M" CharB="F" KernAmount="-2"/>
+  <Pair CharA="M" CharB="G" KernAmount="-1"/>
+  <Pair CharA="M" CharB="H" KernAmount="-1"/>
+  <Pair CharA="M" CharB="I" KernAmount="-2"/>
+  <Pair CharA="M" CharB="J" KernAmount="-1"/>
+  <Pair CharA="M" CharB="K" KernAmount="-1"/>
+  <Pair CharA="M" CharB="Q" KernAmount="-1"/>
+  <Pair CharA="M" CharB="S" KernAmount="-3"/>
+  <Pair CharA="M" CharB="T" KernAmount="-4"/>
+  <Pair CharA="M" CharB="U" KernAmount="-2"/>
+  <Pair CharA="M" CharB="V" KernAmount="-4"/>
+  <Pair CharA="M" CharB="Y" KernAmount="-4"/>
+  <Pair CharA="M" CharB="c" KernAmount="-3"/>
+  <Pair CharA="M" CharB="d" KernAmount="-3"/>
+  <Pair CharA="M" CharB="f" KernAmount="-2"/>
+  <Pair CharA="M" CharB="g" KernAmount="-1"/>
+  <Pair CharA="M" CharB="j" KernAmount="-1"/>
+  <Pair CharA="M" CharB="k" KernAmount="-1"/>
+  <Pair CharA="M" CharB="l" KernAmount="-1"/>
+  <Pair CharA="M" CharB="q" KernAmount="-2"/>
+  <Pair CharA="M" CharB="r" KernAmount="-2"/>
+  <Pair CharA="M" CharB="s" KernAmount="-4"/>
+  <Pair CharA="M" CharB="t" KernAmount="-4"/>
+  <Pair CharA="M" CharB="u" KernAmount="-2"/>
+  <Pair CharA="M" CharB="v" KernAmount="-4"/>
+  <Pair CharA="M" CharB="x" KernAmount="-1"/>
+  <Pair CharA="M" CharB="y" KernAmount="-3"/>
+  <Pair CharA="M" CharB="z" KernAmount="-1"/>
+  <Pair CharA="M" CharB="Ê" KernAmount="-1"/>
+  <Pair CharA="M" CharB="ê" KernAmount="-1"/>
+  <Pair CharA="N" CharB="A" KernAmount="-3"/>
+  <Pair CharA="N" CharB="I" KernAmount="-1"/>
+  <Pair CharA="N" CharB="i" KernAmount="-1"/>
+  <Pair CharA="N" CharB="e" KernAmount="-2"/>
+  <Pair CharA="N" CharB="C" KernAmount="-1"/>
+  <Pair CharA="N" CharB="D" KernAmount="-1"/>
+  <Pair CharA="N" CharB="E" KernAmount="-2"/>
+  <Pair CharA="N" CharB="F" KernAmount="-1"/>
+  <Pair CharA="N" CharB="G" KernAmount="-1"/>
+  <Pair CharA="N" CharB="J" KernAmount="-3"/>
+  <Pair CharA="N" CharB="K" KernAmount="-2"/>
+  <Pair CharA="N" CharB="L" KernAmount="-1"/>
+  <Pair CharA="N" CharB="M" KernAmount="-2"/>
+  <Pair CharA="N" CharB="N" KernAmount="-3"/>
+  <Pair CharA="N" CharB="O" KernAmount="-1"/>
+  <Pair CharA="N" CharB="P" KernAmount="-1"/>
+  <Pair CharA="N" CharB="Q" KernAmount="-1"/>
+  <Pair CharA="N" CharB="R" KernAmount="-1"/>
+  <Pair CharA="N" CharB="Z" KernAmount="-3"/>
+  <Pair CharA="N" CharB="S" KernAmount="-1"/>
+  <Pair CharA="N" CharB="X" KernAmount="-2"/>
+  <Pair CharA="N" CharB="a" KernAmount="-3"/>
+  <Pair CharA="N" CharB="c" KernAmount="-1"/>
+  <Pair CharA="N" CharB="d" KernAmount="-2"/>
+  <Pair CharA="N" CharB="f" KernAmount="-2"/>
+  <Pair CharA="N" CharB="g" KernAmount="-1"/>
+  <Pair CharA="N" CharB="j" KernAmount="-3"/>
+  <Pair CharA="N" CharB="k" KernAmount="-1"/>
+  <Pair CharA="N" CharB="l" KernAmount="-1"/>
+  <Pair CharA="N" CharB="m" KernAmount="-2"/>
+  <Pair CharA="N" CharB="n" KernAmount="-3"/>
+  <Pair CharA="N" CharB="o" KernAmount="-2"/>
+  <Pair CharA="N" CharB="p" KernAmount="-1"/>
+  <Pair CharA="N" CharB="q" KernAmount="-2"/>
+  <Pair CharA="N" CharB="r" KernAmount="-2"/>
+  <Pair CharA="N" CharB="s" KernAmount="-1"/>
+  <Pair CharA="N" CharB="u" KernAmount="-1"/>
+  <Pair CharA="N" CharB="x" KernAmount="-3"/>
+  <Pair CharA="N" CharB="z" KernAmount="-4"/>
+  <Pair CharA="N" CharB="Ê" KernAmount="-2"/>
+  <Pair CharA="N" CharB="ê" KernAmount="-2"/>
+  <Pair CharA="O" CharB="N" KernAmount="-2"/>
+  <Pair CharA="O" CharB="D" KernAmount="-3"/>
+  <Pair CharA="O" CharB="A" KernAmount="-2"/>
+  <Pair CharA="O" CharB="E" KernAmount="-1"/>
+  <Pair CharA="O" CharB="I" KernAmount="-1"/>
+  <Pair CharA="O" CharB="J" KernAmount="-1"/>
+  <Pair CharA="O" CharB="K" KernAmount="-1"/>
+  <Pair CharA="O" CharB="M" KernAmount="-1"/>
+  <Pair CharA="O" CharB="S" KernAmount="-1"/>
+  <Pair CharA="O" CharB="Z" KernAmount="-3"/>
+  <Pair CharA="O" CharB="R" KernAmount="-1"/>
+  <Pair CharA="O" CharB="T" KernAmount="-2"/>
+  <Pair CharA="O" CharB="U" KernAmount="-1"/>
+  <Pair CharA="O" CharB="V" KernAmount="-3"/>
+  <Pair CharA="O" CharB="X" KernAmount="-3"/>
+  <Pair CharA="O" CharB="Y" KernAmount="-2"/>
+  <Pair CharA="O" CharB="a" KernAmount="-2"/>
+  <Pair CharA="O" CharB="c" KernAmount="-1"/>
+  <Pair CharA="O" CharB="d" KernAmount="-3"/>
+  <Pair CharA="O" CharB="e" KernAmount="-1"/>
+  <Pair CharA="O" CharB="i" KernAmount="-1"/>
+  <Pair CharA="O" CharB="j" KernAmount="-1"/>
+  <Pair CharA="O" CharB="m" KernAmount="-1"/>
+  <Pair CharA="O" CharB="n" KernAmount="-2"/>
+  <Pair CharA="O" CharB="o" KernAmount="-1"/>
+  <Pair CharA="O" CharB="q" KernAmount="-1"/>
+  <Pair CharA="O" CharB="r" KernAmount="-1"/>
+  <Pair CharA="O" CharB="s" KernAmount="-1"/>
+  <Pair CharA="O" CharB="t" KernAmount="-2"/>
+  <Pair CharA="O" CharB="v" KernAmount="-3"/>
+  <Pair CharA="O" CharB="x" KernAmount="-4"/>
+  <Pair CharA="O" CharB="y" KernAmount="-2"/>
+  <Pair CharA="O" CharB="z" KernAmount="-4"/>
+  <Pair CharA="O" CharB="Ê" KernAmount="-1"/>
+  <Pair CharA="O" CharB="ê" KernAmount="-1"/>
+  <Pair CharA="P" CharB="A" KernAmount="-5"/>
+  <Pair CharA="P" CharB="C" KernAmount="-1"/>
+  <Pair CharA="P" CharB="D" KernAmount="-3"/>
+  <Pair CharA="P" CharB="E" KernAmount="-3"/>
+  <Pair CharA="P" CharB="F" KernAmount="-3"/>
+  <Pair CharA="P" CharB="G" KernAmount="-3"/>
+  <Pair CharA="P" CharB="I" KernAmount="-1"/>
+  <Pair CharA="P" CharB="J" KernAmount="-10"/>
+  <Pair CharA="P" CharB="K" KernAmount="-2"/>
+  <Pair CharA="P" CharB="L" KernAmount="-2"/>
+  <Pair CharA="P" CharB="M" KernAmount="-2"/>
+  <Pair CharA="P" CharB="N" KernAmount="-4"/>
+  <Pair CharA="P" CharB="O" KernAmount="-3"/>
+  <Pair CharA="P" CharB="P" KernAmount="-1"/>
+  <Pair CharA="P" CharB="Q" KernAmount="-3"/>
+  <Pair CharA="P" CharB="R" KernAmount="-2"/>
+  <Pair CharA="P" CharB="Z" KernAmount="-5"/>
+  <Pair CharA="P" CharB="X" KernAmount="-3"/>
+  <Pair CharA="P" CharB="U" KernAmount="-1"/>
+  <Pair CharA="P" CharB="a" KernAmount="-5"/>
+  <Pair CharA="P" CharB="c" KernAmount="-2"/>
+  <Pair CharA="P" CharB="d" KernAmount="-3"/>
+  <Pair CharA="P" CharB="e" KernAmount="-3"/>
+  <Pair CharA="P" CharB="f" KernAmount="-3"/>
+  <Pair CharA="P" CharB="g" KernAmount="-2"/>
+  <Pair CharA="P" CharB="h" KernAmount="-1"/>
+  <Pair CharA="P" CharB="i" KernAmount="-1"/>
+  <Pair CharA="P" CharB="j" KernAmount="-11"/>
+  <Pair CharA="P" CharB="k" KernAmount="-1"/>
+  <Pair CharA="P" CharB="l" KernAmount="-2"/>
+  <Pair CharA="P" CharB="m" KernAmount="-2"/>
+  <Pair CharA="P" CharB="n" KernAmount="-3"/>
+  <Pair CharA="P" CharB="o" KernAmount="-1"/>
+  <Pair CharA="P" CharB="p" KernAmount="-1"/>
+  <Pair CharA="P" CharB="q" KernAmount="-3"/>
+  <Pair CharA="P" CharB="r" KernAmount="-2"/>
+  <Pair CharA="P" CharB="u" KernAmount="-1"/>
+  <Pair CharA="P" CharB="v" KernAmount="-3"/>
+  <Pair CharA="P" CharB="x" KernAmount="-3"/>
+  <Pair CharA="P" CharB="z" KernAmount="-6"/>
+  <Pair CharA="P" CharB="Ê" KernAmount="-2"/>
+  <Pair CharA="P" CharB="ê" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="A" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="B" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="C" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="D" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="E" KernAmount="-3"/>
+  <Pair CharA="Q" CharB="F" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="G" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="H" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="I" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="J" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="K" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="L" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="O" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="Q" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="R" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="S" KernAmount="-8"/>
+  <Pair CharA="Q" CharB="T" KernAmount="-9"/>
+  <Pair CharA="Q" CharB="U" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="Z" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="V" KernAmount="-10"/>
+  <Pair CharA="Q" CharB="W" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="X" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="Y" KernAmount="-6"/>
+  <Pair CharA="Q" CharB="a" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="b" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="c" KernAmount="-10"/>
+  <Pair CharA="Q" CharB="d" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="e" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="f" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="g" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="h" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="i" KernAmount="-3"/>
+  <Pair CharA="Q" CharB="j" KernAmount="-6"/>
+  <Pair CharA="Q" CharB="k" KernAmount="-3"/>
+  <Pair CharA="Q" CharB="l" KernAmount="-3"/>
+  <Pair CharA="Q" CharB="m" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="n" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="o" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="p" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="q" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="r" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="s" KernAmount="-7"/>
+  <Pair CharA="Q" CharB="t" KernAmount="-10"/>
+  <Pair CharA="Q" CharB="u" KernAmount="-5"/>
+  <Pair CharA="Q" CharB="v" KernAmount="-10"/>
+  <Pair CharA="Q" CharB="w" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="x" KernAmount="-1"/>
+  <Pair CharA="Q" CharB="y" KernAmount="-6"/>
+  <Pair CharA="Q" CharB="z" KernAmount="-2"/>
+  <Pair CharA="Q" CharB="Ê" KernAmount="-4"/>
+  <Pair CharA="Q" CharB="ê" KernAmount="-4"/>
+  <Pair CharA="R" CharB="C" KernAmount="-3"/>
+  <Pair CharA="R" CharB="D" KernAmount="-5"/>
+  <Pair CharA="R" CharB="E" KernAmount="-2"/>
+  <Pair CharA="R" CharB="F" KernAmount="-3"/>
+  <Pair CharA="R" CharB="G" KernAmount="-3"/>
+  <Pair CharA="R" CharB="H" KernAmount="-1"/>
+  <Pair CharA="R" CharB="I" KernAmount="-2"/>
+  <Pair CharA="R" CharB="J" KernAmount="-3"/>
+  <Pair CharA="R" CharB="K" KernAmount="-1"/>
+  <Pair CharA="R" CharB="O" KernAmount="-3"/>
+  <Pair CharA="R" CharB="Q" KernAmount="-3"/>
+  <Pair CharA="R" CharB="R" KernAmount="-1"/>
+  <Pair CharA="R" CharB="S" KernAmount="-2"/>
+  <Pair CharA="R" CharB="T" KernAmount="-3"/>
+  <Pair CharA="R" CharB="U" KernAmount="-1"/>
+  <Pair CharA="R" CharB="V" KernAmount="-4"/>
+  <Pair CharA="R" CharB="X" KernAmount="-2"/>
+  <Pair CharA="R" CharB="Y" KernAmount="-2"/>
+  <Pair CharA="R" CharB="a" KernAmount="-1"/>
+  <Pair CharA="R" CharB="b" KernAmount="-1"/>
+  <Pair CharA="R" CharB="c" KernAmount="-3"/>
+  <Pair CharA="R" CharB="d" KernAmount="-3"/>
+  <Pair CharA="R" CharB="e" KernAmount="-1"/>
+  <Pair CharA="R" CharB="f" KernAmount="-3"/>
+  <Pair CharA="R" CharB="g" KernAmount="-3"/>
+  <Pair CharA="R" CharB="h" KernAmount="-1"/>
+  <Pair CharA="R" CharB="i" KernAmount="-3"/>
+  <Pair CharA="R" CharB="j" KernAmount="-6"/>
+  <Pair CharA="R" CharB="k" KernAmount="-3"/>
+  <Pair CharA="R" CharB="l" KernAmount="-3"/>
+  <Pair CharA="R" CharB="n" KernAmount="-1"/>
+  <Pair CharA="R" CharB="o" KernAmount="-2"/>
+  <Pair CharA="R" CharB="p" KernAmount="-1"/>
+  <Pair CharA="R" CharB="q" KernAmount="-3"/>
+  <Pair CharA="R" CharB="r" KernAmount="-2"/>
+  <Pair CharA="R" CharB="s" KernAmount="-2"/>
+  <Pair CharA="R" CharB="t" KernAmount="-3"/>
+  <Pair CharA="R" CharB="u" KernAmount="-3"/>
+  <Pair CharA="R" CharB="v" KernAmount="-3"/>
+  <Pair CharA="R" CharB="x" KernAmount="-1"/>
+  <Pair CharA="R" CharB="y" KernAmount="-2"/>
+  <Pair CharA="R" CharB="z" KernAmount="-2"/>
+  <Pair CharA="R" CharB="Ê" KernAmount="-1"/>
+  <Pair CharA="R" CharB="ê" KernAmount="-1"/>
+  <Pair CharA="S" CharB="a" KernAmount="-1"/>
+  <Pair CharA="S" CharB="A" KernAmount="-1"/>
+  <Pair CharA="S" CharB="C" KernAmount="-3"/>
+  <Pair CharA="S" CharB="D" KernAmount="-2"/>
+  <Pair CharA="S" CharB="F" KernAmount="-3"/>
+  <Pair CharA="S" CharB="I" KernAmount="-1"/>
+  <Pair CharA="S" CharB="P" KernAmount="-1"/>
+  <Pair CharA="S" CharB="R" KernAmount="-1"/>
+  <Pair CharA="S" CharB="S" KernAmount="-5"/>
+  <Pair CharA="S" CharB="Z" KernAmount="-1"/>
+  <Pair CharA="S" CharB="X" KernAmount="-2"/>
+  <Pair CharA="S" CharB="Y" KernAmount="-1"/>
+  <Pair CharA="S" CharB="c" KernAmount="-3"/>
+  <Pair CharA="S" CharB="d" KernAmount="-1"/>
+  <Pair CharA="S" CharB="e" KernAmount="-1"/>
+  <Pair CharA="S" CharB="f" KernAmount="-3"/>
+  <Pair CharA="S" CharB="g" KernAmount="-1"/>
+  <Pair CharA="S" CharB="j" KernAmount="-1"/>
+  <Pair CharA="S" CharB="k" KernAmount="-1"/>
+  <Pair CharA="S" CharB="l" KernAmount="-1"/>
+  <Pair CharA="S" CharB="m" KernAmount="-1"/>
+  <Pair CharA="S" CharB="n" KernAmount="-1"/>
+  <Pair CharA="S" CharB="o" KernAmount="-1"/>
+  <Pair CharA="S" CharB="p" KernAmount="-1"/>
+  <Pair CharA="S" CharB="q" KernAmount="-1"/>
+  <Pair CharA="S" CharB="r" KernAmount="-1"/>
+  <Pair CharA="S" CharB="s" KernAmount="-4"/>
+  <Pair CharA="S" CharB="t" KernAmount="-1"/>
+  <Pair CharA="S" CharB="u" KernAmount="-1"/>
+  <Pair CharA="S" CharB="v" KernAmount="-1"/>
+  <Pair CharA="S" CharB="x" KernAmount="-1"/>
+  <Pair CharA="S" CharB="y" KernAmount="-1"/>
+  <Pair CharA="S" CharB="z" KernAmount="-1"/>
+  <Pair CharA="T" CharB="I" KernAmount="-1"/>
+  <Pair CharA="T" CharB="L" KernAmount="-4"/>
+  <Pair CharA="T" CharB="A" KernAmount="-6"/>
+  <Pair CharA="T" CharB="E" KernAmount="-3"/>
+  <Pair CharA="T" CharB="=" KernAmount="-4"/>
+  <Pair CharA="T" CharB="M" KernAmount="-4"/>
+  <Pair CharA="T" CharB="C" KernAmount="-7"/>
+  <Pair CharA="T" CharB="D" KernAmount="-3"/>
+  <Pair CharA="T" CharB="F" KernAmount="-4"/>
+  <Pair CharA="T" CharB="G" KernAmount="-5"/>
+  <Pair CharA="T" CharB="H" KernAmount="-2"/>
+  <Pair CharA="T" CharB="J" KernAmount="-10"/>
+  <Pair CharA="T" CharB="K" KernAmount="-4"/>
+  <Pair CharA="T" CharB="N" KernAmount="-4"/>
+  <Pair CharA="T" CharB="O" KernAmount="-4"/>
+  <Pair CharA="T" CharB="P" KernAmount="-1"/>
+  <Pair CharA="T" CharB="Q" KernAmount="-6"/>
+  <Pair CharA="T" CharB="R" KernAmount="-3"/>
+  <Pair CharA="T" CharB="S" KernAmount="-4"/>
+  <Pair CharA="T" CharB="U" KernAmount="-1"/>
+  <Pair CharA="T" CharB="W" KernAmount="-3"/>
+  <Pair CharA="T" CharB="X" KernAmount="-2"/>
+  <Pair CharA="T" CharB="Z" KernAmount="-3"/>
+  <Pair CharA="T" CharB="Y" KernAmount="-2"/>
+  <Pair CharA="T" CharB="a" KernAmount="-6"/>
+  <Pair CharA="T" CharB="b" KernAmount="-1"/>
+  <Pair CharA="T" CharB="c" KernAmount="-7"/>
+  <Pair CharA="T" CharB="d" KernAmount="-2"/>
+  <Pair CharA="T" CharB="e" KernAmount="-3"/>
+  <Pair CharA="T" CharB="f" KernAmount="-5"/>
+  <Pair CharA="T" CharB="g" KernAmount="-6"/>
+  <Pair CharA="T" CharB="h" KernAmount="-2"/>
+  <Pair CharA="T" CharB="i" KernAmount="-1"/>
+  <Pair CharA="T" CharB="j" KernAmount="-11"/>
+  <Pair CharA="T" CharB="k" KernAmount="-4"/>
+  <Pair CharA="T" CharB="l" KernAmount="-5"/>
+  <Pair CharA="T" CharB="m" KernAmount="-5"/>
+  <Pair CharA="T" CharB="n" KernAmount="-5"/>
+  <Pair CharA="T" CharB="o" KernAmount="-5"/>
+  <Pair CharA="T" CharB="p" KernAmount="-1"/>
+  <Pair CharA="T" CharB="q" KernAmount="-7"/>
+  <Pair CharA="T" CharB="r" KernAmount="-3"/>
+  <Pair CharA="T" CharB="s" KernAmount="-4"/>
+  <Pair CharA="T" CharB="t" KernAmount="-1"/>
+  <Pair CharA="T" CharB="u" KernAmount="-3"/>
+  <Pair CharA="T" CharB="v" KernAmount="-1"/>
+</Font>

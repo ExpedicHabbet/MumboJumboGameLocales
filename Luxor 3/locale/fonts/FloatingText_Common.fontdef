@@ -1,0 +1,1571 @@
+﻿Font
+{
+	FontChar " "
+	{
+		FontPage 0
+		Position 16, 16
+		Size 2, 64
+		ACWidths 0, 12
+	}
+	FontChar "!"
+	{
+		FontPage 0
+		Position 34, 16
+		Size 15, 64
+		ACWidths 4, 0
+	}
+	FontChar """
+	{
+		FontPage 0
+		Position 65, 16
+		Size 17, 64
+		ACWidths 8, 0
+	}
+	FontChar "#"
+	{
+		FontPage 0
+		Position 98, 16
+		Size 29, 64
+		ACWidths 4, 3
+	}
+	FontChar "$"
+	{
+		FontPage 0
+		Position 143, 16
+		Size 30, 64
+		ACWidths 3, 2
+	}
+	FontChar "%"
+	{
+		FontPage 0
+		Position 189, 16
+		Size 44, 64
+		ACWidths 2, 0
+	}
+	FontChar "&"
+	{
+		FontPage 0
+		Position 249, 16
+		Size 42, 64
+		ACWidths 0, -1
+	}
+	FontChar "'"
+	{
+		FontPage 0
+		Position 307, 16
+		Size 7, 64
+		ACWidths 8, -1
+	}
+	FontChar "("
+	{
+		FontPage 0
+		Position 330, 16
+		Size 23, 64
+		ACWidths 3, -3
+	}
+	FontChar ")"
+	{
+		FontPage 0
+		Position 369, 16
+		Size 23, 64
+		ACWidths -1, 1
+	}
+	FontChar "*"
+	{
+		FontPage 0
+		Position 408, 16
+		Size 22, 64
+		ACWidths 6, 0
+	}
+	FontChar "+"
+	{
+		FontPage 0
+		Position 446, 16
+		Size 28, 64
+		ACWidths 5, 3
+	}
+	FontChar ","
+	{
+		FontPage 0
+		Position 490, 16
+		Size 12, 64
+		ACWidths 0, 4
+	}
+	FontChar "-"
+	{
+		FontPage 0
+		Position 518, 16
+		Size 18, 64
+		ACWidths 2, 2
+	}
+	FontChar "."
+	{
+		FontPage 0
+		Position 552, 16
+		Size 8, 64
+		ACWidths 3, 5
+	}
+	FontChar "/"
+	{
+		FontPage 0
+		Position 576, 16
+		Size 32, 64
+		ACWidths -2, -1
+	}
+	FontChar "0"
+	{
+		FontPage 0
+		Position 624, 16
+		Size 31, 64
+		ACWidths 3, 1
+	}
+	FontChar "1"
+	{
+		FontPage 0
+		Position 671, 16
+		Size 20, 64
+		ACWidths 0, 5
+	}
+	FontChar "2"
+	{
+		FontPage 0
+		Position 707, 16
+		Size 30, 64
+		ACWidths 0, 2
+	}
+	FontChar "3"
+	{
+		FontPage 0
+		Position 753, 16
+		Size 29, 64
+		ACWidths 0, 2
+	}
+	FontChar "4"
+	{
+		FontPage 0
+		Position 798, 16
+		Size 29, 64
+		ACWidths 1, 2
+	}
+	FontChar "5"
+	{
+		FontPage 0
+		Position 843, 16
+		Size 32, 64
+		ACWidths 0, 0
+	}
+	FontChar "6"
+	{
+		FontPage 0
+		Position 891, 16
+		Size 27, 64
+		ACWidths 3, 2
+	}
+	FontChar "7"
+	{
+		FontPage 0
+		Position 934, 16
+		Size 30, 64
+		ACWidths 1, -2
+	}
+	FontChar "8"
+	{
+		FontPage 0
+		Position 980, 16
+		Size 31, 64
+		ACWidths 3, 0
+	}
+	FontChar "9"
+	{
+		FontPage 0
+		Position 16, 96
+		Size 28, 64
+		ACWidths 3, 1
+	}
+	FontChar ":"
+	{
+		FontPage 0
+		Position 60, 96
+		Size 12, 64
+		ACWidths 5, 5
+	}
+	FontChar ";"
+	{
+		FontPage 0
+		Position 88, 96
+		Size 15, 64
+		ACWidths 2, 5
+	}
+	FontChar "<"
+	{
+		FontPage 0
+		Position 119, 96
+		Size 26, 64
+		ACWidths 6, 4
+	}
+	FontChar "="
+	{
+		FontPage 0
+		Position 161, 96
+		Size 28, 64
+		ACWidths 5, 3
+	}
+	FontChar ">"
+	{
+		FontPage 0
+		Position 205, 96
+		Size 26, 64
+		ACWidths 6, 4
+	}
+	FontChar "?"
+	{
+		FontPage 0
+		Position 247, 96
+		Size 22, 64
+		ACWidths 5, 0
+	}
+	FontChar "@"
+	{
+		FontPage 0
+		Position 285, 96
+		Size 43, 64
+		ACWidths 5, 4
+	}
+	FontChar "A"
+	{
+		FontPage 0
+		Position 344, 96
+		Size 41, 64
+		ACWidths -3, 1
+	}
+	FontChar "B"
+	{
+		FontPage 0
+		Position 401, 96
+		Size 36, 64
+		ACWidths 0, 1
+	}
+	FontChar "C"
+	{
+		FontPage 0
+		Position 453, 96
+		Size 36, 64
+		ACWidths 3, -2
+	}
+	FontChar "D"
+	{
+		FontPage 0
+		Position 505, 96
+		Size 41, 64
+		ACWidths 0, 1
+	}
+	FontChar "E"
+	{
+		FontPage 0
+		Position 562, 96
+		Size 39, 64
+		ACWidths 0, 0
+	}
+	FontChar "F"
+	{
+		FontPage 0
+		Position 617, 96
+		Size 40, 64
+		ACWidths 0, -4
+	}
+	FontChar "G"
+	{
+		FontPage 0
+		Position 673, 96
+		Size 38, 64
+		ACWidths 3, 0
+	}
+	FontChar "H"
+	{
+		FontPage 0
+		Position 727, 96
+		Size 49, 64
+		ACWidths 0, -2
+	}
+	FontChar "I"
+	{
+		FontPage 0
+		Position 792, 96
+		Size 28, 64
+		ACWidths 0, -4
+	}
+	FontChar "J"
+	{
+		FontPage 0
+		Position 836, 96
+		Size 35, 64
+		ACWidths 0, -4
+	}
+	FontChar "K"
+	{
+		FontPage 0
+		Position 887, 96
+		Size 44, 64
+		ACWidths 0, -4
+	}
+	FontChar "L"
+	{
+		FontPage 0
+		Position 947, 96
+		Size 33, 64
+		ACWidths 0, 1
+	}
+	FontChar "M"
+	{
+		FontPage 0
+		Position 16, 176
+		Size 58, 64
+		ACWidths -1, -3
+	}
+	FontChar "N"
+	{
+		FontPage 0
+		Position 90, 176
+		Size 50, 64
+		ACWidths -1, -4
+	}
+	FontChar "O"
+	{
+		FontPage 0
+		Position 156, 176
+		Size 37, 64
+		ACWidths 3, 1
+	}
+	FontChar "P"
+	{
+		FontPage 0
+		Position 209, 176
+		Size 37, 64
+		ACWidths 0, -1
+	}
+	FontChar "Q"
+	{
+		FontPage 0
+		Position 262, 176
+		Size 37, 64
+		ACWidths 3, 1
+	}
+	FontChar "R"
+	{
+		FontPage 0
+		Position 315, 176
+		Size 38, 64
+		ACWidths 0, 2
+	}
+	FontChar "S"
+	{
+		FontPage 0
+		Position 369, 176
+		Size 33, 64
+		ACWidths 0, 0
+	}
+	FontChar "T"
+	{
+		FontPage 0
+		Position 418, 176
+		Size 37, 64
+		ACWidths 3, -4
+	}
+	FontChar "U"
+	{
+		FontPage 0
+		Position 471, 176
+		Size 42, 64
+		ACWidths 6, -4
+	}
+	FontChar "V"
+	{
+		FontPage 0
+		Position 529, 176
+		Size 41, 64
+		ACWidths 4, -6
+	}
+	FontChar "W"
+	{
+		FontPage 0
+		Position 586, 176
+		Size 56, 64
+		ACWidths 5, -5
+	}
+	FontChar "X"
+	{
+		FontPage 0
+		Position 658, 176
+		Size 47, 64
+		ACWidths -2, -3
+	}
+	FontChar "Y"
+	{
+		FontPage 0
+		Position 721, 176
+		Size 38, 64
+		ACWidths 4, -6
+	}
+	FontChar "Z"
+	{
+		FontPage 0
+		Position 775, 176
+		Size 40, 64
+		ACWidths -1, -3
+	}
+	FontChar "["
+	{
+		FontPage 0
+		Position 831, 176
+		Size 27, 64
+		ACWidths 0, -3
+	}
+	FontChar "\"
+	{
+		FontPage 0
+		Position 874, 176
+		Size 11, 64
+		ACWidths 9, 7
+	}
+	FontChar "]"
+	{
+		FontPage 0
+		Position 901, 176
+		Size 27, 64
+		ACWidths -2, -1
+	}
+	FontChar "^"
+	{
+		FontPage 0
+		Position 944, 176
+		Size 26, 64
+		ACWidths 6, 4
+	}
+	FontChar "_"
+	{
+		FontPage 0
+		Position 986, 176
+		Size 37, 64
+		ACWidths -4, 4
+	}
+	FontChar "`"
+	{
+		FontPage 0
+		Position 16, 256
+		Size 11, 64
+		ACWidths 14, 4
+	}
+	FontChar "a"
+	{
+		FontPage 0
+		Position 43, 256
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "b"
+	{
+		FontPage 0
+		Position 88, 256
+		Size 26, 64
+		ACWidths 3, 2
+	}
+	FontChar "c"
+	{
+		FontPage 0
+		Position 130, 256
+		Size 24, 64
+		ACWidths 2, 0
+	}
+	FontChar "d"
+	{
+		FontPage 0
+		Position 170, 256
+		Size 32, 64
+		ACWidths 2, 0
+	}
+	FontChar "e"
+	{
+		FontPage 0
+		Position 218, 256
+		Size 24, 64
+		ACWidths 2, 1
+	}
+	FontChar "f"
+	{
+		FontPage 0
+		Position 258, 256
+		Size 38, 64
+		ACWidths -9, -8
+	}
+	FontChar "g"
+	{
+		FontPage 0
+		Position 312, 256
+		Size 30, 64
+		ACWidths 0, 3
+	}
+	FontChar "h"
+	{
+		FontPage 0
+		Position 358, 256
+		Size 29, 64
+		ACWidths 1, 2
+	}
+	FontChar "i"
+	{
+		FontPage 0
+		Position 403, 256
+		Size 16, 64
+		ACWidths 2, 0
+	}
+	FontChar "j"
+	{
+		FontPage 0
+		Position 435, 256
+		Size 27, 64
+		ACWidths -8, 0
+	}
+	FontChar "k"
+	{
+		FontPage 0
+		Position 478, 256
+		Size 29, 64
+		ACWidths 1, 0
+	}
+	FontChar "l"
+	{
+		FontPage 0
+		Position 523, 256
+		Size 15, 64
+		ACWidths 3, 0
+	}
+	FontChar "m"
+	{
+		FontPage 0
+		Position 554, 256
+		Size 45, 64
+		ACWidths 2, 2
+	}
+	FontChar "n"
+	{
+		FontPage 0
+		Position 615, 256
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "o"
+	{
+		FontPage 0
+		Position 660, 256
+		Size 27, 64
+		ACWidths 2, 2
+	}
+	FontChar "p"
+	{
+		FontPage 0
+		Position 703, 256
+		Size 35, 64
+		ACWidths -3, 2
+	}
+	FontChar "q"
+	{
+		FontPage 0
+		Position 754, 256
+		Size 28, 64
+		ACWidths 2, 2
+	}
+	FontChar "r"
+	{
+		FontPage 0
+		Position 798, 256
+		Size 24, 64
+		ACWidths 2, 0
+	}
+	FontChar "s"
+	{
+		FontPage 0
+		Position 838, 256
+		Size 24, 64
+		ACWidths 0, 1
+	}
+	FontChar "t"
+	{
+		FontPage 0
+		Position 878, 256
+		Size 19, 64
+		ACWidths 3, -1
+	}
+	FontChar "u"
+	{
+		FontPage 0
+		Position 913, 256
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "v"
+	{
+		FontPage 0
+		Position 958, 256
+		Size 27, 64
+		ACWidths 2, 2
+	}
+	FontChar "w"
+	{
+		FontPage 0
+		Position 16, 336
+		Size 42, 64
+		ACWidths 2, 2
+	}
+	FontChar "x"
+	{
+		FontPage 0
+		Position 74, 336
+		Size 31, 64
+		ACWidths 0, 0
+	}
+	FontChar "y"
+	{
+		FontPage 0
+		Position 121, 336
+		Size 29, 64
+		ACWidths 1, 2
+	}
+	FontChar "z"
+	{
+		FontPage 0
+		Position 166, 336
+		Size 27, 64
+		ACWidths 0, 0
+	}
+	FontChar "{"
+	{
+		FontPage 0
+		Position 209, 336
+		Size 27, 64
+		ACWidths 2, -3
+	}
+	FontChar "|"
+	{
+		FontPage 0
+		Position 252, 336
+		Size 4, 64
+		ACWidths 9, 9
+	}
+	FontChar "}"
+	{
+		FontPage 0
+		Position 272, 336
+		Size 27, 64
+		ACWidths -3, 2
+	}
+	FontChar "~"
+	{
+		FontPage 0
+		Position 315, 336
+		Size 29, 64
+		ACWidths 4, 3
+	}
+	FontChar ""
+	{
+		FontPage 0
+		Position 360, 336
+		Size 37, 64
+		ACWidths 6, 6
+	}
+	FontChar "€"
+	{
+		FontPage 0
+		Position 413, 336
+		Size 39, 64
+		ACWidths 0, -2
+	}
+	FontChar ""
+	{
+		FontPage 0
+		Position 468, 336
+		Size 37, 64
+		ACWidths 6, 6
+	}
+	FontChar "‚"
+	{
+		FontPage 0
+		Position 521, 336
+		Size 11, 64
+		ACWidths -2, 4
+	}
+	FontChar "ƒ"
+	{
+		FontPage 0
+		Position 548, 336
+		Size 37, 64
+		ACWidths -5, 0
+	}
+	FontChar "„"
+	{
+		FontPage 0
+		Position 601, 336
+		Size 21, 64
+		ACWidths -1, 3
+	}
+	FontChar "…"
+	{
+		FontPage 0
+		Position 638, 336
+		Size 38, 64
+		ACWidths 4, 3
+	}
+	FontChar "†"
+	{
+		FontPage 0
+		Position 692, 336
+		Size 22, 64
+		ACWidths 6, 0
+	}
+	FontChar "‡"
+	{
+		FontPage 0
+		Position 730, 336
+		Size 24, 64
+		ACWidths 3, 0
+	}
+	FontChar "ˆ"
+	{
+		FontPage 0
+		Position 770, 336
+		Size 18, 64
+		ACWidths 10, 1
+	}
+	FontChar "‰"
+	{
+		FontPage 0
+		Position 804, 336
+		Size 64, 64
+		ACWidths 2, 3
+	}
+	FontChar "Š"
+	{
+		FontPage 0
+		Position 884, 336
+		Size 33, 64
+		ACWidths 0, 0
+	}
+	FontChar "‹"
+	{
+		FontPage 0
+		Position 933, 336
+		Size 16, 64
+		ACWidths 5, 3
+	}
+	FontChar "Œ"
+	{
+		FontPage 0
+		Position 965, 336
+		Size 54, 64
+		ACWidths 3, 0
+	}
+	FontChar ""
+	{
+		FontPage 0
+		Position 16, 416
+		Size 37, 64
+		ACWidths 6, 6
+	}
+	FontChar "Ž"
+	{
+		FontPage 0
+		Position 69, 416
+		Size 40, 64
+		ACWidths -1, -3
+	}
+	FontChar ""
+	{
+		FontPage 0
+		Position 125, 416
+		Size 37, 64
+		ACWidths 6, 6
+	}
+	FontChar ""
+	{
+		FontPage 0
+		Position 178, 416
+		Size 37, 64
+		ACWidths 6, 6
+	}
+	FontChar "‘"
+	{
+		FontPage 0
+		Position 231, 416
+		Size 11, 64
+		ACWidths 5, -3
+	}
+	FontChar "’"
+	{
+		FontPage 0
+		Position 258, 416
+		Size 11, 64
+		ACWidths 4, -2
+	}
+	FontChar "“"
+	{
+		FontPage 0
+		Position 285, 416
+		Size 21, 64
+		ACWidths 5, -3
+	}
+	FontChar "”"
+	{
+		FontPage 0
+		Position 322, 416
+		Size 21, 64
+		ACWidths 5, -3
+	}
+	FontChar "•"
+	{
+		FontPage 0
+		Position 359, 416
+		Size 15, 64
+		ACWidths 4, 4
+	}
+	FontChar "–"
+	{
+		FontPage 0
+		Position 390, 416
+		Size 31, 64
+		ACWidths 3, 2
+	}
+	FontChar "—"
+	{
+		FontPage 0
+		Position 437, 416
+		Size 43, 64
+		ACWidths 3, 2
+	}
+	FontChar "˜"
+	{
+		FontPage 0
+		Position 496, 416
+		Size 22, 64
+		ACWidths 9, -1
+	}
+	FontChar "™"
+	{
+		FontPage 0
+		Position 534, 416
+		Size 48, 64
+		ACWidths 7, -1
+	}
+	FontChar "š"
+	{
+		FontPage 0
+		Position 598, 416
+		Size 26, 64
+		ACWidths 0, 0
+	}
+	FontChar "›"
+	{
+		FontPage 0
+		Position 640, 416
+		Size 16, 64
+		ACWidths 3, 5
+	}
+	FontChar "œ"
+	{
+		FontPage 0
+		Position 672, 416
+		Size 42, 64
+		ACWidths 2, 2
+	}
+	FontChar ""
+	{
+		FontPage 0
+		Position 730, 416
+		Size 37, 64
+		ACWidths 6, 6
+	}
+	FontChar "ž"
+	{
+		FontPage 0
+		Position 783, 416
+		Size 27, 64
+		ACWidths 0, 0
+	}
+	FontChar "Ÿ"
+	{
+		FontPage 0
+		Position 826, 416
+		Size 38, 64
+		ACWidths 4, -6
+	}
+	FontChar " "
+	{
+		FontPage 0
+		Position 880, 416
+		Size 2, 64
+		ACWidths 0, 12
+	}
+	FontChar "¡"
+	{
+		FontPage 0
+		Position 898, 416
+		Size 15, 64
+		ACWidths 3, 1
+	}
+	FontChar "¢"
+	{
+		FontPage 0
+		Position 929, 416
+		Size 26, 64
+		ACWidths 3, 3
+	}
+	FontChar "£"
+	{
+		FontPage 0
+		Position 971, 416
+		Size 35, 64
+		ACWidths 0, 0
+	}
+	FontChar "¤"
+	{
+		FontPage 0
+		Position 16, 496
+		Size 24, 64
+		ACWidths 5, 3
+	}
+	FontChar "¥"
+	{
+		FontPage 0
+		Position 56, 496
+		Size 38, 64
+		ACWidths 3, -5
+	}
+	FontChar "¦"
+	{
+		FontPage 0
+		Position 110, 496
+		Size 4, 64
+		ACWidths 9, 9
+	}
+	FontChar "§"
+	{
+		FontPage 0
+		Position 130, 496
+		Size 28, 64
+		ACWidths 1, 0
+	}
+	FontChar "¨"
+	{
+		FontPage 0
+		Position 174, 496
+		Size 19, 64
+		ACWidths 10, 0
+	}
+	FontChar "©"
+	{
+		FontPage 0
+		Position 209, 496
+		Size 49, 64
+		ACWidths 3, 1
+	}
+	FontChar "ª"
+	{
+		FontPage 0
+		Position 274, 496
+		Size 25, 64
+		ACWidths 4, 0
+	}
+	FontChar "«"
+	{
+		FontPage 0
+		Position 315, 496
+		Size 26, 64
+		ACWidths 5, 2
+	}
+	FontChar "¬"
+	{
+		FontPage 0
+		Position 357, 496
+		Size 28, 64
+		ACWidths 5, 3
+	}
+	FontChar "­"
+	{
+		FontPage 0
+		Position 401, 496
+		Size 18, 64
+		ACWidths 2, 2
+	}
+	FontChar "®"
+	{
+		FontPage 0
+		Position 435, 496
+		Size 49, 64
+		ACWidths 3, 1
+	}
+	FontChar "¯"
+	{
+		FontPage 0
+		Position 500, 496
+		Size 37, 64
+		ACWidths 6, -8
+	}
+	FontChar "°"
+	{
+		FontPage 0
+		Position 553, 496
+		Size 18, 64
+		ACWidths 5, 1
+	}
+	FontChar "±"
+	{
+		FontPage 0
+		Position 587, 496
+		Size 28, 64
+		ACWidths 5, 3
+	}
+	FontChar "²"
+	{
+		FontPage 0
+		Position 631, 496
+		Size 24, 64
+		ACWidths 4, 1
+	}
+	FontChar "³"
+	{
+		FontPage 0
+		Position 671, 496
+		Size 23, 64
+		ACWidths 4, 2
+	}
+	FontChar "´"
+	{
+		FontPage 0
+		Position 710, 496
+		Size 13, 64
+		ACWidths 13, 3
+	}
+	FontChar "µ"
+	{
+		FontPage 0
+		Position 739, 496
+		Size 33, 64
+		ACWidths -1, 1
+	}
+	FontChar "¶"
+	{
+		FontPage 0
+		Position 788, 496
+		Size 27, 64
+		ACWidths 5, -2
+	}
+	FontChar "·"
+	{
+		FontPage 0
+		Position 831, 496
+		Size 8, 64
+		ACWidths 4, 4
+	}
+	FontChar "¸"
+	{
+		FontPage 0
+		Position 855, 496
+		Size 13, 64
+		ACWidths 6, 10
+	}
+	FontChar "¹"
+	{
+		FontPage 0
+		Position 884, 496
+		Size 16, 64
+		ACWidths 6, 7
+	}
+	FontChar "º"
+	{
+		FontPage 0
+		Position 916, 496
+		Size 23, 64
+		ACWidths 5, 1
+	}
+	FontChar "»"
+	{
+		FontPage 0
+		Position 955, 496
+		Size 26, 64
+		ACWidths 3, 4
+	}
+	FontChar "¼"
+	{
+		FontPage 0
+		Position 16, 576
+		Size 50, 64
+		ACWidths 4, 5
+	}
+	FontChar "½"
+	{
+		FontPage 0
+		Position 82, 576
+		Size 52, 64
+		ACWidths 4, 3
+	}
+	FontChar "¾"
+	{
+		FontPage 0
+		Position 150, 576
+		Size 52, 64
+		ACWidths 4, 3
+	}
+	FontChar "¿"
+	{
+		FontPage 0
+		Position 218, 576
+		Size 22, 64
+		ACWidths 2, 3
+	}
+	FontChar "À"
+	{
+		FontPage 0
+		Position 256, 576
+		Size 41, 64
+		ACWidths -3, 1
+	}
+	FontChar "Á"
+	{
+		FontPage 0
+		Position 313, 576
+		Size 41, 64
+		ACWidths -3, 1
+	}
+	FontChar "Â"
+	{
+		FontPage 0
+		Position 370, 576
+		Size 41, 64
+		ACWidths -3, 1
+	}
+	FontChar "Ã"
+	{
+		FontPage 0
+		Position 427, 576
+		Size 41, 64
+		ACWidths -3, 1
+	}
+	FontChar "Ä"
+	{
+		FontPage 0
+		Position 484, 576
+		Size 41, 64
+		ACWidths -3, 1
+	}
+	FontChar "Å"
+	{
+		FontPage 0
+		Position 541, 576
+		Size 41, 64
+		ACWidths -3, 1
+	}
+	FontChar "Æ"
+	{
+		FontPage 0
+		Position 598, 576
+		Size 61, 64
+		ACWidths -5, 0
+	}
+	FontChar "Ç"
+	{
+		FontPage 0
+		Position 675, 576
+		Size 36, 64
+		ACWidths 3, -2
+	}
+	FontChar "È"
+	{
+		FontPage 0
+		Position 727, 576
+		Size 39, 64
+		ACWidths 0, 0
+	}
+	FontChar "É"
+	{
+		FontPage 0
+		Position 782, 576
+		Size 39, 64
+		ACWidths 0, 0
+	}
+	FontChar "Ê"
+	{
+		FontPage 0
+		Position 837, 576
+		Size 39, 64
+		ACWidths 0, 0
+	}
+	FontChar "Ë"
+	{
+		FontPage 0
+		Position 892, 576
+		Size 39, 64
+		ACWidths 0, 0
+	}
+	FontChar "Ì"
+	{
+		FontPage 0
+		Position 947, 576
+		Size 28, 64
+		ACWidths 0, -4
+	}
+	FontChar "Í"
+	{
+		FontPage 0
+		Position 991, 576
+		Size 28, 64
+		ACWidths 0, -4
+	}
+	FontChar "Î"
+	{
+		FontPage 0
+		Position 16, 656
+		Size 28, 64
+		ACWidths 0, -4
+	}
+	FontChar "Ï"
+	{
+		FontPage 0
+		Position 60, 656
+		Size 28, 64
+		ACWidths 0, -4
+	}
+	FontChar "Ð"
+	{
+		FontPage 0
+		Position 104, 656
+		Size 41, 64
+		ACWidths 0, 1
+	}
+	FontChar "Ñ"
+	{
+		FontPage 0
+		Position 161, 656
+		Size 50, 64
+		ACWidths -1, -4
+	}
+	FontChar "Ò"
+	{
+		FontPage 0
+		Position 227, 656
+		Size 37, 64
+		ACWidths 3, 1
+	}
+	FontChar "Ó"
+	{
+		FontPage 0
+		Position 280, 656
+		Size 37, 64
+		ACWidths 3, 1
+	}
+	FontChar "Ô"
+	{
+		FontPage 0
+		Position 333, 656
+		Size 37, 64
+		ACWidths 3, 1
+	}
+	FontChar "Õ"
+	{
+		FontPage 0
+		Position 386, 656
+		Size 37, 64
+		ACWidths 3, 1
+	}
+	FontChar "Ö"
+	{
+		FontPage 0
+		Position 439, 656
+		Size 37, 64
+		ACWidths 3, 1
+	}
+	FontChar "×"
+	{
+		FontPage 0
+		Position 492, 656
+		Size 26, 64
+		ACWidths 6, 4
+	}
+	FontChar "Ø"
+	{
+		FontPage 0
+		Position 534, 656
+		Size 41, 64
+		ACWidths 1, 0
+	}
+	FontChar "Ù"
+	{
+		FontPage 0
+		Position 591, 656
+		Size 42, 64
+		ACWidths 6, -4
+	}
+	FontChar "Ú"
+	{
+		FontPage 0
+		Position 649, 656
+		Size 42, 64
+		ACWidths 6, -4
+	}
+	FontChar "Û"
+	{
+		FontPage 0
+		Position 707, 656
+		Size 42, 64
+		ACWidths 6, -4
+	}
+	FontChar "Ü"
+	{
+		FontPage 0
+		Position 765, 656
+		Size 42, 64
+		ACWidths 6, -4
+	}
+	FontChar "Ý"
+	{
+		FontPage 0
+		Position 823, 656
+		Size 38, 64
+		ACWidths 4, -6
+	}
+	FontChar "Þ"
+	{
+		FontPage 0
+		Position 877, 656
+		Size 35, 64
+		ACWidths 0, 0
+	}
+	FontChar "ß"
+	{
+		FontPage 0
+		Position 928, 656
+		Size 42, 64
+		ACWidths -10, 0
+	}
+	FontChar "à"
+	{
+		FontPage 0
+		Position 986, 656
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "á"
+	{
+		FontPage 0
+		Position 16, 736
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "â"
+	{
+		FontPage 0
+		Position 61, 736
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "ã"
+	{
+		FontPage 0
+		Position 106, 736
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "ä"
+	{
+		FontPage 0
+		Position 151, 736
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "å"
+	{
+		FontPage 0
+		Position 196, 736
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "æ"
+	{
+		FontPage 0
+		Position 241, 736
+		Size 40, 64
+		ACWidths 1, 2
+	}
+	FontChar "ç"
+	{
+		FontPage 0
+		Position 297, 736
+		Size 24, 64
+		ACWidths 2, 0
+	}
+	FontChar "è"
+	{
+		FontPage 0
+		Position 337, 736
+		Size 24, 64
+		ACWidths 2, 1
+	}
+	FontChar "é"
+	{
+		FontPage 0
+		Position 377, 736
+		Size 24, 64
+		ACWidths 2, 1
+	}
+	FontChar "ê"
+	{
+		FontPage 0
+		Position 417, 736
+		Size 24, 64
+		ACWidths 2, 1
+	}
+	FontChar "ë"
+	{
+		FontPage 0
+		Position 457, 736
+		Size 26, 64
+		ACWidths 2, 0
+	}
+	FontChar "ì"
+	{
+		FontPage 0
+		Position 499, 736
+		Size 15, 64
+		ACWidths 2, 0
+	}
+	FontChar "í"
+	{
+		FontPage 0
+		Position 530, 736
+		Size 18, 64
+		ACWidths 2, -2
+	}
+	FontChar "î"
+	{
+		FontPage 0
+		Position 564, 736
+		Size 17, 64
+		ACWidths 2, -1
+	}
+	FontChar "ï"
+	{
+		FontPage 0
+		Position 597, 736
+		Size 18, 64
+		ACWidths 2, -2
+	}
+	FontChar "ð"
+	{
+		FontPage 0
+		Position 631, 736
+		Size 29, 64
+		ACWidths 2, 0
+	}
+	FontChar "ñ"
+	{
+		FontPage 0
+		Position 676, 736
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "ò"
+	{
+		FontPage 0
+		Position 721, 736
+		Size 27, 64
+		ACWidths 2, 2
+	}
+	FontChar "ó"
+	{
+		FontPage 0
+		Position 764, 736
+		Size 27, 64
+		ACWidths 2, 2
+	}
+	FontChar "ô"
+	{
+		FontPage 0
+		Position 807, 736
+		Size 27, 64
+		ACWidths 2, 2
+	}
+	FontChar "õ"
+	{
+		FontPage 0
+		Position 850, 736
+		Size 28, 64
+		ACWidths 2, 1
+	}
+	FontChar "ö"
+	{
+		FontPage 0
+		Position 894, 736
+		Size 27, 64
+		ACWidths 2, 2
+	}
+	FontChar "÷"
+	{
+		FontPage 0
+		Position 937, 736
+		Size 28, 64
+		ACWidths 5, 3
+	}
+	FontChar "ø"
+	{
+		FontPage 0
+		Position 981, 736
+		Size 31, 64
+		ACWidths 0, 0
+	}
+	FontChar "ù"
+	{
+		FontPage 0
+		Position 16, 816
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "ú"
+	{
+		FontPage 0
+		Position 61, 816
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "û"
+	{
+		FontPage 0
+		Position 106, 816
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "ü"
+	{
+		FontPage 0
+		Position 151, 816
+		Size 29, 64
+		ACWidths 2, 2
+	}
+	FontChar "ý"
+	{
+		FontPage 0
+		Position 196, 816
+		Size 29, 64
+		ACWidths 1, 2
+	}
+	FontChar "þ"
+	{
+		FontPage 0
+		Position 241, 816
+		Size 34, 64
+		ACWidths -4, 2
+	}
+	FontChar "ÿ"
+	{
+		FontPage 0
+		Position 291, 816
+		Size 29, 64
+		ACWidths 1, 2
+	}
+}
