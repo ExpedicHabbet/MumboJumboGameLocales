@@ -1,6 +1,6 @@
 # MumboJumbo Game Localization Files
 
-__English__(https://github.com/ExpedicHabbet/MumboJumboGameLocales/blob/main/README.md) |
+__English__ |
 [español](https://github.com/ExpedicHabbet/MumboJumboGameLocales/blob/main/LEEME.md) |
 [français](https://github.com/ExpedicHabbet/MumboJumboGameLocales/blob/main/LISEZMOI.md) |
 [日本語](https://github.com/ExpedicHabbet/MumboJumboGameLocales/blob/main/README-JA.md) |
